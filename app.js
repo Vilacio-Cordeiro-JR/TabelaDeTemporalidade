@@ -161,6 +161,11 @@ function bindEvents() {
     });
 
     document.addEventListener('click', (e) => {
+        const glossBtn = e.target.closest('[data-gloss]');
+        if (glossBtn) {
+            e.stopPropagation();
+            return openGlossaryModal(glossBtn.dataset.gloss);
+        }
         const favBtn = e.target.closest('[data-fav]');
         if (favBtn) {
             e.stopPropagation();
@@ -192,6 +197,15 @@ function bindEvents() {
         if (action.dataset.action === 'clear-search') return clearSearch();
         setAllFolders(currentNode(), action.dataset.action === 'expand');
         renderListView();
+    });
+
+    const dlg = $('glossModal');
+    dlg.addEventListener('click', (e) => {
+        // Fecha no botão × ou ao clicar fora da caixa (no fundo escurecido).
+        if (e.target.closest('[data-gloss-close]') || e.target === dlg) closeGlossaryModal();
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && dlg.hasAttribute('open')) closeGlossaryModal();
     });
 
     const onBreakpoint = () => { if (treeData) renderApp(); };
@@ -266,20 +280,91 @@ function highlight(text, active) {
     return active ? Search.highlight(text) : esc(text);
 }
 
-function glossaryHtml(node) {
+/* ---------- Modal do glossário (abre ao clicar no título da folha) ---------- */
+
+function docByCod(cod) {
+    return allDocs.find((d) => d.cod === cod) || null;
+}
+
+// A descrição do glossário junta definição + contexto + prazos + observação.
+// No modal, definição e prazos já têm seção própria: fica só o contexto.
+function glossaryContext(text, hasDefinition) {
+    const t = String(text || '');
+    const i = hasDefinition ? t.indexOf('Nesta tabela') : 0;
+    const start = i >= 0 ? i : 0;
+    const end = t.indexOf(' Prazos:', start);
+    return t.slice(start, end > start ? end : undefined).trim();
+}
+
+function glossaryModalHtml(node) {
+    const d = node.documento;
+    const perm = !d.eliminacao;
     const g = Search.entry(node.cod);
-    if (!g) return '';
-    const kws = (g.palavras_chave || []).map((k) =>
-        `<li title="peso ${esc(k.peso)}"><span>${esc(k.termo)}</span><small>${esc(Number(k.peso).toFixed(2))}</small></li>`).join('');
-    const sins = (g.sinonimos || []).map((t) => `<li>${esc(t)}</li>`).join('');
+    const esp = g && g.especie && Search.glossario && Search.glossario.especies
+        ? Search.glossario.especies[g.especie] : null;
+    const fontes = (Search.glossario && Search.glossario.meta && Search.glossario.meta.fontes) || {};
+    const trail = pathTo(node).slice(2, -1).map((n) =>
+        `<li>${hasNumericCode(n.cod) ? `<span>${esc(n.cod)}</span> ` : ''}${esc(n.descricao)}</li>`).join('');
+    const kws = g ? (g.palavras_chave || []).map((k) => `
+        <li><span class="gm__kw-term">${esc(k.termo)}</span>
+            <span class="gm__kw-bar" aria-hidden="true"><i style="width:${Math.round(Number(k.peso) * 100)}%"></i></span>
+            <small>${esc(Number(k.peso).toFixed(2))}</small></li>`).join('') : '';
+    const sins = g ? (g.sinonimos || []).map((t) => `<li>${esc(t)}</li>`).join('') : '';
+    const srcList = g && g.fonte_definicao
+        ? g.fonte_definicao.split(/;\s*/).map((k) => `<li><strong>${esc(k)}</strong>${fontes[k] ? `: ${esc(fontes[k])}` : ''}</li>`).join('')
+        : '';
+
     return `
-        <details class="doc__gloss">
-            <summary>Glossário: ${esc(g.especie || 'tipologia')}</summary>
-            <p class="gloss__desc">${esc(g.descricao)}</p>
-            ${sins ? `<p class="gloss__label">Sinônimos</p><ul class="gloss__syn">${sins}</ul>` : ''}
-            ${kws ? `<p class="gloss__label">Palavras-chave</p><ul class="gloss__kw">${kws}</ul>` : ''}
-            ${g.fonte_definicao ? `<p class="gloss__src">Fonte da definição: ${esc(g.fonte_definicao)}</p>` : ''}
-        </details>`;
+        <header class="gm__head">
+            <div class="gm__meta">
+                <span class="doc__cod">${esc(node.cod)}</span>
+                ${g && g.especie ? `<span class="gm__chip">${esc(g.especie)}</span>` : ''}
+            </div>
+            <button type="button" class="gm__close" data-gloss-close aria-label="Fechar">×</button>
+            <h2 id="glossModalTitle" class="gm__title">${esc(node.descricao)}</h2>
+            ${trail ? `<ol class="gm__trail" aria-label="Posição no plano de classificação">${trail}</ol>` : ''}
+        </header>
+        <div class="gm__body">
+            ${g ? `
+            <section class="gm__sec">
+                <h3>O que é</h3>
+                ${esp ? `<p class="gm__def"><strong>${esc(g.especie)}:</strong> ${esc(esp.definicao)}</p>` : ''}
+                <p>${esc(glossaryContext(g.descricao, !!esp))}</p>
+                ${g.revisar ? '<p class="gm__warn">A espécie desta tipologia não foi reconhecida automaticamente. A descrição precisa de revisão.</p>' : ''}
+            </section>` : `
+            <section class="gm__sec"><p class="gm__muted">${Search.hasGlossary() ? 'Esta tipologia ainda não tem entrada no glossário.' : 'Carregando glossário…'}</p></section>`}
+            <section class="gm__sec">
+                <h3>Prazos e destinação</h3>
+                <dl class="doc__fields gm__fields">
+                    <div><dt>${LABELS.vigencia}</dt><dd>${esc(formatPrazo(d.prazo_vigencia))}</dd></div>
+                    <div><dt>${LABELS.arquivo}</dt><dd>${esc(formatPrazo(d.unidade_atribuicao_arquivistica))}</dd></div>
+                    <div><dt>${LABELS.destinacao}</dt><dd class="dest ${perm ? 'dest--perm' : 'dest--elim'}">${perm ? LABELS.permanente : LABELS.eliminacao}</dd></div>
+                </dl>
+                ${d.obs ? `<p class="gm__obs"><span>${LABELS.obs}:</span> ${esc(d.obs)}</p>` : ''}
+            </section>
+            ${sins ? `<section class="gm__sec"><h3>Também chamado de</h3><ul class="gloss__syn">${sins}</ul></section>` : ''}
+            ${kws ? `<section class="gm__sec"><h3>Palavras-chave <small>(peso de 0 a 1)</small></h3><ul class="gm__kw">${kws}</ul></section>` : ''}
+            ${srcList ? `<section class="gm__sec gm__src"><h3>Fontes da definição</h3><ul>${srcList}</ul></section>` : ''}
+        </div>`;
+}
+
+function openGlossaryModal(cod) {
+    const node = docByCod(cod);
+    if (!node) return;
+    const dlg = $('glossModal');
+    dlg.innerHTML = glossaryModalHtml(node);
+    if (typeof dlg.showModal === 'function') {
+        if (!dlg.open) dlg.showModal();
+    } else {
+        dlg.setAttribute('open', '');
+    }
+    dlg.querySelector('.gm__close').focus();
+}
+
+function closeGlossaryModal() {
+    const dlg = $('glossModal');
+    if (typeof dlg.close === 'function' && dlg.open) dlg.close();
+    else dlg.removeAttribute('open');
 }
 
 function docHtml(node, terms = false) {
@@ -293,14 +378,13 @@ function docHtml(node, terms = false) {
                 <span class="doc__cod">${highlight(node.cod, terms)}</span>
                 <button type="button" class="btn-fav ${isFav ? 'is-fav' : ''}" data-fav="${esc(node.cod)}" aria-pressed="${isFav}" title="${isFav ? 'Remover dos favoritos' : 'Adicionar aos favoritos'}">${isFav ? '★' : '☆'}</button>
             </header>
-            <h3 class="doc__title">${highlight(node.descricao, terms)}</h3>
+            <h3 class="doc__title"><button type="button" class="doc__title-btn" data-gloss="${esc(node.cod)}" title="Ver o que é esta tipologia (glossário)">${highlight(node.descricao, terms)}</button></h3>
             <dl class="doc__fields">
                 <div><dt>${LABELS.vigencia}</dt><dd>${esc(formatPrazo(d.prazo_vigencia))}</dd></div>
                 <div><dt>${LABELS.arquivo}</dt><dd>${esc(formatPrazo(d.unidade_atribuicao_arquivistica))}</dd></div>
                 <div><dt>${LABELS.destinacao}</dt><dd class="dest ${perm ? 'dest--perm' : 'dest--elim'}">${perm ? LABELS.permanente : LABELS.eliminacao}</dd></div>
             </dl>
             ${d.obs ? `<p class="doc__obs"><span>${LABELS.obs}</span>${highlight(d.obs, terms)}</p>` : ''}
-            ${glossaryHtml(node)}
         </article>`;
 }
 
