@@ -13,23 +13,10 @@ const LABELS = {
     destinacao: 'Destinação final'
 };
 
-const PRIORITY_KEYWORDS = ['Dossiê', 'Processo', 'Contrato', 'Projeto', 'Relatório', 'Ofício', 'Memorando'];
-
-const SYNONYMS_MAP = {
-    'processo': ['expediente', 'autos', 'requerimento', 'dossie', 'procedimento', 'protocolo'],
-    'contrato': ['termo', 'convenio', 'acordo', 'ajuste'],
-    'relatorio': ['parecer', 'laudo', 'balanco', 'resumo'],
-    'oficio': ['carta', 'memorando', 'comunicado', 'notificacao'],
-    'dossie': ['prontuario', 'documentacao', 'colecao']
-};
-
-const PRIORITY_GROUPS = [
-    { key: 'processo', weight: 4, label: 'Documentos do tipo Processo (Alta Prioridade)' },
-    { key: 'both',     weight: 3, label: 'Palavra-chave no título e na observação' },
-    { key: 'title',    weight: 2, label: 'Palavra-chave no título' },
-    { key: 'obs',      weight: 1, label: 'Palavra-chave na observação' },
-    { key: 'none',     weight: 0, label: 'Demais resultados' }
-];
+// A pesquisa (palavras vazias, pesos e níveis de resultado) fica em search.js.
+// O app só chama o motor de busca: índice, glossário, pontuação e destaque ficam lá.
+const Search = window.TTDSearch.engine;
+const { TIERS } = window.TTDSearch;
 
 const MOBILE_QUERY = window.matchMedia('(max-width: 899px)');
 
@@ -38,6 +25,7 @@ let activeSelectionPath = [];
 let currentView = 'cascade';
 let searchTerms = [];
 let searchResults = [];
+let searchMeta = { ignored: [], partial: false, intent: null };
 let viewBeforeSearch = null;
 let favoriteDocs = new Set(JSON.parse(localStorage.getItem('fav_docs') || '[]'));
 let showingFavoritesOnly = false;
@@ -49,65 +37,7 @@ const $ = (id) => document.getElementById(id);
 
 /* ---------- Utilidades e Algoritmos de Busca ---------- */
 
-function esc(value) {
-    return String(value ?? '').replace(/[&<>"']/g, (c) => (
-        { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
-    ));
-}
-
-function normalize(text) {
-    return String(text ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-}
-
-function levenshteinDistance(a, b) {
-    if (a.length === 0) return b.length;
-    if (b.length === 0) return a.length;
-
-    const matrix = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1));
-    for (let i = 0; i <= a.length; i++) matrix[i][0] = i;
-    for (let j = 0; j <= b.length; j++) matrix[0][j] = j;
-
-    for (let i = 1; i <= a.length; i++) {
-        for (let j = 1; j <= b.length; j++) {
-            const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-            matrix[i][j] = Math.min(
-                matrix[i - 1][j] + 1,
-                matrix[i][j - 1] + 1,
-                matrix[i - 1][j - 1] + cost
-            );
-        }
-    }
-    return matrix[a.length][b.length];
-}
-
-function isFuzzyMatch(targetWord, queryTerm) {
-    if (targetWord.includes(queryTerm)) return true;
-    if (queryTerm.length < 4) return false;
-    const maxDistance = queryTerm.length > 7 ? 2 : 1;
-    return levenshteinDistance(targetWord, queryTerm) <= maxDistance;
-}
-
-const PRIORITY_RE = new RegExp(
-    '\\b(?:' + PRIORITY_KEYWORDS.map((k) => normalize(k).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')'
-);
-
-function weightOf(key) {
-    return PRIORITY_GROUPS.find((g) => g.key === key).weight;
-}
-
-function priorityWeight(node) {
-    const titleNorm = normalize(node.descricao);
-    const obsNorm = normalize(node.documento.obs);
-
-    if (titleNorm.includes('processo')) return weightOf('processo');
-
-    const inTitle = PRIORITY_RE.test(titleNorm);
-    const inObs = PRIORITY_RE.test(obsNorm);
-    if (inTitle && inObs) return weightOf('both');
-    if (inTitle) return weightOf('title');
-    if (inObs) return weightOf('obs');
-    return weightOf('none');
-}
+const esc = window.TTDSearch.esc;
 
 const hasDoc = (node) => node.documento !== null && node.documento !== undefined;
 const hasKids = (node) => Array.isArray(node.filhos) && node.filhos.length > 0;
@@ -142,8 +72,6 @@ function indexTree(node, parent = null) {
     node._parent = parent;
     node._id = String(indexTree.counter++);
     if (hasDoc(node)) {
-        node._search = normalize(`${node.cod} ${node.descricao} ${node.documento.obs || ''}`);
-        node._weight = priorityWeight(node);
         allDocs.push(node);
     }
     node._docs = hasDoc(node) ? 1 : 0;
@@ -178,6 +106,16 @@ document.addEventListener('DOMContentLoaded', () => {
         .then((data) => {
             treeData = data;
             indexTree(treeData);
+            // Pastas acima da folha (sem a raiz e sem "Área Meio/Fim").
+            Search.init(allDocs, (doc) => pathTo(doc).slice(2, -1).map((n) => n.descricao))
+                .then((ok) => {
+                    // Glossário chegou: refaz a busca em andamento e mostra os detalhes.
+                    if (ok) {
+                        $('searchInput').placeholder = 'Código, tipologia, sinônimo ou pergunta (ex.: posso eliminar folha de ponto?)';
+                        if (searchTerms.length) handleSearch($('searchInput').value);
+                        else renderApp();
+                    }
+                });
             activeSelectionPath = [treeData];
             switchView('cascade');
         })
@@ -324,40 +262,27 @@ function renderBreadcrumb() {
 
 /* ---------- Componentes da Interface ---------- */
 
-function highlight(text, terms) {
-    const s = String(text ?? '');
-    if (!terms || !terms.length) return esc(s);
-
-    let norm = '';
-    const map = [];
-    for (let i = 0; i < s.length; i++) {
-        const n = normalize(s[i]);
-        for (let k = 0; k < n.length; k++) { norm += n[k]; map.push(i); }
-    }
-
-    const ranges = [];
-    terms.forEach((t) => {
-        let from = 0;
-        let idx;
-        while ((idx = norm.indexOf(t, from)) !== -1) {
-            ranges.push([map[idx], map[idx + t.length - 1] + 1]);
-            from = idx + t.length;
-        }
-    });
-    ranges.sort((a, b) => a[0] - b[0]);
-
-    let out = '';
-    let last = 0;
-    for (const [a, b] of ranges) {
-        if (b <= last) continue;
-        const start = Math.max(a, last);
-        out += esc(s.slice(last, start)) + '<mark>' + esc(s.slice(start, b)) + '</mark>';
-        last = b;
-    }
-    return out + esc(s.slice(last));
+function highlight(text, active) {
+    return active ? Search.highlight(text) : esc(text);
 }
 
-function docHtml(node, terms = []) {
+function glossaryHtml(node) {
+    const g = Search.entry(node.cod);
+    if (!g) return '';
+    const kws = (g.palavras_chave || []).map((k) =>
+        `<li title="peso ${esc(k.peso)}"><span>${esc(k.termo)}</span><small>${esc(Number(k.peso).toFixed(2))}</small></li>`).join('');
+    const sins = (g.sinonimos || []).map((t) => `<li>${esc(t)}</li>`).join('');
+    return `
+        <details class="doc__gloss">
+            <summary>Glossário: ${esc(g.especie || 'tipologia')}</summary>
+            <p class="gloss__desc">${esc(g.descricao)}</p>
+            ${sins ? `<p class="gloss__label">Sinônimos</p><ul class="gloss__syn">${sins}</ul>` : ''}
+            ${kws ? `<p class="gloss__label">Palavras-chave</p><ul class="gloss__kw">${kws}</ul>` : ''}
+            ${g.fonte_definicao ? `<p class="gloss__src">Fonte da definição: ${esc(g.fonte_definicao)}</p>` : ''}
+        </details>`;
+}
+
+function docHtml(node, terms = false) {
     const d = node.documento;
     const perm = !d.eliminacao;
     const isFav = favoriteDocs.has(node.cod);
@@ -375,6 +300,7 @@ function docHtml(node, terms = []) {
                 <div><dt>${LABELS.destinacao}</dt><dd class="dest ${perm ? 'dest--perm' : 'dest--elim'}">${perm ? LABELS.permanente : LABELS.eliminacao}</dd></div>
             </dl>
             ${d.obs ? `<p class="doc__obs"><span>${LABELS.obs}</span>${highlight(d.obs, terms)}</p>` : ''}
+            ${glossaryHtml(node)}
         </article>`;
 }
 
@@ -557,32 +483,58 @@ function renderFavoritesView() {
 
 /* ---------- Mecanismo de Pesquisa ---------- */
 
-function resultHtml(doc) {
+function viaHtml(via) {
+    if (!via) return '';
+    return `<p class="result__via">Encontrado pelo glossário: ${esc(via.tipo)} “${Search.highlight(via.texto)}”</p>`;
+}
+
+function resultHtml(doc, via = null) {
     const folders = pathTo(doc).slice(1, -1).map((n) => esc(nodeLabel(n))).join(' › ');
     return `
         <div class="result">
             <p class="result__path">${folders}</p>
+            ${viaHtml(via)}
             ${docHtml(doc, searchTerms)}
         </div>`;
 }
 
 function resultsHtml() {
-    if (!searchResults.some((d) => d._weight > 0)) {
-        return `<div class="results">${searchResults.map(resultHtml).join('')}</div>`;
-    }
-
-    return PRIORITY_GROUPS.map((group) => {
-        const docs = searchResults.filter((d) => d._weight === group.weight);
+    return TIERS.map((tier) => {
+        const docs = searchResults.filter((r) => r.tier === tier.key);
         if (!docs.length) return '';
         return `
-            <section class="result-group result-group--${group.key}">
+            <section class="result-group result-group--${tier.key}">
                 <h3 class="result-group__title">
-                    <span>${esc(group.label)}</span>
+                    <span>${esc(tier.label)}</span>
                     <span class="result-group__count">${plural(docs.length, 'documento', 'documentos')}</span>
                 </h3>
-                <div class="results">${docs.map(resultHtml).join('')}</div>
+                <div class="results">${docs.map((r) => resultHtml(r.doc, r.tier === 'all-title' || r.tier === 'cod' ? null : r.via)).join('')}</div>
             </section>`;
     }).join('');
+}
+
+function searchHintHtml() {
+    const parts = [];
+    if (searchMeta.ignored.length) {
+        const list = [...new Set(searchMeta.ignored)].map((w) => `“${esc(w)}”`).join(', ');
+        parts.push(`Palavras ignoradas por serem muito comuns: ${list}.`);
+    }
+    const intent = searchMeta.intent;
+    if (intent && intent.destino) {
+        parts.push(intent.destino === 'eliminacao'
+            ? 'Entendi que você quer saber o que pode ser eliminado: as folhas com destinação “Eliminação” vêm primeiro.'
+            : 'Entendi que você procura guarda permanente: as folhas com destinação “Guarda permanente” vêm primeiro.');
+    }
+    if (intent && intent.prazo) {
+        parts.push('O prazo de vigência, o prazo no arquivo e a destinação aparecem em cada resultado.');
+    }
+    if (!Search.hasGlossary()) {
+        parts.push('Glossário não carregado: pesquisando só pela tabela.');
+    }
+    if (searchMeta.partial) {
+        parts.push('Nenhuma folha tem todas as palavras-chave; mostrando as mais próximas.');
+    }
+    return parts.length ? `<p class="list-head__hint list-head__hint--search">${parts.join(' ')}</p>` : '';
 }
 
 function renderSearchResults() {
@@ -603,6 +555,7 @@ function renderSearchResults() {
                 <div>
                     <h2 class="list-head__title">Resultados da busca</h2>
                     <p class="list-head__hint">${plural(total, 'documento encontrado', 'documentos encontrados')} para “${esc(typed)}”.</p>
+                    ${searchHintHtml()}
                 </div>
                 <div class="list-actions">
                     <button type="button" class="btn" data-action="clear-search">Limpar busca</button>
@@ -622,19 +575,13 @@ function clearSearch() {
 function handleSearch(query) {
     if (!treeData) return;
     const status = $('searchStatus');
-    const rawTerms = normalize(query).split(/\s+/).filter(Boolean);
-    
-    let expandedTerms = [...rawTerms];
-    rawTerms.forEach(t => {
-        if (SYNONYMS_MAP[t]) {
-            expandedTerms.push(...SYNONYMS_MAP[t]);
-        }
-    });
+    const outcome = Search.query(query);
 
-    searchTerms = rawTerms;
+    searchTerms = outcome ? query.trim().split(/\s+/).filter(Boolean) : [];
 
-    if (!rawTerms.length) {
+    if (!searchTerms.length) {
         searchResults = [];
+        Search.clear();
         status.textContent = '';
         if (viewBeforeSearch) {
             const previous = viewBeforeSearch;
@@ -650,19 +597,8 @@ function handleSearch(query) {
         viewBeforeSearch = currentView;
     }
 
-    searchResults = allDocs.filter((doc) => {
-        const textWords = doc._search.split(/\s+/);
-        
-        return rawTerms.every((queryTerm) => {
-            const related = [queryTerm, ...(SYNONYMS_MAP[queryTerm] || [])];
-            const hasExactOrSynonym = related.some(term => doc._search.includes(term));
-            if (hasExactOrSynonym) return true;
-
-            return textWords.some(word => isFuzzyMatch(word, queryTerm));
-        });
-    });
-
-    searchResults.sort((a, b) => b._weight - a._weight);
+    searchResults = outcome.results;
+    searchMeta = { ignored: outcome.parsed.ignored, partial: outcome.partial, intent: outcome.parsed.intent };
 
     status.textContent = searchResults.length
         ? plural(searchResults.length, 'resultado', 'resultados') + '.'
@@ -671,6 +607,6 @@ function handleSearch(query) {
     // Oculta obrigatoriamente a cascata durante a busca
     $('cascadeWrapper').hidden = true;
     $('listViewWrapper').hidden = false;
-    
+
     renderSearchResults();
 }
