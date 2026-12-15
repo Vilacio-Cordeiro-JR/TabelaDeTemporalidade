@@ -1,6 +1,7 @@
 {
   "cod": "ROOT",
   "descricao": "Sistema de Gestão Documental - TTD",
+  "fonte": "Decreto n. 4.999, de 26 de novembro de 2025 (Prefeitura do Município de Bertioga), Anexo I: Plano de Classificação e Tabela de Temporalidade de Documentos.",
   "documento": null,
   "filhos": [
     {
@@ -11,11 +12,13 @@
         {
           "cod": "001",
           "descricao": "ORGANIZAÇÃO ADMINISTRATIVA",
+          "escopo": "Esta função compreende as diretrizes e regulamentações internas, o funcionamento e as ações de planejamento e controle que possibilitam o andamento das rotinas administrativas dos diferentes órgãos da administração municipal, definindo as regras jurídico-administrativas da organização governamental e as estratégias para assegurar a defesa dos direitos de usuários do serviço público.",
           "documento": null,
           "filhos": [
             {
               "cod": "001.01",
               "descricao": "Apoio à administração pública",
+              "escopo": "Esta subfunção refere-se ao agendamento e acompanhamento de compromissos oficiais, bem como o controle da redação, do envio e da publicação de atos oficiais.",
               "documento": null,
               "filhos": [
                 {
@@ -182,7 +185,7 @@
                         "prazo_vigencia": "2",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
-                        "obs": "O resultado da votação está registrada na Ata de sessão."
+                        "obs": "O resultado da votação está registrado na Ata de sessão."
                       },
                       "filhos": []
                     },
@@ -248,7 +251,7 @@
                     },
                     {
                       "cod": "001.01.02.012",
-                      "descricao": "Registro de controle de atos da presidência",
+                      "descricao": "Registro de controle de atos do Gabinete do Prefeito",
                       "documento": {
                         "cod": "001.01.02.012",
                         "prazo_vigencia": "vigência",
@@ -267,6 +270,18 @@
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
                         "obs": null
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "001.01.02.014",
+                      "descricao": "Dossiê relativo ao controle de compromissos oficiais",
+                      "documento": {
+                        "cod": "001.01.02.014",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "1",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -312,6 +327,18 @@
                         "obs": "Vigência até a publicação da matéria."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "001.01.03.004",
+                      "descricao": "Expediente relativo à publicidade de atos oficiais",
+                      "documento": {
+                        "cod": "001.01.03.004",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "1",
+                        "eliminacao": true,
+                        "obs": "Vigência até a publicação do ato."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -320,6 +347,7 @@
             {
               "cod": "001.02",
               "descricao": "Ordenamento jurídico",
+              "escopo": "Esta subfunção refere-se ao cumprimento das determinações de caráter de direito administrativo organizatório que estabelecem as relações entre os órgãos, as funções e os agentes que irão desempenhá-las. Abrange as atividades de elaboração de atos administrativos, formalização de acordos bilaterais, habilitação jurídica e regulamentação fiscal dos órgãos, entidades e empresas, acompanhamento de ações judiciais, elaboração de pareceres, uniformização da jurisprudência administrativa e assessoramento técnico-legislativo.",
               "documento": null,
               "filhos": [
                 {
@@ -558,7 +586,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Trata-se de processo para elaboração de decreto, estatuto, codigo, regulamento, regimento, instrução normativa, resolução, deliberação, portaria. Vigência até aprovação da autoridade competente ou com a sua negativa."
+                        "obs": "Trata-se de processo para elaboração de decreto, estatuto, código, regulamento, regimento, instrução normativa, resolução, deliberação, portaria. Vigência até aprovação da autoridade competente ou com a sua negativa."
                       },
                       "filhos": []
                     }
@@ -589,7 +617,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "2",
                         "eliminacao": false,
-                        "obs": "Documento produzido em duas vias. Uma via instrui o processo e a outra via deve ser arquivada com os demais pareceres. A guarda permanente deve-se ao valor do documento para a jurisprudencia administrativa e a pesquisa."
+                        "obs": "Documento produzido em duas vias. Uma via instrui o processo e a outra via deve ser arquivada com os demais pareceres. A guarda permanente deve-se ao valor do documento para a jurisprudência administrativa e a pesquisa."
                       },
                       "filhos": []
                     },
@@ -601,7 +629,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "2",
                         "eliminacao": false,
-                        "obs": "Documento produzido em duas vias. Uma via instrui o processo e a outra via deve ser arquivada com os demais pareceres. A guarda permanente deve-se ao valor do documento para a jurisprudencia administrativa e a pesquisa."
+                        "obs": "Documento produzido em duas vias. Uma via instrui o processo e a outra via deve ser arquivada com os demais pareceres. A guarda permanente deve-se ao valor do documento para a jurisprudência administrativa e a pesquisa."
                       },
                       "filhos": []
                     },
@@ -671,6 +699,18 @@
                         "obs": "Vigência até o término do acordo bilateral."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "001.02.04.005",
+                      "descricao": "Processo de chamamento público",
+                      "documento": {
+                        "cod": "001.02.04.005",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Lei federal n.13.019/2014, Lei federal n. 14.133/2021, art.79 e Decreto federal n. 8.726/2016. A vigência esgota-se com a publicação da homologação do chamamento."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -711,7 +751,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Lei Federal n. 8.212/1991, art. 49, 49, § 2º, Lei  Federal  n. 11.941/2009, art. 26. Vigência até a expiração da validade do Certificado."
+                        "obs": "Lei Federal n. 8.212/1991, art. 49, 49, § 2º, Lei Federal n. 11.941/2009, art. 26. Vigência até a expiração da validade do Certificado."
                       },
                       "filhos": []
                     },
@@ -818,6 +858,7 @@
             {
               "cod": "001.03",
               "descricao": "Planejamento das ações de governo e controle dos serviços",
+              "escopo": "Esta subfunção refere-se à elaboração, com bases técnicas, de planos e diretrizes, permitindo o desenvolvimento de programas de governo com fins específicos, abrangendo também o acompanhamento sistemático e o controle da execução daqueles planos e diretrizes, bem como ações que assegurem a qualidade e a produtividade na prestação dos serviços públicos e a defesa dos direitos de seus usuários.",
               "documento": null,
               "filhos": [
                 {
@@ -879,6 +920,18 @@
                         "obs": "Vigência até atualização"
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "001.03.02.003",
+                      "descricao": "Expediente relativo ao alistamento de serviço militar",
+                      "documento": {
+                        "cod": "001.03.02.003",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "1",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -895,7 +948,7 @@
                         "prazo_vigencia": "2",
                         "unidade_atribuicao_arquivistica": "-",
                         "eliminacao": true,
-                        "obs": "Trata-se de segunda via, pois a primeira via foi encaminhado ao interessado."
+                        "obs": "Trata-se de segunda via, pois a primeira via foi encaminhada ao interessado."
                       },
                       "filhos": []
                     },
@@ -937,7 +990,7 @@
                     },
                     {
                       "cod": "001.03.03.005",
-                      "descricao": "Formulário de reclamação, denúncia,  sugestão e elogio",
+                      "descricao": "Formulário de reclamação, denúncia, sugestão e elogio",
                       "documento": {
                         "cod": "001.03.03.005",
                         "prazo_vigencia": "2",
@@ -979,7 +1032,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "2",
                         "eliminacao": true,
-                        "obs": "Vigência até  término da apuração. O parecer integra o Processo de apuração de denúncia ou reclamação."
+                        "obs": "Vigência até o término da apuração. O parecer integra o Processo de apuração de denúncia ou reclamação."
                       },
                       "filhos": []
                     },
@@ -1135,7 +1188,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Por tratar-se de documento eletrônico de guarda permanente, rotineiramente deverão ser extraídas cópias de segurança a serem armazenadas em ambiente seguro e em local diferente e fisicamente distante do armazenamento  do documento original.  Vigência até a descontinuidade do Sistema ou sua substituição."
+                        "obs": "Por tratar-se de documento eletrônico de guarda permanente, rotineiramente deverão ser extraídas cópias de segurança a serem armazenadas em ambiente seguro e em local diferente e fisicamente distante do armazenamento do documento original. Vigência até a descontinuidade do Sistema ou sua substituição."
                       },
                       "filhos": []
                     }
@@ -1244,7 +1297,7 @@
                     },
                     {
                       "cod": "001.03.04.009",
-                      "descricao": "Processo de constituição de comissão, conselho ou grupo de trabalho",
+                      "descricao": "Processo de constituição e acompanhamento de comissão, conselho ou grupo de trabalho",
                       "documento": {
                         "cod": "001.03.04.009",
                         "prazo_vigencia": "vigência",
@@ -1304,7 +1357,7 @@
                     },
                     {
                       "cod": "001.03.04.014",
-                      "descricao": "Relatório anual de atividades, programas, projetos ou ações do orgão, entidade ou empresa",
+                      "descricao": "Relatório anual de atividades, programas, projetos ou ações do órgão, entidade ou empresa",
                       "documento": {
                         "cod": "001.03.04.014",
                         "prazo_vigencia": "5",
@@ -1395,6 +1448,42 @@
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
                         "obs": "Vigência até elaboração de novo relatório"
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "001.03.04.022",
+                      "descricao": "Processo de eleição de membros para comitê ou conselho municipal",
+                      "documento": {
+                        "cod": "001.03.04.022",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "4",
+                        "eliminacao": true,
+                        "obs": "Vigência até a nova posse dos eleitos."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "001.03.04.023",
+                      "descricao": "Dossiê de acompanhamento das atividades de comitê ou conselho municipal",
+                      "documento": {
+                        "cod": "001.03.04.023",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "1",
+                        "eliminacao": false,
+                        "obs": "Vigência até a eleição de novo comitê ou Conselho."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "001.03.04.024",
+                      "descricao": "Processo de monitoramento, medição, análise e avaliação de atividades",
+                      "documento": {
+                        "cod": "001.03.04.024",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "A vigência esgota-se com o relatório final."
                       },
                       "filhos": []
                     }
@@ -1703,7 +1792,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Vigência definida no contrato. Projetos incluem o Programa - Recursos  do BNDES."
+                        "obs": "Vigência definida no contrato. Projetos incluem o Programa - Recursos do BNDES."
                       },
                       "filhos": []
                     },
@@ -1730,6 +1819,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "001.03.07.009",
+                      "descricao": "Processo relativo ao planejamento do desenvolvimento econômico",
+                      "documento": {
+                        "cod": "001.03.07.009",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -1740,11 +1841,13 @@
         {
           "cod": "002",
           "descricao": "COMUNICAÇÃO INSTITUCIONAL",
+          "escopo": "Esta função compreende o conjunto de procedimentos destinados a difundir informações sobre as políticas e sobre o funcionamento dos órgãos, de modo a torná-las claras e compreensíveis para diferentes públicos, internos e externos, além de definir estratégias de governo para estabelecer relações interinstitucionais.",
           "documento": null,
           "filhos": [
             {
               "cod": "002.01",
               "descricao": "Assessoria de Imprensa",
+              "escopo": "Esta subfunção refere-se ao acompanhamento das relações entre os órgãos governamentais e a imprensa escrita, falada e televisiva, por meio da redação, seleção e distribuição de press releases e de notícias, organização de entrevistas, elaboração de normas de redação e de declarações a serem divulgadas, bem como da cobertura dos eventos ou solenidades oficiais.",
               "documento": null,
               "filhos": [
                 {
@@ -1761,6 +1864,18 @@
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
                         "obs": "O clipping, em papel ou eletrônico,tem um valor imediato e eventual podendo ser eliminado na própria Unidade Produtora, de acordo com as conveniências administrativas."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "002.01.01.002",
+                      "descricao": "Dossiê relativo à divulgação das ações de governo",
+                      "documento": {
+                        "cod": "002.01.01.002",
+                        "prazo_vigencia": "1",
+                        "unidade_atribuicao_arquivistica": "0",
+                        "eliminacao": true,
+                        "obs": null
                       },
                       "filhos": []
                     }
@@ -1878,6 +1993,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "002.01.02.010",
+                      "descricao": "Expediente relativo à divulgação das ações de governo",
+                      "documento": {
+                        "cod": "002.01.02.010",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -1941,6 +2068,7 @@
             {
               "cod": "002.02",
               "descricao": "Cerimonial e relações públicas",
+              "escopo": "Esta subfunção refere-se ao conjunto de formalidades que devem ser obedecidas nas cerimônias oficiais, incluindo-se pessoal a ser convocado, normas para a execução de atos e serviços e todo o atendimento consular, além dos parâmetros de governo para o estabelecimento de relações institucionais.",
               "documento": null,
               "filhos": [
                 {
@@ -2139,6 +2267,7 @@
             {
               "cod": "002.03",
               "descricao": "Produção editorial",
+              "escopo": "Esta subfunção refere-se à edição de publicações oficiais ou de publicações editadas por órgãos públicos em parceria com outras entidades.",
               "documento": null,
               "filhos": [
                 {
@@ -2166,13 +2295,13 @@
                         "prazo_vigencia": "2",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Trata-se de publicações em geral, como livro, periódico, cartilha, roteiro, manual, folheto, fôlder, ﬂyer, cartaz institucional, vídeo, e-book. Um exemplar das publicações oﬁciais ou coedições (livros ou periódicos) dos órgãos e entidades da administração pública municipal deve ser encaminhado ao Arquivo Público do Município para guarda permanente e acesso público em sua Biblioteca."
+                        "obs": "Trata-se de publicações em geral, como livro, periódico, cartilha, roteiro, manual, folheto, folder, flyer, cartaz institucional, vídeo, e-book. Um exemplar das publicações oficiais ou coedições (livros ou periódicos) dos órgãos e entidades da administração pública municipal deve ser encaminhado ao Arquivo Público do Município para guarda permanente e acesso público em sua Biblioteca."
                       },
                       "filhos": []
                     },
                     {
                       "cod": "002.03.01.003",
-                      "descricao": "Projeto gráﬁco",
+                      "descricao": "Projeto gráfico",
                       "documento": {
                         "cod": "002.03.01.003",
                         "prazo_vigencia": "vigência",
@@ -2184,12 +2313,24 @@
                     },
                     {
                       "cod": "002.03.01.004",
-                      "descricao": "Prova do projeto gráﬁco",
+                      "descricao": "Prova do projeto gráfico",
                       "documento": {
                         "cod": "002.03.01.004",
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
+                        "obs": "Vigência até a publicação."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "002.03.01.005",
+                      "descricao": "Processo para elaboração de publicação oficial ou coedição",
+                      "documento": {
+                        "cod": "002.03.01.005",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "1",
+                        "eliminacao": false,
                         "obs": "Vigência até a publicação."
                       },
                       "filhos": []
@@ -2201,6 +2342,7 @@
             {
               "cod": "002.04",
               "descricao": "Promoção de eventos ou cerimônias oficiais",
+              "escopo": "Esta subfunção refere-se à organização de eventos como congressos, cursos, seminários, simpósios, encontros, feiras e exposições, bem como solenidades e recepções oficiais.",
               "documento": null,
               "filhos": [
                 {
@@ -2324,7 +2466,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "20",
                         "eliminacao": true,
-                        "obs": "A vigência esgota-se com a concessão das condecorações, medalhas e outras honoroficências. O expediente deverá ser aberto a cada solicitação de condecorações, medalhas e outras honorificências."
+                        "obs": "A vigência esgota-se com a concessão das condecorações, medalhas e outras honorificências. O expediente deverá ser aberto a cada solicitação de condecorações, medalhas e outras honorificências."
                       },
                       "filhos": []
                     },
@@ -2383,6 +2525,7 @@
             {
               "cod": "002.05",
               "descricao": "Propaganda e marketing",
+              "escopo": "Esta subfunção refere-se ao planejamento, criação e execução de atividades de propaganda e campanhas de publicidade, bem como à promoção de ações governamentais relativas à divulgação de determinados serviços públicos.",
               "documento": null,
               "filhos": [
                 {
@@ -2459,7 +2602,7 @@
                     },
                     {
                       "cod": "002.05.02.003",
-                      "descricao": "Processo de contratação de serviços  de publicidade e propaganda",
+                      "descricao": "Processo de contratação de serviços de publicidade e propaganda",
                       "documento": {
                         "cod": "002.05.02.003",
                         "prazo_vigencia": "Até a aprovação das contas",
@@ -2484,7 +2627,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Quando o serviço for terceirizado, a contratada deverá entregar os registros  ao contratante."
+                        "obs": "Quando o serviço for terceirizado, a contratada deverá entregar os registros ao contratante."
                       },
                       "filhos": []
                     },
@@ -2588,11 +2731,13 @@
         {
           "cod": "003",
           "descricao": "GESTÃO DE RECURSOS HUMANOS",
+          "escopo": "Esta função corresponde a coordenação das ações de recrutamento, seleção, desenvolvimento e capacitação, avaliação e acompanhamento da vida funcional dos funcionários ou servidores encarregados da execução de serviços públicos ou de natureza pública, dentro das hierarquias funcionais e dos regimes jurídicos aos quais se submetem.",
           "documento": null,
           "filhos": [
             {
               "cod": "003.01",
               "descricao": "Controle de frequência",
+              "escopo": "Esta subfunção refere-se ao registro da frequência, à concessão de horário de estudante e horário especial, à apuração do tempo de serviço para aposentadoria e expedição de certidões para comprovação de direitos.",
               "documento": null,
               "filhos": [
                 {
@@ -2800,7 +2945,19 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "10",
                         "eliminacao": true,
-                        "obs": "Decreto-Lei Federal n.  5.452/1943, art. 67, parágrafo único."
+                        "obs": "Decreto-Lei Federal n. 5.452/1943, art. 67, parágrafo único."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "003.01.01.018",
+                      "descricao": "Processo relativo ao registro de frequência",
+                      "documento": {
+                        "cod": "003.01.01.018",
+                        "prazo_vigencia": "1",
+                        "unidade_atribuicao_arquivistica": "60",
+                        "eliminacao": true,
+                        "obs": null
                       },
                       "filhos": []
                     }
@@ -2813,7 +2970,7 @@
                   "filhos": [
                     {
                       "cod": "003.01.02.001",
-                      "descricao": "Processo  de contagem de tempo serviço",
+                      "descricao": "Processo de contagem de tempo serviço",
                       "documento": {
                         "cod": "003.01.02.001",
                         "prazo_vigencia": "vigência",
@@ -2882,6 +3039,18 @@
                         "obs": "Instr. TCESP n. 02/2016, art. 56."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "003.01.02.007",
+                      "descricao": "Processo relativo aos atos de aposentadoria, reforma, pensão e disponibilidade",
+                      "documento": {
+                        "cod": "003.01.02.007",
+                        "prazo_vigencia": "1",
+                        "unidade_atribuicao_arquivistica": "60",
+                        "eliminacao": true,
+                        "obs": null
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -2890,6 +3059,7 @@
             {
               "cod": "003.02",
               "descricao": "Expediente de pessoal",
+              "escopo": "Esta subfunção refere-se à elaboração de atos administrativos relativos à vida funcional, às atividades de avaliação de desempenho, de elaboração de expedientes para concessão de vantagens e benefícios e aos procedimentos para apuração e aplicação de punição disciplinar.",
               "documento": null,
               "filhos": [
                 {
@@ -2965,7 +3135,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "6",
                         "eliminacao": true,
-                        "obs": "Vigência  até o relatório final conclusivo do processo."
+                        "obs": "Vigência até o relatório final conclusivo do processo."
                       },
                       "filhos": []
                     },
@@ -3254,7 +3424,7 @@
                     },
                     {
                       "cod": "003.02.02.022",
-                      "descricao": "Processo de concesão e incorporação de vantagens pecuniárias",
+                      "descricao": "Processo de concessão e incorporação de vantagens pecuniárias",
                       "documento": {
                         "cod": "003.02.02.022",
                         "prazo_vigencia": "vigência",
@@ -3754,7 +3924,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "10",
                         "eliminacao": true,
-                        "obs": "O processo de revisão deverá ser apensado ao processo administrativo ou ao processo de sindicância até o témino da apuração. Vigência até a conclusão da revisão.  A decisão deverá ser averbada no prontuário funcional."
+                        "obs": "O processo de revisão deverá ser apensado ao processo administrativo ou ao processo de sindicância até o término da apuração. Vigência até a conclusão da revisão. A decisão deverá ser averbada no prontuário funcional."
                       },
                       "filhos": []
                     },
@@ -3918,6 +4088,18 @@
                         "unidade_atribuicao_arquivistica": "2",
                         "eliminacao": true,
                         "obs": "CF art.7º, XXIX, Decreto-Lei Federal n. 5.452/1943 art.11. O documento integra Prontuário funcional."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "003.02.05.010",
+                      "descricao": "Processo relativo à elaboração de contrato de trabalho",
+                      "documento": {
+                        "cod": "003.02.05.010",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "60",
+                        "eliminacao": true,
+                        "obs": "Vigência até o rompimento do vínculo jurídico com a Prefeitura."
                       },
                       "filhos": []
                     }
@@ -4346,7 +4528,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "10",
                         "eliminacao": true,
-                        "obs": "Lei federal n. 5.172/1966 (Código Tributário) art. 150 §4º, 156  parágrafo único, 165, 168, 173, 174, parágrafo único. Lei Federal n. 8.213/1991."
+                        "obs": "Lei federal n. 5.172/1966 (Código Tributário) art. 150 §4º, 156 parágrafo único, 165, 168, 173, 174, parágrafo único. Lei Federal n. 8.213/1991."
                       },
                       "filhos": []
                     },
@@ -4429,6 +4611,7 @@
             {
               "cod": "003.03",
               "descricao": "Pagamento de pessoal",
+              "escopo": "Esta subfunção refere-se à elaboração dos expedientes necessários ao processamento da folha de pagamento e ao controle efetivo do pagamento.",
               "documento": null,
               "filhos": [
                 {
@@ -4810,7 +4993,7 @@
                     },
                     {
                       "cod": "003.03.01.032",
-                      "descricao": "Resumo da  folha de pagamento por Agência Bancária",
+                      "descricao": "Resumo da folha de pagamento por Agência Bancária",
                       "documento": {
                         "cod": "003.03.01.032",
                         "prazo_vigencia": "1",
@@ -4973,7 +5156,7 @@
                     },
                     {
                       "cod": "003.03.02.013",
-                      "descricao": "Processo de compensação previdênciária",
+                      "descricao": "Processo de compensação previdenciária",
                       "documento": {
                         "cod": "003.03.02.013",
                         "prazo_vigencia": "vigência",
@@ -5003,7 +5186,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "O documento é encaminhado pelo Derpartamento de Gestão de Pessoas para a Secretaria da Fazenda para pagamento e atualização de dados."
+                        "obs": "O documento é encaminhado pelo Departamento de Gestão de Pessoas para a Secretaria da Fazenda para pagamento e atualização de dados."
                       },
                       "filhos": []
                     },
@@ -5129,7 +5312,7 @@
                     },
                     {
                       "cod": "003.03.02.026",
-                      "descricao": "Recibo de envio da Declaração do Imposto Sobre  a  Renda Retido na Fonte - DIRF",
+                      "descricao": "Recibo de envio da Declaração do Imposto Sobre a Renda Retido na Fonte - DIRF",
                       "documento": {
                         "cod": "003.03.02.026",
                         "prazo_vigencia": "2",
@@ -5222,6 +5405,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "003.03.02.034",
+                      "descricao": "Processo relativo à elaboração de expedientes para a folha de pagamento",
+                      "documento": {
+                        "cod": "003.03.02.034",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "60",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -5230,6 +5425,7 @@
             {
               "cod": "003.04",
               "descricao": "Planejamento e formulação de políticas de recursos humanos",
+              "escopo": "Esta subfunção refere-se à elaboração de manuais de procedimentos, realização de estudos e pesquisas relativas aos padrões de lotação, de adequação dos quadros de pessoal, de planos de salários e programas de regimes de trabalho e da classificação e cadastro de cargos e funções.",
               "documento": null,
               "filhos": [
                 {
@@ -5455,6 +5651,7 @@
             {
               "cod": "003.05",
               "descricao": "Promoção do desenvolvimento social de funcionários e servidores",
+              "escopo": "Esta subfunção refere-se às atividades de promoção da qualidade de vida dos funcionários ou servidores, atendimento de suas necessidades básicas e de seus familiares.",
               "documento": null,
               "filhos": [
                 {
@@ -5572,6 +5769,7 @@
             {
               "cod": "003.06",
               "descricao": "Segurança e medicina do trabalho",
+              "escopo": "Esta subfunção refere-se às atividades relativas à avaliação da saúde do funcionário ou servidor, registro de ocorrências médicas, medicina do trabalho e prevenção de acidentes do trabalho.",
               "documento": null,
               "filhos": [
                 {
@@ -5635,7 +5833,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
-                        "obs": "Lei Federal n. 6.514/1977, art.160, §1º; Decreto Lei Federal n. 5.452/1943 (CLT); Portaria MT n. 3.214/1978; Portaria SSST n. 35/1983; NR-2, 2.4. Vigência até a realização de novo CAI,  sempre que houver modificações substanciais nas instalações ou nos equipamentos dos locais de trabalho."
+                        "obs": "Lei Federal n. 6.514/1977, art.160, §1º; Decreto Lei Federal n. 5.452/1943 (CLT); Portaria MT n. 3.214/1978; Portaria SSST n. 35/1983; NR-2, 2.4. Vigência até a realização de novo CAI, sempre que houver modificações substanciais nas instalações ou nos equipamentos dos locais de trabalho."
                       },
                       "filhos": []
                     },
@@ -5653,7 +5851,7 @@
                     },
                     {
                       "cod": "003.06.01.007",
-                      "descricao": "Dossiê de campanha  e semana de prevenção contra acidentes de trabalho - SIPAT",
+                      "descricao": "Dossiê de campanha e semana de prevenção contra acidentes de trabalho - SIPAT",
                       "documento": {
                         "cod": "003.06.01.007",
                         "prazo_vigencia": "4",
@@ -5755,7 +5953,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "20",
                         "eliminacao": true,
-                        "obs": "Lei Federal n. 9.528/1997, art.58, § 4º; Decreto-Lei Federal n. 5.452/1943 (CLT), Título II, Capítulo V;  Portaria MT n. 3.214/1978, NR 7, 7.4.5, 7.4.5.1; Instrução Normativa INSS/PRES n. 45/2010. Vigência até o fim das providências."
+                        "obs": "Lei Federal n. 9.528/1997, art.58, § 4º; Decreto-Lei Federal n. 5.452/1943 (CLT), Título II, Capítulo V; Portaria MT n. 3.214/1978, NR 7, 7.4.5, 7.4.5.1; Instrução Normativa INSS/PRES n. 45/2010. Vigência até o fim das providências."
                       },
                       "filhos": []
                     },
@@ -5996,13 +6194,13 @@
                     },
                     {
                       "cod": "003.06.02.008",
-                      "descricao": "Ordem de  Serviço de Segurança e Medicina do Trabalho - OSSMT",
+                      "descricao": "Ordem de Serviço de Segurança e Medicina do Trabalho - OSSMT",
                       "documento": {
                         "cod": "003.06.02.008",
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "20",
                         "eliminacao": true,
-                        "obs": "NR 1, 1.7 Alterada pela Portaria n.º 84, de 04/03/09)  Ministério do Trabalho e Emprego. Vigência até a elaboração de nova Ordem de Serviço."
+                        "obs": "NR 1, 1.7 Alterada pela Portaria n.º 84, de 04/03/09) Ministério do Trabalho e Emprego. Vigência até a elaboração de nova Ordem de Serviço."
                       },
                       "filhos": []
                     },
@@ -6061,6 +6259,7 @@
             {
               "cod": "003.07",
               "descricao": "Seleção e desenvolvimento de recursos humanos",
+              "escopo": "Esta subfunção refere-se à coordenação dos processos seletivos, concursos públicos, capacitação e qualificação dos funcionários e servidores públicos ou dos candidatos a cargos e funções nos diferentes órgãos.",
               "documento": null,
               "filhos": [
                 {
@@ -6112,7 +6311,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": false,
-                        "obs": "Intregram o Dossiê: requisição de treinamento aprovada, material didático, lista de presença, pesquisa de opinião de funcionários e material de divulgação. Vigência até a conclusão do curso."
+                        "obs": "Integram o Dossiê: requisição de treinamento aprovada, material didático, lista de presença, pesquisa de opinião de funcionários e material de divulgação. Vigência até a conclusão do curso."
                       },
                       "filhos": []
                     },
@@ -6269,7 +6468,7 @@
                     },
                     {
                       "cod": "003.07.02.008",
-                      "descricao": "Processo de abertura de processo seletivo para preechimento de função-atividade mediante admissão",
+                      "descricao": "Processo de abertura de processo seletivo para preenchimento de função-atividade mediante admissão",
                       "documento": {
                         "cod": "003.07.02.008",
                         "prazo_vigencia": "5",
@@ -6408,11 +6607,13 @@
         {
           "cod": "004",
           "descricao": "GESTÃO DE BENS MATERIAIS E PATRIMONIAIS",
+          "escopo": "Esta função corresponde à administração de bens móveis e imóveis do Município, compreendendo sua aquisição, controle, uso, alienação e inutilização, assim como a contratação e administração de serviços, nas mais diversas modalidades, previstas em legislação específica.",
           "documento": null,
           "filhos": [
             {
               "cod": "004.01",
               "descricao": "Controle de compras, serviços e obras",
+              "escopo": "Esta subfunção refere-se à administração das diferentes modalidades de aquisição de material de consumo ou permanente, seja por compra direta, adiantamento, licitação (concorrência, convite, tomada de preço, pregão), seja por doação, empréstimo, leasing ou permuta. Compreende também a administração das contratações de serviços e obras públicas por concorrência, por convite, por tomada de preços e as relações com os prestadores de serviços e fornecedores.",
               "documento": null,
               "filhos": [
                 {
@@ -6748,6 +6949,7 @@
             {
               "cod": "004.02",
               "descricao": "Controle de bens patrimoniais",
+              "escopo": "Esta subfunção refere-se às ações de registro, defesa, acompanhamento da utilização e arrolamento das baixas para inutilização ou alienação de bens patrimoniais do Município em suas diferentes modalidades (doação, cessão, transferência, permuta).",
               "documento": null,
               "filhos": [
                 {
@@ -7033,7 +7235,7 @@
                     },
                     {
                       "cod": "004.02.01.024",
-                      "descricao": "Processo de autorização para funcionário ou servidor dirigir veículo oﬁcial",
+                      "descricao": "Processo de autorização para funcionário ou servidor dirigir veículo oficial",
                       "documento": {
                         "cod": "004.02.01.024",
                         "prazo_vigencia": "vigência",
@@ -7051,7 +7253,7 @@
                         "prazo_vigencia": "Até a aprovação das contas",
                         "unidade_atribuicao_arquivistica": "12",
                         "eliminacao": true,
-                        "obs": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.6º, II e 89 ao 98;  Lei Complemetar Estadual n.709/1993, art. 41, §1º."
+                        "obs": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.6º, II e 89 ao 98; Lei Complementar Estadual n.709/1993, art. 41, §1º."
                       },
                       "filhos": []
                     },
@@ -7370,7 +7572,7 @@
                         "prazo_vigencia": "Até a aprovação das contas",
                         "unidade_atribuicao_arquivistica": "12",
                         "eliminacao": true,
-                        "obs": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.17, II e 89 ao 98; Lei Complemetar Estadual n. 709/1993, art. 41, §1º."
+                        "obs": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.17, II e 89 ao 98; Lei Complementar Estadual n. 709/1993, art. 41, §1º."
                       },
                       "filhos": []
                     },
@@ -7382,7 +7584,7 @@
                         "prazo_vigencia": "Até a aprovação das contas",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Lei Complemetar Estadual n. 709/1993."
+                        "obs": "Lei Complementar Estadual n. 709/1993."
                       },
                       "filhos": []
                     },
@@ -7394,7 +7596,7 @@
                         "prazo_vigencia": "Até a aprovação das contas",
                         "unidade_atribuicao_arquivistica": "12",
                         "eliminacao": true,
-                        "obs": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.17, II e 89 ao 98; Lei Complemetar Estadual n. 709/1993, art. 41, §1º."
+                        "obs": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.17, II e 89 ao 98; Lei Complementar Estadual n. 709/1993, art. 41, §1º."
                       },
                       "filhos": []
                     },
@@ -7668,6 +7870,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "004.02.03.007",
+                      "descricao": "Processo relativo à verificação e controle de estoque",
+                      "documento": {
+                        "cod": "004.02.03.007",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -7676,6 +7890,7 @@
             {
               "cod": "004.03",
               "descricao": "Controle do patrimônio imobiliário",
+              "escopo": "Esta subfunção refere-se às ações de aquisição de bens imóveis, nas mais diversas modalidades (compra, permuta, doação, dação em pagamento, desapropriação, adjudicação em execução de sentença, reintegração de posse, transferência, usucapião), bem como do cadastramento, conservação, alienação, locação e administração dos próprios do Município.",
               "documento": null,
               "filhos": [
                 {
@@ -8113,12 +8328,14 @@
         },
         {
           "cod": "005",
-          "descricao": "GESTÃO ORÇAMENTÁRIA E  FINANCEIRA",
+          "descricao": "GESTÃO ORÇAMENTÁRIA E FINANCEIRA",
+          "escopo": "Esta função compreende o cumprimento das diretrizes da política orçamentária e financeira por meio do planejamento orçamentário e da execução orçamentária e financeira no que se refere ao controle da execução, distribuição de recursos e alterações orçamentárias, até o pagamento de despesas e a prestação de contas.",
           "documento": null,
           "filhos": [
             {
               "cod": "005.01",
               "descricao": "Planejamento orçamentário",
+              "escopo": "Esta subfunção refere-se à fixação das diretrizes e formulação de propostas orçamentárias por meio da elaboração, consolidação e formalização de projetos de lei.",
               "documento": null,
               "filhos": [
                 {
@@ -8284,6 +8501,7 @@
             {
               "cod": "005.02",
               "descricao": "Execução orçamentária e financeira",
+              "escopo": "Esta subfunção refere-se às atividades de distribuição, acompanhamento, reserva de recursos, adiantamento de despesas, prestação de contas, pagamento de despesas, operações de crédito e pagamento da dívida pública, abrangendo todo o controle da contabilidade dos órgãos públicos da Administração Municipal.",
               "documento": null,
               "filhos": [
                 {
@@ -8324,6 +8542,18 @@
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
                         "obs": "Lei Complementar Estadual n. 709/1993, art. 41, § 1º."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "005.02.01.004",
+                      "descricao": "Processo relativo ao acompanhamento da execução orçamentária e financeira",
+                      "documento": {
+                        "cod": "005.02.01.004",
+                        "prazo_vigencia": "Até a aprovação das contas",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -8409,7 +8639,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Por tratar-se de documento eletrônico de guarda permanente, rotineiramente deverão ser extraídas cópias de segurança a serem armazenadas em ambiente seguro e em local diferente e fisicamente distante do armazenamento  do documento original. Vigência até a descontinuidade do Sistema ou sua substituição."
+                        "obs": "Por tratar-se de documento eletrônico de guarda permanente, rotineiramente deverão ser extraídas cópias de segurança a serem armazenadas em ambiente seguro e em local diferente e fisicamente distante do armazenamento do documento original. Vigência até a descontinuidade do Sistema ou sua substituição."
                       },
                       "filhos": []
                     },
@@ -8505,7 +8735,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Lei n. 5.172/1966 (CTN), art.173.  Vigência até o pagamento da multa ou resultado do recurso."
+                        "obs": "Lei n. 5.172/1966 (CTN), art.173. Vigência até o pagamento da multa ou resultado do recurso."
                       },
                       "filhos": []
                     },
@@ -8541,7 +8771,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": false,
-                        "obs": "Vigência até a elaboração de novo  mapa."
+                        "obs": "Vigência até a elaboração de novo mapa."
                       },
                       "filhos": []
                     },
@@ -8793,7 +9023,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Vigência durante a inscrição do municipio no programa."
+                        "obs": "Vigência durante a inscrição do município no programa."
                       },
                       "filhos": []
                     },
@@ -9712,7 +9942,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Vigência  até o ano do exercício."
+                        "obs": "Vigência até o ano do exercício."
                       },
                       "filhos": []
                     },
@@ -9791,7 +10021,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
-                        "obs": "Vigência até descisão final."
+                        "obs": "Vigência até decisão final."
                       },
                       "filhos": []
                     },
@@ -9803,7 +10033,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": false,
-                        "obs": "Vigência até descisão final."
+                        "obs": "Vigência até decisão final."
                       },
                       "filhos": []
                     },
@@ -9815,7 +10045,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
-                        "obs": "Vigência até descisão final."
+                        "obs": "Vigência até decisão final."
                       },
                       "filhos": []
                     },
@@ -10047,7 +10277,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Lei n. 5.172/1966 (CTN), art.173.  Vigência até a quitação do débito."
+                        "obs": "Lei n. 5.172/1966 (CTN), art.173. Vigência até a quitação do débito."
                       },
                       "filhos": []
                     },
@@ -10161,7 +10391,7 @@
                     },
                     {
                       "cod": "005.02.09.011",
-                      "descricao": "Processo para emissão de  Certidão de Inscrição Municipal - IM",
+                      "descricao": "Processo para emissão de Certidão de Inscrição Municipal - IM",
                       "documento": {
                         "cod": "005.02.09.011",
                         "prazo_vigencia": "vigência",
@@ -10392,7 +10622,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "10",
                         "eliminacao": true,
-                        "obs": "Vigênica até liberação do recurso."
+                        "obs": "Vigência até liberação do recurso."
                       },
                       "filhos": []
                     },
@@ -10404,7 +10634,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "10",
                         "eliminacao": true,
-                        "obs": "Lei n. 10.406/2002 (Código Civil), art. 205. Vigênica até liberação da verba."
+                        "obs": "Lei n. 10.406/2002 (Código Civil), art. 205. Vigência até liberação da verba."
                       },
                       "filhos": []
                     },
@@ -10949,6 +11179,18 @@
                         "obs": "Lei Complementar Federal n. 101/2000, arts. 48 e 52; Lei Federal n. 8.666/1993, arts. 89 ao 98; Lei Federal n. 10.028/2000, arts. 359-A ao 359-H; Decreto-Lei Federal n. 2.848/1940 (Código Penal), arts. 29 e 109; Lei Complementar Estadual n. 709/1993, art. 41, § 1º; Instr.TCESP n. 1/2002, art. 5º."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "005.02.14.018",
+                      "descricao": "Processo de prestação de contas de convênio, acordo, parceria ou cooperação técnica",
+                      "documento": {
+                        "cod": "005.02.14.018",
+                        "prazo_vigencia": "Até a aprovação das contas",
+                        "unidade_atribuicao_arquivistica": "12",
+                        "eliminacao": true,
+                        "obs": "Decreto-Lei n. 2.848/1940 (Código Penal), art.109, III. Processo aberto em decorrência de convênio, acordo, parceria, colaboração, fomento ou cooperação técnica que envolva repasses de recursos públicos e ao qual deve sempre fazer referência."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -11038,11 +11280,13 @@
         {
           "cod": "006",
           "descricao": "GESTÃO DE DOCUMENTOS E INFORMAÇÕES",
+          "escopo": "Esta função refere-se às políticas arquivísticas do órgão e aos procedimentos relativos à comunicação externa e interna, aos serviços de protocolo, arquivo e acesso aos documentos, bem como ao controle de acervos. Abrange, ainda, as ações de incorporação e utilização de tecnologias da informação.",
           "documento": null,
           "filhos": [
             {
               "cod": "006.01",
               "descricao": "Comunicação administrativa",
+              "escopo": "Esta subfunção refere-se às atividades relativas ao recebimento, registro, classificação, arquivamento, avaliação e descrição de documentos, assim como ao controle dos acervos arquivístico, bibliográfico, museológico ou artístico.",
               "documento": null,
               "filhos": [
                 {
@@ -11112,7 +11356,7 @@
                     },
                     {
                       "cod": "006.01.01.006",
-                      "descricao": "Formulário de empréstimo  de livros ou documentos",
+                      "descricao": "Formulário de empréstimo de livros ou documentos",
                       "documento": {
                         "cod": "006.01.01.006",
                         "prazo_vigencia": "vigência",
@@ -11214,7 +11458,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
-                        "obs": "Vigência até elaboração de  nova relação."
+                        "obs": "Vigência até elaboração de nova relação."
                       },
                       "filhos": []
                     },
@@ -11293,7 +11537,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "12",
                         "eliminacao": true,
-                        "obs": "Constam do Dossiê cópia do ato de criação da comissão, atas, ofícios, relatórios e demais documentos produzidos e recebidos pela Comissões Permanentes de Avaliação de Documentos - CPAD. Vigência até a extinção, dissolução, fusão, cisão, incorporação, transformação ou privatização do orgão/entidade."
+                        "obs": "Constam do Dossiê cópia do ato de criação da comissão, atas, ofícios, relatórios e demais documentos produzidos e recebidos pelas Comissões Permanentes de Avaliação de Documentos - CPAD. Vigência até a extinção, dissolução, fusão, cisão, incorporação, transformação ou privatização do órgão/entidade."
                       },
                       "filhos": []
                     },
@@ -11365,7 +11609,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": false,
-                        "obs": "Vigência até a assinatura do Termo de transferência de documentos. Integram o processo de transferência de documentos a Relação de transferência  de documentos, o Termo de transferência de documentos e seus instrumentos de controle e pesquisa."
+                        "obs": "Vigência até a assinatura do Termo de transferência de documentos. Integram o processo de transferência de documentos a Relação de transferência de documentos, o Termo de transferência de documentos e seus instrumentos de controle e pesquisa."
                       },
                       "filhos": []
                     },
@@ -11552,7 +11796,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Lei federal  n. 10.753/2003. Vigência até a baixa patrimonial."
+                        "obs": "Lei federal n. 10.753/2003. Vigência até a baixa patrimonial."
                       },
                       "filhos": []
                     },
@@ -11612,7 +11856,7 @@
                         "prazo_vigencia": "Até a aprovação das contas",
                         "unidade_atribuicao_arquivistica": "12",
                         "eliminacao": false,
-                        "obs": "Lei Federal n.8.666/1993, arts 14 ao 16 e 89 ao 98,Lei Federal n. 10.028/2000, arts. 359-A ao  359-H; Decreto-Lei Federal n.2.848/1940 (código penal), art.109."
+                        "obs": "Lei Federal n.8.666/1993, arts 14 ao 16 e 89 ao 98,Lei Federal n. 10.028/2000, arts. 359-A ao 359-H; Decreto-Lei Federal n.2.848/1940 (código penal), art.109."
                       },
                       "filhos": []
                     },
@@ -11636,7 +11880,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Vigência até a devolução do acervo arquivístico, bibliográfico, museológico ou artistíco."
+                        "obs": "Vigência até a devolução do acervo arquivístico, bibliográfico, museológico ou artístico."
                       },
                       "filhos": []
                     },
@@ -11756,7 +12000,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": false,
-                        "obs": "Lei Federal  n. 12.527/2011."
+                        "obs": "Lei Federal n. 12.527/2011."
                       },
                       "filhos": []
                     }
@@ -11893,6 +12137,18 @@
                         "obs": "Vigência até a elaboração de instrumentos técnicos de busca e acesso."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "006.01.05.006",
+                      "descricao": "Processo relativo à descrição de acervos",
+                      "documento": {
+                        "cod": "006.01.05.006",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "1",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -11987,6 +12243,7 @@
             {
               "cod": "006.02",
               "descricao": "Gestão de tecnologia da informação",
+              "escopo": "Esta subfunção refere-se ao controle da implantação, funcionamento e manutenção dos sistemas informatizados e dos equipamentos eletrônicos, bem como às atividades de desenvolvimento de programas de computador e de vistoria e proteção à integridade dos documentos eletrônicos.",
               "documento": null,
               "filhos": [
                 {
@@ -12364,7 +12621,7 @@
                         "prazo_vigencia": "5",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
-                        "obs": "Lei Federal n. 12.965/2014. Registro de acesso  e alteração em sistema de infraestrutura do ambiente de Tecnologia da Informação."
+                        "obs": "Lei Federal n. 12.965/2014. Registro de acesso e alteração em sistema de infraestrutura do ambiente de Tecnologia da Informação."
                       },
                       "filhos": []
                     },
@@ -12376,7 +12633,7 @@
                         "prazo_vigencia": "5",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
-                        "obs": "Lei Federal n. 12.965/2014. Registro com os acessos dos usuários à Internet a partir da rede fornecida pelo orgão ou entidade."
+                        "obs": "Lei Federal n. 12.965/2014. Registro com os acessos dos usuários à Internet a partir da rede fornecida pelo órgão ou entidade."
                       },
                       "filhos": []
                     },
@@ -12415,6 +12672,18 @@
                         "obs": "Vigência até o vencimento da senha."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "006.02.03.007",
+                      "descricao": "Processo relativo à vistoria e controle da integridade de sistemas de informática",
+                      "documento": {
+                        "cod": "006.02.03.007",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "12",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -12423,6 +12692,7 @@
             {
               "cod": "006.03",
               "descricao": "Promoção do acesso à informação",
+              "escopo": "Esta subfunção refere-se às atividades relativas à busca, fornecimento e controle de documentos e informações pelos órgãos e entidades da Administração Pública Municipal.",
               "documento": null,
               "filhos": [
                 {
@@ -12517,7 +12787,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": false,
-                        "obs": "Trata-se de relação anual, a ser publicada pelasautoridades máximas de órgãos e entidades, de documentos  dados e informações classificadas ou reclassificadas no período, como sigilosas ou pessoais, com identificação para referência futura."
+                        "obs": "Trata-se de relação anual, a ser publicada pelasautoridades máximas de órgãos e entidades, de documentos dados e informações classificadas ou reclassificadas no período, como sigilosas ou pessoais, com identificação para referência futura."
                       },
                       "filhos": []
                     },
@@ -12556,6 +12826,18 @@
                         "obs": "Lei Federal n. 12.527/2011"
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "006.03.02.007",
+                      "descricao": "Dossiê relativo ao controle de restrição de acesso",
+                      "documento": {
+                        "cod": "006.03.02.007",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -12573,11 +12855,13 @@
         {
           "cod": "011",
           "descricao": "GESTÃO DA POLÍTICA AMBIENTAL E TERRITORIAL",
+          "escopo": "Esta função corresponde à formulação e implementação de políticas públicas para a melhoria das condições ambientais do município, incluindo as políticas de planejamento urbano, uso e ocupação do solo e gestão de resíduos sólidos.",
           "documento": null,
           "filhos": [
             {
               "cod": "011.01",
               "descricao": "Administração de cemitérios",
+              "escopo": "Esta subfunção consiste no controle administrativo de cemitérios e no registro dos diversos serviços funerários.",
               "documento": null,
               "filhos": [
                 {
@@ -12728,6 +13012,18 @@
                         "obs": "Vigência até elaboração de novo relatório."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "011.01.01.013",
+                      "descricao": "Processo relativo à compra, venda ou uso de terreno em cemitério",
+                      "documento": {
+                        "cod": "011.01.01.013",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "20",
+                        "eliminacao": false,
+                        "obs": "A vigência esgota-se com a venda ou o término do uso do terreno ou jazigo."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -12736,6 +13032,7 @@
             {
               "cod": "011.02",
               "descricao": "Desenvolvimento urbano",
+              "escopo": "Esta subfunção consiste no estudo do planejamento urbano, no controle das diversas formas de intervenção urbanística, dos cadastros de imóveis em área urbana e rural, da prestação de serviços de zeladoria municipal, fiscalização e regularização de edificações, obras particulares, aeródromos e propriedade de conjuntos habitacionais.",
               "documento": null,
               "filhos": [
                 {
@@ -13135,6 +13432,18 @@
                         "obs": "Vigência até a conclusão da obra."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "011.02.04.008",
+                      "descricao": "Processo relativo à drenagem, saneamento e canalização de rios e córregos",
+                      "documento": {
+                        "cod": "011.02.04.008",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "2",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -13279,6 +13588,18 @@
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
                         "obs": "Vigência até a conclusão do projeto."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "011.02.06.009",
+                      "descricao": "Processo relativo à iluminação pública",
+                      "documento": {
+                        "cod": "011.02.06.009",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -13639,7 +13960,7 @@
                     },
                     {
                       "cod": "011.02.07.030",
-                      "descricao": "Relatorio mensal de ITBI",
+                      "descricao": "Relatório mensal de ITBI",
                       "documento": {
                         "cod": "011.02.07.030",
                         "prazo_vigencia": "vigência",
@@ -13814,7 +14135,7 @@
                     },
                     {
                       "cod": "011.02.08.014",
-                      "descricao": "Processo de emissão de certidão de  projeto aprovado",
+                      "descricao": "Processo de emissão de certidão de projeto aprovado",
                       "documento": {
                         "cod": "011.02.08.014",
                         "prazo_vigencia": "vigência",
@@ -14141,7 +14462,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Vigênca até alteração da legislação."
+                        "obs": "Vigência até alteração da legislação."
                       },
                       "filhos": []
                     },
@@ -14288,6 +14609,18 @@
                         "obs": "Vigência até a aprovação de novo plano."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "011.02.11.015",
+                      "descricao": "Processo relativo ao planejamento urbano",
+                      "documento": {
+                        "cod": "011.02.11.015",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -14350,6 +14683,18 @@
                         "obs": "Vigência até o encerramento contrato."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "011.02.13.003",
+                      "descricao": "Processo relativo à regularização de propriedade de conjunto habitacional",
+                      "documento": {
+                        "cod": "011.02.13.003",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Vigência até a regularização."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -14358,6 +14703,7 @@
             {
               "cod": "011.03",
               "descricao": "Preservação e conservação ambiental",
+              "escopo": "Esta subfunção consiste no controle, manejo e fiscalização ambiental no território do município.",
               "documento": null,
               "filhos": [
                 {
@@ -14560,7 +14906,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Lei Estadual n. 12.300/2006, art. 62; Decreto Estadual n. 8.468/1976, art. 78; Resolução SMA n. 48, art.  5º; Decreto Estadual n. 60.342/2014, art. 42; Decreto federal  n. 6.514/2008, art. 21; Lei Federal n. 9.605/1998. Vigência até o cumprimento da penalidade. ."
+                        "obs": "Lei Estadual n. 12.300/2006, art. 62; Decreto Estadual n. 8.468/1976, art. 78; Resolução SMA n. 48, art. 5º; Decreto Estadual n. 60.342/2014, art. 42; Decreto federal n. 6.514/2008, art. 21; Lei Federal n. 9.605/1998. Vigência até o cumprimento da penalidade. ."
                       },
                       "filhos": []
                     },
@@ -14608,7 +14954,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Decreto-Lei n. 20.910/1932, art. 1º. Vigência até  o cancelamento da multa ou a quitação da obrigação."
+                        "obs": "Decreto-Lei n. 20.910/1932, art. 1º. Vigência até o cancelamento da multa ou a quitação da obrigação."
                       },
                       "filhos": []
                     },
@@ -14632,7 +14978,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Lei Federal n. 9.873/1999, art. 1º-A. Vigência até  a quitação da obrigação ou seu cancelamento."
+                        "obs": "Lei Federal n. 9.873/1999, art. 1º-A. Vigência até a quitação da obrigação ou seu cancelamento."
                       },
                       "filhos": []
                     },
@@ -14711,7 +15057,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Vigência até a  renovação ou suspensão da licença."
+                        "obs": "Vigência até a renovação ou suspensão da licença."
                       },
                       "filhos": []
                     },
@@ -14723,7 +15069,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "4",
                         "eliminacao": true,
-                        "obs": "Lei Federal n. 9.605/1998,  art. 32. Caso o documento integre um documento composto, seguirá sua temporalidade e destinação."
+                        "obs": "Lei Federal n. 9.605/1998, art. 32. Caso o documento integre um documento composto, seguirá sua temporalidade e destinação."
                       },
                       "filhos": []
                     },
@@ -14735,7 +15081,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "4",
                         "eliminacao": true,
-                        "obs": "Lei Federal n. 9.605/1998,  art. 32. Caso o documento integre um documento composto, seguirá sua temporalidade e destinação."
+                        "obs": "Lei Federal n. 9.605/1998, art. 32. Caso o documento integre um documento composto, seguirá sua temporalidade e destinação."
                       },
                       "filhos": []
                     }
@@ -14746,6 +15092,7 @@
             {
               "cod": "011.04",
               "descricao": "Zoneamento, uso e ocupação do solo",
+              "escopo": "Esta subfunção consiste no controle e regularização do parcelamento e uso do solo.",
               "documento": null,
               "filhos": [
                 {
@@ -15032,7 +15379,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "2",
                         "eliminacao": false,
-                        "obs": "Vigência até a regullarização do loteamento."
+                        "obs": "Vigência até a regularização do loteamento."
                       },
                       "filhos": []
                     }
@@ -15043,6 +15390,7 @@
             {
               "cod": "011.05",
               "descricao": "Controle e fiscalização do descarte de resíduos sólidos",
+              "escopo": "Esta subfunção consiste no controle ambiental de aterros sanitários, monitoramento e fiscalização do descarte de resíduos sólidos.",
               "documento": null,
               "filhos": [
                 {
@@ -15094,7 +15442,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "10",
                         "eliminacao": false,
-                        "obs": "Decreto Estadual n. 47.400/2002, art. 2º, III; Resolução CONAMA n. 237/1997, art. 18, III, §3º. Vigência até  elaboração de novo relatório."
+                        "obs": "Decreto Estadual n. 47.400/2002, art. 2º, III; Resolução CONAMA n. 237/1997, art. 18, III, §3º. Vigência até a elaboração de novo relatório."
                       },
                       "filhos": []
                     }
@@ -15243,6 +15591,18 @@
                         "obs": "Lei Federal n. 8.078/1990 (Código de Defesa do Consumidor), art. 27. Vigência até o encerramento do livro ou, caso o registro seja feito em planilha, ao final de cada ano."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "011.05.03.004",
+                      "descricao": "Processo relativo ao monitoramento da gestão e do descarte de resíduos",
+                      "documento": {
+                        "cod": "011.05.03.004",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "10",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -15253,11 +15613,13 @@
         {
           "cod": "012",
           "descricao": "GESTÃO DA POLÍTICA CULTURAL",
+          "escopo": "Esta função corresponde à formulação e implementação de políticas públicas visando à preservação do patrimônio cultural, ao estímulo à produção artística e na garantia de acesso aos bens e eventos culturais para a população do município, em toda a sua diversidade.",
           "documento": null,
           "filhos": [
             {
               "cod": "012.01",
               "descricao": "Gestão de equipamentos culturais",
+              "escopo": "Esta subfunção consiste no controle da disponibilização dos equipamentos públicos para atividades culturais.",
               "documento": null,
               "filhos": [
                 {
@@ -15300,6 +15662,18 @@
                         "obs": "Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "012.01.01.004",
+                      "descricao": "Dossiê relativo à disponibilização de equipamentos públicos para atividades culturais",
+                      "documento": {
+                        "cod": "012.01.01.004",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "2",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -15308,6 +15682,7 @@
             {
               "cod": "012.02",
               "descricao": "Gestão de recursos e projetos de incentivo fiscal à cultura e ao turismo",
+              "escopo": "Esta subfunção consiste no controle dos recursos e projetos de incentivo fiscal à cultura e ao turismo local.",
               "documento": null,
               "filhos": [
                 {
@@ -15370,6 +15745,7 @@
             {
               "cod": "012.03",
               "descricao": "Preservação e controle do patrimônio histórico e cultural",
+              "escopo": "Esta subfunção consiste na preservação e controle do patrimônio histórico e cultural do município.",
               "documento": null,
               "filhos": [
                 {
@@ -15539,6 +15915,18 @@
                         "obs": "Vigência até modificação ou execução do projeto."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "012.03.02.004",
+                      "descricao": "Processo relativo à realização de pesquisa e difusão cultural",
+                      "documento": {
+                        "cod": "012.03.02.004",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "0",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -15547,6 +15935,7 @@
             {
               "cod": "012.04",
               "descricao": "Promoção e fomento da cultura",
+              "escopo": "Esta subfunção consiste na avaliação de projetos culturais, na realização de cursos, oficinas e eventos, visando à promoção e difusão cultural no município.",
               "documento": null,
               "filhos": [
                 {
@@ -15586,7 +15975,7 @@
                         "prazo_vigencia": "Até a aprovação das contas",
                         "unidade_atribuicao_arquivistica": "3",
                         "eliminacao": false,
-                        "obs": "Lei Federal n. 8.313/1991;  Lei Federal n. 8.685/1993;  Lei Federal n.10.406/2002 (Código Civil), art. 206, §3º."
+                        "obs": "Lei Federal n. 8.313/1991; Lei Federal n. 8.685/1993; Lei Federal n.10.406/2002 (Código Civil), art. 206, §3º."
                       },
                       "filhos": []
                     },
@@ -15610,7 +15999,7 @@
                         "prazo_vigencia": "Até a aprovação das contas",
                         "unidade_atribuicao_arquivistica": "3",
                         "eliminacao": false,
-                        "obs": "Lei Federal n. 8.313/1991;  Lei Federal n. 8.685/1993;  Lei Federal n.10.406/2002 (Código Civil), art. 206, §3º."
+                        "obs": "Lei Federal n. 8.313/1991; Lei Federal n. 8.685/1993; Lei Federal n.10.406/2002 (Código Civil), art. 206, §3º."
                       },
                       "filhos": []
                     },
@@ -15646,7 +16035,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
-                        "obs": "Vigência até a seleção do proposta. Se o documento integrar um processo, deve seguir a destinação deste."
+                        "obs": "Vigência até a seleção da proposta. Se o documento integrar um processo, deve seguir a destinação deste."
                       },
                       "filhos": []
                     }
@@ -15990,7 +16379,7 @@
                     },
                     {
                       "cod": "012.04.03.011",
-                      "descricao": "Portifólio de artista",
+                      "descricao": "Portfólio de artista",
                       "documento": {
                         "cod": "012.04.03.011",
                         "prazo_vigencia": "vigência",
@@ -16014,7 +16403,7 @@
                     },
                     {
                       "cod": "012.04.03.013",
-                      "descricao": "Registro fotográfico de atividade  cultural",
+                      "descricao": "Registro fotográfico de atividade cultural",
                       "documento": {
                         "cod": "012.04.03.013",
                         "prazo_vigencia": "vigência",
@@ -16081,11 +16470,13 @@
         {
           "cod": "013",
           "descricao": "GESTÃO DA POLÍTICA DE ABASTECIMENTO ALIMENTAR",
+          "escopo": "Esta função corresponde ao controle, gerenciamento e fiscalização, administrativa e sanitária, de sacolões e feiras livres no município.",
           "documento": null,
           "filhos": [
             {
               "cod": "013.01",
               "descricao": "Cadastramento, gerenciamento e fiscalização de sacolões e feiras livres",
+              "escopo": "Esta subfunção consiste no controle e na fiscalização administrativa de sacolões e feiras livres.",
               "documento": null,
               "filhos": [
                 {
@@ -16221,7 +16612,19 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
-                        "obs": "Vigência  até atualização."
+                        "obs": "Vigência até atualização."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "013.01.01.012",
+                      "descricao": "Processo relativo ao cadastramento e controle de feiras e comércio livre",
+                      "documento": {
+                        "cod": "013.01.01.012",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -16232,6 +16635,7 @@
             {
               "cod": "013.02",
               "descricao": "Inspeção de higiene sanitária de alimentos, produtores e produtos",
+              "escopo": "Esta subfunção consiste na realização de inspeção sanitária de alimentos, produtores e produtos.",
               "documento": null,
               "filhos": [
                 {
@@ -16274,6 +16678,18 @@
                         "obs": "Vigência até elaboração de novo relatório."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "013.02.01.004",
+                      "descricao": "Processo relativo à vigilância sanitária",
+                      "documento": {
+                        "cod": "013.02.01.004",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -16284,11 +16700,13 @@
         {
           "cod": "014",
           "descricao": "GESTÃO DA POLÍTICA DE ASSISTÊNCIA SOCIAL E PROMOÇÃO DA CIDADANIA",
+          "escopo": "Esta função compreende o planejamento, execução e monitoramento das ações relativas à implementação das políticas de assistência e desenvolvimento social e de programas de proteção social do município.",
           "documento": null,
           "filhos": [
             {
               "cod": "014.01",
               "descricao": "Coordenação de políticas e programas sociais",
+              "escopo": "Esta subfunção consiste na coordenação e execução de ações voltadas ao atendimento das demandas sociais da população do município.",
               "documento": null,
               "filhos": [
                 {
@@ -16343,12 +16761,24 @@
                         "obs": "Vigência até atualização do cadastro."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "014.01.01.005",
+                      "descricao": "Expediente relativo ao apoio a projetos sociais e de cidadania",
+                      "documento": {
+                        "cod": "014.01.01.005",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
                 {
                   "cod": "014.01.02",
-                  "descricao": "Controle de fonecimento de materiais, aparelhos, auxílios e benefícios",
+                  "descricao": "Controle de fornecimento de materiais, aparelhos, auxílios e benefícios",
                   "documento": null,
                   "filhos": [
                     {
@@ -16495,6 +16925,18 @@
                       "descricao": "Relatório social dos beneficiários",
                       "documento": {
                         "cod": "014.01.03.007",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até elaboração de novo relatório."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "014.01.03.008",
+                      "descricao": "Expediente relativo ao controle de repasse de recursos",
+                      "documento": {
+                        "cod": "014.01.03.008",
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": false,
@@ -16650,6 +17092,18 @@
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
                         "obs": "Vigência até a conclusão da capacitação."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "014.01.04.013",
+                      "descricao": "Dossiê relativo ao fomento às atividades de geração de emprego",
+                      "documento": {
+                        "cod": "014.01.04.013",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -16817,7 +17271,8 @@
             },
             {
               "cod": "014.02",
-              "descricao": "Coordenação de políticas e programas sociais",
+              "descricao": "Coordenação de programas de proteção social",
+              "escopo": "Esta subfunção consiste no controle e no monitoramento de programas de proteção social à população do município.",
               "documento": null,
               "filhos": [
                 {
@@ -16941,7 +17396,9 @@
                         "prazo_vigencia": "4",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
-                        "obs": null
+                        "obs": "Inativado, utilizar 001.03.04.022. Item inativado com base na alteração da tabela de temporalidade do estado de São Paulo.",
+                        "inativo": true,
+                        "substituido_por": "001.03.04.022"
                       },
                       "filhos": []
                     },
@@ -17088,6 +17545,18 @@
                         "obs": "Vigência até elaboração do relatório anual."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "014.02.01.023",
+                      "descricao": "Dossiê relativo ao gerenciamento e controle de programas de proteção social",
+                      "documento": {
+                        "cod": "014.02.01.023",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "10",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -17116,7 +17585,9 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "3",
                         "eliminacao": true,
-                        "obs": null
+                        "obs": "Inativado, utilizar 001.03.04.023. Item inativado com base na alteração da tabela de temporalidade do estado de São Paulo.",
+                        "inativo": true,
+                        "substituido_por": "001.03.04.023"
                       },
                       "filhos": []
                     },
@@ -17465,11 +17936,13 @@
         {
           "cod": "015",
           "descricao": "GESTÃO DA POLÍTICA DE EDUCAÇÃO PÚBLICA",
+          "escopo": "Esta função compreende a coordenação e execução da política da educação em nível municipal, por meio da promoção do ensino-aprendizagem e da sua supervisão, do monitoramento e avaliação de resultados da educação, objetivando o pleno desenvolvimento do educando. Consiste também na autorização de funcionamento e monitoramento de cursos e estabelecimentos particulares de ensino.",
           "documento": null,
           "filhos": [
             {
               "cod": "015.01",
               "descricao": "Administração de estabelecimentos escolares",
+              "escopo": "Esta subfunção consiste na administração de estabelecimentos escolares, na autorização de funcionamento de cursos e estabelecimentos particulares, além do controle de repasse de verbas para a promoção da educação.",
               "documento": null,
               "filhos": [
                 {
@@ -17582,6 +18055,18 @@
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
                         "obs": "Por tratar-se de documento eletrônico de guarda permanente, rotineiramente deverão ser extraídas cópias de segurança a serem armazenadas em ambiente seguro e em local diferente e fisicamente distante do armazenamento do documento original. Vigência até a substituição ou descontinuidade do Sistema."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "015.01.01.010",
+                      "descricao": "Processo relativo ao apoio administrativo de estabelecimentos escolares",
+                      "documento": {
+                        "cod": "015.01.01.010",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "10",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -17754,6 +18239,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "015.01.03.003",
+                      "descricao": "Dossiê relativo ao controle de repasse de verbas para promoção da educação",
+                      "documento": {
+                        "cod": "015.01.03.003",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -17762,6 +18259,7 @@
             {
               "cod": "015.02",
               "descricao": "Gerenciamento da alimentação escolar",
+              "escopo": "Esta subfunção consiste no controle da merenda escolar e dos repasses de recursos destinados à alimentação escolar.",
               "documento": null,
               "filhos": [
                 {
@@ -17924,6 +18422,18 @@
                         "obs": "Vigência até atendimento da solicitação."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "015.02.01.014",
+                      "descricao": "Dossiê relativo ao controle da merenda escolar",
+                      "documento": {
+                        "cod": "015.02.01.014",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -17979,6 +18489,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "015.02.02.005",
+                      "descricao": "Expediente relativo ao controle de repasses e recursos financeiros para a alimentação escolar",
+                      "documento": {
+                        "cod": "015.02.02.005",
+                        "prazo_vigencia": "1",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": null
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -17987,6 +18509,7 @@
             {
               "cod": "015.03",
               "descricao": "Gerenciamento da vida escolar",
+              "escopo": "Esta subfunção consiste no acompanhamento da vida escolar, sua regularização e certificação, na coordenação dos estágios profissionalizantes, no apoio didáticopedagógico e na regularização das atividades docentes.",
               "documento": null,
               "filhos": [
                 {
@@ -18065,6 +18588,18 @@
                         "obs": "Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "015.03.01.007",
+                      "descricao": "Expediente relativo ao acompanhamento da vida escolar dos alunos",
+                      "documento": {
+                        "cod": "015.03.01.007",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "80",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -18094,6 +18629,18 @@
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
                         "obs": "Vigência até a atualização."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "015.03.02.003",
+                      "descricao": "Expediente relativo ao apoio didático-pedagógico",
+                      "documento": {
+                        "cod": "015.03.02.003",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "0",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -18148,7 +18695,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
-                        "obs": "Vigência até o fim  do ano letivo."
+                        "obs": "Vigência até o fim do ano letivo."
                       },
                       "filhos": []
                     },
@@ -18197,6 +18744,18 @@
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
                         "obs": "O documento deve integrar o Prontuário do estagiário."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "015.03.03.009",
+                      "descricao": "Dossiê relativo à coordenação de estágios profissionalizantes",
+                      "documento": {
+                        "cod": "015.03.03.009",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -18384,6 +18943,7 @@
             {
               "cod": "015.04",
               "descricao": "Planejamento Educacional",
+              "escopo": "Esta subfunção consiste no processamento de dados estatísticos, gerenciamento de vagas e planejamento de ações educacionais.",
               "documento": null,
               "filhos": [
                 {
@@ -18522,6 +19082,18 @@
                         "obs": "Vigência até o processamento de dados de nova pesquisa."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "015.04.01.012",
+                      "descricao": "Expediente relativo ao gerenciamento de vagas educacionais",
+                      "documento": {
+                        "cod": "015.04.01.012",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final do ano letivo."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -18613,6 +19185,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "015.04.02.008",
+                      "descricao": "Dossiê relativo ao planejamento das ações educacionais",
+                      "documento": {
+                        "cod": "015.04.02.008",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -18680,6 +19264,18 @@
                         "obs": "Vigência até atualização de dados."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "015.04.03.006",
+                      "descricao": "Dossiê relativo ao processamento de dados estatísticos da área escolar",
+                      "documento": {
+                        "cod": "015.04.03.006",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "0",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -18690,11 +19286,13 @@
         {
           "cod": "016",
           "descricao": "GESTÃO DA POLÍTICA DE ESPORTE E LAZER",
+          "escopo": "Esta função compreende a formulação e a execução de políticas, programas e projetos direcionados para o esporte e o lazer, através da divulgação e realização de eventos, treinamentos e incentivo à prática esportiva, privilegiando a diversidade e a integração social.",
           "documento": null,
           "filhos": [
             {
               "cod": "016.01",
               "descricao": "Planejamento das ações de esporte e lazer",
+              "escopo": "Esta subfunção consiste na promoção, realização, difusão e gerenciamento de atividades voltadas às práticas esportivas e de lazer.",
               "documento": null,
               "filhos": [
                 {
@@ -18813,17 +19411,57 @@
                   ]
                 }
               ]
+            },
+            {
+              "cod": "016.02",
+              "descricao": "Apoio e financiamento do esporte",
+              "documento": null,
+              "filhos": [
+                {
+                  "cod": "016.02.01",
+                  "descricao": "Incentivo ao esporte",
+                  "documento": null,
+                  "filhos": [
+                    {
+                      "cod": "016.02.01.001",
+                      "descricao": "Processo de concessão de Bolsa Atleta",
+                      "documento": {
+                        "cod": "016.02.01.001",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "A vigência esgota-se com o encerramento da concessão da bolsa."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "016.02.01.002",
+                      "descricao": "Processo de ajuda de custo a atletas e equipes de esportes",
+                      "documento": {
+                        "cod": "016.02.01.002",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "A vigência esgota-se com a aprovação das contas da ajuda de custo."
+                      },
+                      "filhos": []
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
         {
           "cod": "017",
           "descricao": "GESTÃO DA POLÍTICA DE MOBILIDADE URBANA",
+          "escopo": "Esta função compreende as ações de controle, regulação, fiscalização e de aperfeiçoamento da mobilidade urbana e do transporte público na esfera municipal.",
           "documento": null,
           "filhos": [
             {
               "cod": "017.01",
               "descricao": "Educação para o trânsito",
+              "escopo": "Esta subfunção consiste na promoção de estudos e projetos para a educação no trânsito.",
               "documento": null,
               "filhos": [
                 {
@@ -18850,6 +19488,7 @@
             {
               "cod": "017.02",
               "descricao": "Regulação de serviços de transportes públicos",
+              "escopo": "Esta subfunção consiste no controle e na regulação de serviços de transportes públicos, em especial os serviços de ônibus e de táxi.",
               "documento": null,
               "filhos": [
                 {
@@ -19028,7 +19667,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Vigência até o cancelamento da autorização ou permissão."
+                        "obs": "Vigência até o cancelamento da permissão ou autorização."
                       },
                       "filhos": []
                     },
@@ -19099,6 +19738,7 @@
             {
               "cod": "017.03",
               "descricao": "Controle do trânsito",
+              "escopo": "Esta subfunção consiste no levantamento de dados estatísticos do trânsito, fiscalização e aplicação de penalidades, além do controle da sinalização viária.",
               "documento": null,
               "filhos": [
                 {
@@ -19138,7 +19778,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": false,
-                        "obs": "Vigência até elaboração de novo relatório."
+                        "obs": "Vigência até a elaboração de novo relatório."
                       },
                       "filhos": []
                     },
@@ -19151,6 +19791,18 @@
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": false,
                         "obs": null
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "017.03.01.005",
+                      "descricao": "Dossiê relativo às estatísticas de trânsito",
+                      "documento": {
+                        "cod": "017.03.01.005",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -19175,7 +19827,7 @@
                     },
                     {
                       "cod": "017.03.02.002",
-                      "descricao": "Notiﬁcação de multa de trânsito",
+                      "descricao": "Notificação de multa de trânsito",
                       "documento": {
                         "cod": "017.03.02.002",
                         "prazo_vigencia": "1",
@@ -19268,6 +19920,18 @@
                         "obs": "Vigência até decisão final."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "017.03.02.010",
+                      "descricao": "Processo relativo à fiscalização de trânsito e aplicação de penalidades",
+                      "documento": {
+                        "cod": "017.03.02.010",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -19309,11 +19973,13 @@
         {
           "cod": "018",
           "descricao": "GESTÃO DA POLÍTICA DE SAÚDE",
+          "escopo": "Esta função compreende as ações de promoção, preservação e recuperação da saúde da população, por meio de atividades cotidianas de assistência ambulatorial e hospitalar, diagnóstica, farmacêutica, de vigilância e prevenção de riscos à saúde, além do aperfeiçoamento dos profissionais da saúde.",
           "documento": null,
           "filhos": [
             {
               "cod": "018.01",
               "descricao": "Apoio diagnóstico e laboratorial",
+              "escopo": "Esta subfunção compreende as ações de registro, controle e acompanhamento da realização de exames de diagnóstico e laboratorial.",
               "documento": null,
               "filhos": [
                 {
@@ -19407,7 +20073,7 @@
                     },
                     {
                       "cod": "018.01.01.008",
-                      "descricao": "Laudo de Autorização para  Procedimento de Alta Complexidade - APAC",
+                      "descricao": "Laudo de Autorização para Procedimento de Alta Complexidade - APAC",
                       "documento": {
                         "cod": "018.01.01.008",
                         "prazo_vigencia": "1",
@@ -19512,6 +20178,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "018.01.01.017",
+                      "descricao": "Expediente relativo ao acompanhamento e controle da realização de exames de diagnóstico e laboratorial",
+                      "documento": {
+                        "cod": "018.01.01.017",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "10",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -19520,6 +20198,7 @@
             {
               "cod": "018.02",
               "descricao": "Assistência ambulatorial e hospitalar",
+              "escopo": "Esta subfunção consiste no controle de procedimentos administrativos, ambulatoriais e hospitalares, além das ações de registro, controle e acompanhamento da assistência ambulatorial, hospitalar e odontológica.",
               "documento": null,
               "filhos": [
                 {
@@ -19739,7 +20418,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "20",
                         "eliminacao": true,
-                        "obs": "Lei n. 13.709/2018; Lei n. 13.787/2018, art. 6º; Resolução CFM n. 1.638/2002, art.1º. Resolução CFM n. 1.821/2007.  Alternativamente à eliminação, os prontuários com prazos esgotados poderão ser entregues ao paciente, seu procurador ou representante legal. Caberá às Comissões de Revisão de Prontuário e de Óbito e aos gestores das unidades hospitalares e ambulatoriais, decidir, excepcionalmente, pela preservação dos prontuários por prazo superior aos 20 anos, visando a promoção da pesquisa e a produção de conhecimento científico. Vigência até a última movimentação."
+                        "obs": "Lei n. 13.709/2018; Lei n. 13.787/2018, art. 6º; Resolução CFM n. 1.638/2002, art.1º. Resolução CFM n. 1.821/2007. Alternativamente à eliminação, os prontuários com prazos esgotados poderão ser entregues ao paciente, seu procurador ou representante legal. Caberá às Comissões de Revisão de Prontuário e de Óbito e aos gestores das unidades hospitalares e ambulatoriais, decidir, excepcionalmente, pela preservação dos prontuários por prazo superior aos 20 anos, visando a promoção da pesquisa e a produção de conhecimento científico. Vigência até a última movimentação."
                       },
                       "filhos": []
                     },
@@ -19991,7 +20670,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "18",
                         "eliminacao": true,
-                        "obs": "Lei n. 8.069/1990 (Estatuto de Criança e do  Adolescente - ECA), art. 10, I; Portaria MS/GM n. 822/2001, ANEXO 3, ITEM 2.5; Resolução COFEN n. 429/2012, arts. 1º e 3º. Informação integra prontuário do paciente. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
+                        "obs": "Lei n. 8.069/1990 (Estatuto de Criança e do Adolescente - ECA), art. 10, I; Portaria MS/GM n. 822/2001, ANEXO 3, ITEM 2.5; Resolução COFEN n. 429/2012, arts. 1º e 3º. Informação integra prontuário do paciente. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
                       },
                       "filhos": []
                     },
@@ -20076,6 +20755,18 @@
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
                         "obs": null
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "018.02.01.047",
+                      "descricao": "Expediente de controle de procedimentos administrativos, ambulatoriais e hospitalares",
+                      "documento": {
+                        "cod": "018.02.01.047",
+                        "prazo_vigencia": "1",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -20348,7 +21039,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Resolução COFEN  n. 358/2009, art. 6º."
+                        "obs": "Resolução COFEN n. 358/2009, art. 6º."
                       },
                       "filhos": []
                     },
@@ -20396,7 +21087,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
-                        "obs": "Vigência até o prenchimento da declaração de nascido vivo. Trata-se da via que não integra o Prontuário do paciente."
+                        "obs": "Vigência até o preenchimento da declaração de nascido vivo. Trata-se da via que não integra o Prontuário do paciente."
                       },
                       "filhos": []
                     },
@@ -20408,7 +21099,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
-                        "obs": "Vigência até o prenchimento da declaração de óbito. Trata-se da via que não integra o Prontuário do paciente."
+                        "obs": "Vigência até o preenchimento da declaração de óbito. Trata-se da via que não integra o Prontuário do paciente."
                       },
                       "filhos": []
                     },
@@ -20510,7 +21201,7 @@
                     },
                     {
                       "cod": "018.02.04.018",
-                      "descricao": "Planilha  de controle de cotas de exames",
+                      "descricao": "Planilha de controle de cotas de exames",
                       "documento": {
                         "cod": "018.02.04.018",
                         "prazo_vigencia": "vigência",
@@ -21092,7 +21783,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Decreto Federal n.  20.910/1932, art. 1º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
+                        "obs": "Decreto Federal n. 20.910/1932, art. 1º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
                       },
                       "filhos": []
                     },
@@ -21140,7 +21831,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Decreto Federal n.  20.910/1932, art. 1º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
+                        "obs": "Decreto Federal n. 20.910/1932, art. 1º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
                       },
                       "filhos": []
                     },
@@ -21704,7 +22395,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "0",
                         "eliminacao": true,
-                        "obs": "RDC n. 302/2005. Os dados guardados  no Sistema poderão ser eliminados após o prazo de guarda, mantendo-se a integridade do Sistema até a eliminação de toda a base de dados. Por tratar-se de informações digitais de guarda temporária, os dados deverão ser eliminados de forma irreversível e permanente, utilizando-se de ferramentas que sobrescrevam o espaço digital utilizado pelo arquivo. Vigência até a descontinuidade do Sistema ou sua substituição."
+                        "obs": "RDC n. 302/2005. Os dados guardados no Sistema poderão ser eliminados após o prazo de guarda, mantendo-se a integridade do Sistema até a eliminação de toda a base de dados. Por tratar-se de informações digitais de guarda temporária, os dados deverão ser eliminados de forma irreversível e permanente, utilizando-se de ferramentas que sobrescrevam o espaço digital utilizado pelo arquivo. Vigência até a descontinuidade do Sistema ou sua substituição."
                       },
                       "filhos": []
                     },
@@ -21954,6 +22645,18 @@
                         "obs": "RDC/ANVISA n. 171/2006; Portaria de Consolidação n. 02/2017 (Ministério da Saúde). Vigência até a inserção dos dados em sistema próprio."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "018.02.05.018",
+                      "descricao": "Expediente relativo ao gerenciamento da demanda, oferta e qualidade de tecidos, componentes e fluídos humanos para doação",
+                      "documento": {
+                        "cod": "018.02.05.018",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "20",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -21962,6 +22665,7 @@
             {
               "cod": "018.03",
               "descricao": "Assistência farmacêutica",
+              "escopo": "Esta subfunção compreende as ações de avaliação, acompanhamento e atendimento para a dispensação de medicamentos aos usuários dos serviços municipais de saúde.",
               "documento": null,
               "filhos": [
                 {
@@ -21989,7 +22693,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
-                        "obs": "Portaria MS/SVS n. 272/1998; RDC ANVISA n. 45/2003. Trata-se da via da farmácia. A outra via integra o prontúario de paciente."
+                        "obs": "Portaria MS/SVS n. 272/1998; RDC ANVISA n. 45/2003. Trata-se da via da farmácia. A outra via integra o prontuário de paciente."
                       },
                       "filhos": []
                     },
@@ -22130,7 +22834,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "10",
                         "eliminacao": true,
-                        "obs": "Portaria n. 344/1998, art. 64, §3º;  RDC n. 11/2011, art. 35, §4º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
+                        "obs": "Portaria n. 344/1998, art. 64, §3º; RDC n. 11/2011, art. 35, §4º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
                       },
                       "filhos": []
                     },
@@ -22142,7 +22846,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "10",
                         "eliminacao": true,
-                        "obs": "Portaria n. 344/1998, art. 63, § 1º. Vigência até o último atendimento ao beneficiado. Os dados guardados  no Sistema poderão ser eliminados após o prazo de guarda, mantendo-se a integridade do Sistema até a eliminação de toda a base de dados. Por tratar-se de informações digitais de guarda temporária, os dados deverão ser eliminados de forma irreversível e permanente, utilizando-se de ferramentas que sobrescrevam o espaço digital utilizado pelo arquivo."
+                        "obs": "Portaria n. 344/1998, art. 63, § 1º. Vigência até o último atendimento ao beneficiado. Os dados guardados no Sistema poderão ser eliminados após o prazo de guarda, mantendo-se a integridade do Sistema até a eliminação de toda a base de dados. Por tratar-se de informações digitais de guarda temporária, os dados deverão ser eliminados de forma irreversível e permanente, utilizando-se de ferramentas que sobrescrevam o espaço digital utilizado pelo arquivo."
                       },
                       "filhos": []
                     }
@@ -22153,6 +22857,7 @@
             {
               "cod": "018.04",
               "descricao": "Controle de materiais, instalações e procedimentos relacionados à saúde",
+              "escopo": "Esta subfunção consiste no registro e controle das ações de limpeza, desinfecção e esterilização de superfícies e áreas, artigos, objetos e instalações, equipamentos e materiais em unidades de saúde. Refere-se também ao controle das condições ambientais que garantem a qualidade dos produtos, medicamentos e vacinas.",
               "documento": null,
               "filhos": [
                 {
@@ -22223,7 +22928,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "RDC n. 302/2005, itens 5.4 e 6.3.8; Portaria CVS n. 13/2005, Anexo, 4.19, 4.62 e 4.63; RDC n. 67/2007.  Vigência até nova calibração e qualificação."
+                        "obs": "RDC n. 302/2005, itens 5.4 e 6.3.8; Portaria CVS n. 13/2005, Anexo, 4.19, 4.62 e 4.63; RDC n. 67/2007. Vigência até nova calibração e qualificação."
                       },
                       "filhos": []
                     },
@@ -22356,6 +23061,7 @@
             {
               "cod": "018.05",
               "descricao": "Coordenação de programas, projetos e ações na área da saúde",
+              "escopo": "Esta subfunção consiste no controle da execução dos programas, projetos e ações voltadas à promoção da saúde e aperfeiçoamento dos profissionais da saúde no município.",
               "documento": null,
               "filhos": [
                 {
@@ -22597,6 +23303,18 @@
                         "obs": "Vigência até elaboração de novo relatório."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "018.05.02.006",
+                      "descricao": "Dossiê relativo ao acompanhamento do programa de educação física",
+                      "documento": {
+                        "cod": "018.05.02.006",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -22753,6 +23471,18 @@
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
                         "obs": "Vigência até elaboração de um novo relatório."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "018.05.04.009",
+                      "descricao": "Dossiê relativo ao controle de ações de reabilitação em saúde",
+                      "documento": {
+                        "cod": "018.05.04.009",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "10",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -23115,11 +23845,12 @@
             {
               "cod": "018.06",
               "descricao": "Gerenciamento de serviços de saúde",
+              "escopo": "Esta subfunção compreende o planejamento, a avaliação e auditoria dos serviços de saúde, bem como o credenciamento de estabelecimentos, equipes e serviços de assistência à saúde.",
               "documento": null,
               "filhos": [
                 {
                   "cod": "018.06.01",
-                  "descricao": "Apoio a ações de proteção a saúde",
+                  "descricao": "Apoio a ações de proteção à saúde",
                   "documento": null,
                   "filhos": [
                     {
@@ -23130,7 +23861,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "12",
                         "eliminacao": true,
-                        "obs": "Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal);  Lei n. 11.520/2007. Vigência até a emissão do parecer."
+                        "obs": "Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal); Lei n. 11.520/2007. Vigência até a emissão do parecer."
                       },
                       "filhos": []
                     },
@@ -23312,7 +24043,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "12",
                         "eliminacao": true,
-                        "obs": "Lei n. 9.434/1997; Portaria n. 2.600/2009; Portaria n. 2.567/2016; Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal).  Vigência até a publicação do credenciamento no diário oficial."
+                        "obs": "Lei n. 9.434/1997; Portaria n. 2.600/2009; Portaria n. 2.567/2016; Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal). Vigência até a publicação do credenciamento no diário oficial."
                       },
                       "filhos": []
                     },
@@ -23324,7 +24055,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "12",
                         "eliminacao": true,
-                        "obs": "Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal); Lei n. 9.434/1997; Decreto n. 52.047/2007, art, 16,  IV; Portaria n. 2.600/2009; Decreto n. 9.175/2017, art. 11, §§ 5º, 6º e 7º. Vigência até a perda do prazo para renovação do pedido."
+                        "obs": "Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal); Lei n. 9.434/1997; Decreto n. 52.047/2007, art, 16, IV; Portaria n. 2.600/2009; Decreto n. 9.175/2017, art. 11, §§ 5º, 6º e 7º. Vigência até a perda do prazo para renovação do pedido."
                       },
                       "filhos": []
                     }
@@ -23382,6 +24113,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "018.06.04.005",
+                      "descricao": "Dossiê relativo à implantação e controle do cartão nacional de saúde - Cartão SUS",
+                      "documento": {
+                        "cod": "018.06.04.005",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -23434,7 +24177,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": false,
-                        "obs": "Portaria de Consolidação do Ministério da Saúde, n. 01/2017, art. 97. Vigência até atulização da programação."
+                        "obs": "Portaria de Consolidação do Ministério da Saúde, n. 01/2017, art. 97. Vigência até atualização da programação."
                       },
                       "filhos": []
                     },
@@ -23457,6 +24200,7 @@
             {
               "cod": "018.07",
               "descricao": "Vigilância sanitária e prevenção de riscos à saúde",
+              "escopo": "Esta subfunção compreende o registro das ações de vigilância em saúde no que se refere à política de proteção à saúde, controle e monitoramento de doenças e agravos, cadastro e concessão de licença de funcionamento de estabelecimentos, fiscalização e aplicação de penalidades por infração sanitária, controle de zoonoses e gerenciamento e disponibilização de informações de vigilância em saúde.",
               "documento": null,
               "filhos": [
                 {
@@ -23508,7 +24252,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "20",
                         "eliminacao": true,
-                        "obs": "Portaria MS 522/2013; Nota Técnica n. 05/2015 do Ministério da Saúde. Vigência até a autorizacao ou com sua negativa."
+                        "obs": "Portaria MS 522/2013; Nota Técnica n. 05/2015 do Ministério da Saúde. Vigência até a autorização ou com sua negativa."
                       },
                       "filhos": []
                     }
@@ -23660,7 +24404,7 @@
                     },
                     {
                       "cod": "018.07.03.003",
-                      "descricao": "Plano de controle de infecções sexualmente transmissíveis  IST/AIDS",
+                      "descricao": "Plano de controle de infecções sexualmente transmissíveis IST/AIDS",
                       "documento": {
                         "cod": "018.07.03.003",
                         "prazo_vigencia": "vigência",
@@ -23741,6 +24485,18 @@
                         "obs": null
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "018.07.03.010",
+                      "descricao": "Dossiê relativo ao controle de Infecções Sexualmente Transmissíveis - IST",
+                      "documento": {
+                        "cod": "018.07.03.010",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -23793,7 +24549,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "20",
                         "eliminacao": true,
-                        "obs": "Lei  n. 11.794/2008."
+                        "obs": "Lei n. 11.794/2008."
                       },
                       "filhos": []
                     },
@@ -23829,7 +24585,7 @@
                         "prazo_vigencia": "1",
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": true,
-                        "obs": "Lei  n. 11.794/2008."
+                        "obs": "Lei n. 11.794/2008."
                       },
                       "filhos": []
                     },
@@ -23853,7 +24609,7 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "20",
                         "eliminacao": true,
-                        "obs": "Lei  n. 11.794/2008. Vigência até a morte do animal."
+                        "obs": "Lei n. 11.794/2008. Vigência até a morte do animal."
                       },
                       "filhos": []
                     },
@@ -24187,6 +24943,18 @@
                         "obs": "Vigência até a elaboração dos dados."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "018.07.05.027",
+                      "descricao": "Dossiê relativo ao controle e monitoramento de doenças e agravos",
+                      "documento": {
+                        "cod": "018.07.05.027",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "10",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -24307,11 +25075,13 @@
         {
           "cod": "019",
           "descricao": "GESTÃO DA POLÍTICA DE SEGURANÇA PÚBLICA MUNICIPAL E DEFESA CIVIL",
+          "escopo": "Esta função compreende as ações que têm por objetivo promover e preservar a ordem pública e a segurança no território municipal, através do policiamento ostensivo e do registro de ocorrências, bem como promover continuamente o aperfeiçoamento da atividade policial. Compreende também ações de prevenção de acidentes em áreas de risco.",
           "documento": null,
           "filhos": [
             {
               "cod": "019.01",
               "descricao": "Defesa civil",
+              "escopo": "Esta subfunção consiste no controle das ações de prevenção de acidentes em áreas de risco.",
               "documento": null,
               "filhos": [
                 {
@@ -24414,6 +25184,18 @@
                         "obs": "Vigência até regularização da área."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "019.01.01.009",
+                      "descricao": "Processo relativo à prevenção de acidentes em áreas de risco",
+                      "documento": {
+                        "cod": "019.01.01.009",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até o final de cada ano."
+                      },
+                      "filhos": []
                     }
                   ]
                 }
@@ -24422,6 +25204,7 @@
             {
               "cod": "019.02",
               "descricao": "Promoção da segurança pública municipal",
+              "escopo": "Esta subfunção compreende as ações relativas ao policiamento ostensivo e ao registro das operações policiais, bem como a capacitação e o controle da atuação do guarda civil municipal.",
               "documento": null,
               "filhos": [
                 {
@@ -24450,6 +25233,18 @@
                         "unidade_atribuicao_arquivistica": "5",
                         "eliminacao": false,
                         "obs": "Vigência até elaboração de novo relatório"
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "019.02.01.003",
+                      "descricao": "Processo relativo à apuração de infrações disciplinares de integrantes da guarda civil e da defesa civil",
+                      "documento": {
+                        "cod": "019.02.01.003",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até a conclusão da apuração."
                       },
                       "filhos": []
                     }
@@ -24555,6 +25350,18 @@
                         "obs": "Vigência até elaboração de nova relação."
                       },
                       "filhos": []
+                    },
+                    {
+                      "cod": "019.02.02.009",
+                      "descricao": "Processo relativo à capacitação em segurança pública",
+                      "documento": {
+                        "cod": "019.02.02.009",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": false,
+                        "obs": "Vigência até a conclusão da capacitação."
+                      },
+                      "filhos": []
                     }
                   ]
                 },
@@ -24608,6 +25415,18 @@
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
                         "obs": "Vigência até atualização."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "019.02.03.005",
+                      "descricao": "Dossiê relativo ao controle de equipamentos de segurança",
+                      "documento": {
+                        "cod": "019.02.03.005",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "5",
+                        "eliminacao": true,
+                        "obs": "Vigência até o final de cada ano."
                       },
                       "filhos": []
                     }
@@ -24765,6 +25584,18 @@
                         "prazo_vigencia": "vigência",
                         "unidade_atribuicao_arquivistica": "1",
                         "eliminacao": true,
+                        "obs": "Vigência até elaboração do relatório anual."
+                      },
+                      "filhos": []
+                    },
+                    {
+                      "cod": "019.02.05.006",
+                      "descricao": "Processo relativo ao registro e controle de ocorrências",
+                      "documento": {
+                        "cod": "019.02.05.006",
+                        "prazo_vigencia": "vigência",
+                        "unidade_atribuicao_arquivistica": "10",
+                        "eliminacao": false,
                         "obs": "Vigência até elaboração do relatório anual."
                       },
                       "filhos": []
