@@ -48,34 +48,9 @@
         return T.search(idx, texto).results.map((r) => r.doc);
     }
 
-    // Recuperação para o modelo: a busca da frase inteira exige quase todas as
-    // palavras; aqui somam-se as folhas que casam com mais palavras soltas e as
-    // melhores de cada palavra, para o modelo ver também a outra função
-    // (ex.: "frequência dos professores" traz a frequência de servidor, do RH).
     function recuperar(texto, max = MAX_CAND) {
-        const inteira = buscar(texto);
-        const termos = T.parseQuery(texto).terms.filter((t) => !t.stop).map((t) => t.raw);
-        const placar = new Map();
-        const melhores = [];
-        termos.forEach((t) => {
-            const docs = buscar(t).slice(0, 60);
-            melhores.push(docs.slice(0, 3));
-            docs.forEach((d, i) => {
-                const s = placar.get(d) || { n: 0, r: 0 };
-                s.n += 1;
-                s.r += 1 / (i + 5);
-                placar.set(d, s);
-            });
-        });
-        const somadas = [...placar.entries()].sort((a, b) => b[1].n - a[1].n || b[1].r - a[1].r).map((e) => e[0]);
-        const out = [];
-        const add = (d) => { if (d && out.length < max && !out.includes(d)) out.push(d); };
-        inteira.slice(0, 6).forEach(add);
-        somadas.forEach((d) => { if (out.length < 10) add(d); });
-        for (let k = 0; k < 3; k++) melhores.forEach((l) => add(l[k]));
-        inteira.slice(6).forEach(add);
-        somadas.forEach(add);
-        return out;
+        const idx = window.TTDSearch.engine.index;
+        return idx ? T.retrieve(idx, texto, max) : [];
     }
 
     // Pergunta curta depois de outra ("e se for cópia?"): junta a anterior
