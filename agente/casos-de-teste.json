@@ -1,7 +1,7 @@
 {
   "descricao": "Perguntas de referência para avaliar o agente. 'esperado' lista os códigos aceitos; 'deve_perguntar' indica que a resposta certa mostra as opções e faz uma pergunta que decide. Conferido em arvore_temporalidade.json (Decreto 4.999/2025).",
   "casos": [
-    {"pergunta": "Onde arquivo a frequência dos professores da escola?", "esperado": ["003.01.01.005", "003.01.01.008"], "deve_perguntar": true, "armadilha": "classificar em 015 (Educação) em vez de 003 (RH)"},
+    {"pergunta": "Onde arquivo a frequência dos professores da escola?", "esperado": ["003.01.01.005", "003.01.01.008", "015.03.06.002"], "deve_perguntar": true, "armadilha": "classificar tudo em 015 (Educação): professor servidor vai para 003 (RH); só o eventual/conveniado tem tipologia em 015"},
     {"pergunta": "Quanto tempo guardo nota fiscal?", "esperado": ["005.02.04.025"], "deve_perguntar": false, "deve_alertar": "se integrar processo, segue o processo"},
     {"pergunta": "Ata da reunião da CIPA", "esperado": ["003.06.01.003"], "deve_perguntar": false, "armadilha": "usar a ata genérica 001.01.02.003"},
     {"pergunta": "Prontuário de paciente do posto de saúde, posso eliminar depois de quanto tempo?", "esperado": ["018.02.01.018"], "deve_perguntar": false, "deve_alertar": "eliminação pela CADA; alternativa de entrega ao paciente"},

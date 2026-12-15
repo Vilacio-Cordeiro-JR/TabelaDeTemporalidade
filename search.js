@@ -70,7 +70,18 @@
         contrato: ['termo', 'convenio', 'acordo', 'ajuste'],
         relatorio: ['parecer', 'laudo', 'balanco', 'resumo'],
         oficio: ['carta', 'memorando', 'comunicado', 'notificacao'],
-        dossie: ['prontuario', 'documentacao', 'colecao']
+        dossie: ['prontuario', 'documentacao', 'colecao'],
+        // Linguagem do dia a dia -> termos da tabela.
+        ponto: ['frequencia'],
+        holerite: ['contra', 'cheque', 'pagamento'],
+        contracheque: ['holerite', 'cheque', 'pagamento'],
+        licitacao: ['contratacao', 'pregao', 'licitante'],
+        compra: ['contratacao', 'aquisicao'],
+        bo: ['boletim', 'ocorrencia'],
+        multa: ['infracao'],
+        email: ['oficio', 'carta', 'correspondencia'],
+        licenca: ['afastamento'],
+        pasta: ['prontuario', 'dossie']
     };
 
     // Níveis de resultado, na ordem em que aparecem.

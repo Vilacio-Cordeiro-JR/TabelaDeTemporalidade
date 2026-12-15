@@ -310,8 +310,10 @@ Regras do modo pesquisa:
 Os dados abaixo foram conferidos em `arvore_temporalidade.json`.
 
 **1. "Onde arquivo a frequência dos professores da escola?"**
-Espécie: ficha / planilha de frequência. Atividade: registro de frequência **de servidor**. Função: Recursos humanos (Área Meio), mesmo sendo uma escola.
-→ 003.01.01.005 Ficha de frequência (1 + 1, eliminação) ou 003.01.01.008 Planilha de frequência de servidor (vigência + 60, eliminação; integra o prontuário funcional; vigência até o rompimento do vínculo). Pergunta que decide: é ficha mensal avulsa ou a planilha consolidada do servidor?
+Espécie: ficha / planilha / folha de frequência. Atividade: registro de frequência. Decide quem é o professor e para que serve o registro.
+→ Professor servidor (registro funcional): Área Meio, Recursos humanos, mesmo sendo uma escola. 003.01.01.005 Ficha de frequência (1 + 1, eliminação) ou 003.01.01.008 Planilha de frequência de servidor (vigência + 60, eliminação; integra o prontuário funcional; vigência até o rompimento do vínculo).
+→ Professor conveniado ou eventual, frequência para fins de pagamento: 015.03.06.002 Folha de frequência de professor conveniado ou eventual para fins de pagamento (vigência + 5, eliminação; vigência até o efetivo pagamento).
+Pergunta que decide: o professor é servidor efetivo ou eventual/conveniado?
 
 **2. "Quanto tempo guardo nota fiscal?"**
 → 005.02.04.025 Nota Fiscal ou Recibo: até a aprovação das contas + 5 anos, eliminação. Observação: se integrar um processo, segue o processo. Alerta obrigatório: se a nota está num processo de pagamento ou de contratação, vale o prazo do processo.
