@@ -54,6 +54,14 @@ function formatPrazo(value) {
     return t;
 }
 
+// Destinação final. "eliminacao" pode faltar (null) quando o decreto condiciona
+// a destinação ao que diz a observação (ex.: bases de dados).
+function destInfo(d) {
+    if (d.eliminacao === true) return { cls: 'dest--elim', text: LABELS.eliminacao, short: 'Eliminação' };
+    if (d.eliminacao === false) return { cls: 'dest--perm', text: LABELS.permanente, short: 'Permanente' };
+    return { cls: 'dest--cond', text: 'Conforme observação', short: 'Ver obs.' };
+}
+
 function plural(n, one, many) {
     return `${n.toLocaleString('pt-BR')} ${n === 1 ? one : many}`;
 }
@@ -113,11 +121,17 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (ok) {
                         $('searchInput').placeholder = 'Código, tipologia, sinônimo ou pergunta (ex.: posso eliminar folha de ponto?)';
                         if (searchTerms.length) handleSearch($('searchInput').value);
-                        else renderApp();
+                        else if (currentView !== 'plan') renderApp();
                     }
                 });
             activeSelectionPath = [treeData];
-            switchView('cascade');
+            const planCod = window.TTDPlano.codFromHash();
+            if (planCod !== null) {
+                if (planCod) window.TTDPlano.goto(planCod);
+                switchView('plan');
+            } else {
+                switchView('cascade');
+            }
         })
         .catch((error) => {
             console.error(error);
@@ -136,6 +150,11 @@ function bindEvents() {
     $('btnViewCascade').addEventListener('click', () => {
         showingFavoritesOnly = false;
         switchView('cascade');
+    });
+
+    $('btnViewPlan').addEventListener('click', () => {
+        showingFavoritesOnly = false;
+        switchView('plan');
     });
 
     $('btnViewList').addEventListener('click', () => {
@@ -161,6 +180,12 @@ function bindEvents() {
     });
 
     document.addEventListener('click', (e) => {
+        const planLink = e.target.closest('[data-plan-goto]');
+        if (planLink) {
+            e.preventDefault();
+            e.stopPropagation();
+            return showInPlan(planLink.dataset.planGoto);
+        }
         const glossBtn = e.target.closest('[data-gloss]');
         if (glossBtn) {
             e.stopPropagation();
@@ -220,6 +245,10 @@ function switchView(view) {
     
     const isSearching = searchTerms.length > 0;
     const isCascade = view === 'cascade' && !showingFavoritesOnly && !isSearching;
+    const isPlan = view === 'plan' && !showingFavoritesOnly && !isSearching;
+
+    $('btnViewPlan').classList.toggle('is-active', isPlan);
+    $('btnViewPlan').setAttribute('aria-pressed', String(isPlan));
 
     $('btnViewCascade').classList.toggle('is-active', isCascade);
     $('btnViewCascade').setAttribute('aria-pressed', String(isCascade));
@@ -231,7 +260,9 @@ function switchView(view) {
     $('btnViewFav').setAttribute('aria-pressed', String(showingFavoritesOnly));
 
     $('cascadeWrapper').hidden = !isCascade;
-    $('listViewWrapper').hidden = isCascade;
+    $('planWrapper').hidden = !isPlan;
+    $('listViewWrapper').hidden = isCascade || isPlan;
+    $('breadcrumbBar').hidden = isPlan;
 
     renderApp();
 }
@@ -248,6 +279,8 @@ function renderApp() {
         renderFavoritesView();
     } else if (currentView === 'cascade' && searchTerms.length === 0) {
         renderCascade();
+    } else if (currentView === 'plan' && searchTerms.length === 0) {
+        window.TTDPlano.render($('planWrapper'));
     } else {
         renderListView();
     }
@@ -298,13 +331,14 @@ function glossaryContext(text, hasDefinition) {
 
 function glossaryModalHtml(node) {
     const d = node.documento;
-    const perm = !d.eliminacao;
+    const dest = destInfo(d);
     const g = Search.entry(node.cod);
     const esp = g && g.especie && Search.glossario && Search.glossario.especies
         ? Search.glossario.especies[g.especie] : null;
     const fontes = (Search.glossario && Search.glossario.meta && Search.glossario.meta.fontes) || {};
-    const trail = pathTo(node).slice(2, -1).map((n) =>
-        `<li>${hasNumericCode(n.cod) ? `<span>${esc(n.cod)}</span> ` : ''}${esc(n.descricao)}</li>`).join('');
+    const trail = pathTo(node).slice(2, -1).map((n) => hasNumericCode(n.cod)
+        ? `<li><button type="button" class="gm__trail-link" data-plan-goto="${esc(n.cod)}" title="Ver no plano de classificação"><span>${esc(n.cod)}</span> ${esc(n.descricao)}</button></li>`
+        : `<li>${esc(n.descricao)}</li>`).join('');
     const kws = g ? (g.palavras_chave || []).map((k) => `
         <li><span class="gm__kw-term">${esc(k.termo)}</span>
             <span class="gm__kw-bar" aria-hidden="true"><i style="width:${Math.round(Number(k.peso) * 100)}%"></i></span>
@@ -335,12 +369,14 @@ function glossaryModalHtml(node) {
             <section class="gm__sec"><p class="gm__muted">${Search.hasGlossary() ? 'Esta tipologia ainda não tem entrada no glossário.' : 'Carregando glossário…'}</p></section>`}
             <section class="gm__sec">
                 <h3>Prazos e destinação</h3>
+                ${d.inativo ? `<p class="gm__warn">Item inativado pelo Decreto n. 4.999/2025: não use este código para novos documentos.${d.substituido_por ? ` Utilize <button type="button" class="pd__link" data-plan-goto="${esc(d.substituido_por)}">${esc(d.substituido_por)}</button>.` : ''}</p>` : `
                 <dl class="doc__fields gm__fields">
                     <div><dt>${LABELS.vigencia}</dt><dd>${esc(formatPrazo(d.prazo_vigencia))}</dd></div>
                     <div><dt>${LABELS.arquivo}</dt><dd>${esc(formatPrazo(d.unidade_atribuicao_arquivistica))}</dd></div>
-                    <div><dt>${LABELS.destinacao}</dt><dd class="dest ${perm ? 'dest--perm' : 'dest--elim'}">${perm ? LABELS.permanente : LABELS.eliminacao}</dd></div>
-                </dl>
+                    <div><dt>${LABELS.destinacao}</dt><dd class="dest ${dest.cls}">${dest.text}</dd></div>
+                </dl>`}
                 ${d.obs ? `<p class="gm__obs"><span>${LABELS.obs}:</span> ${esc(d.obs)}</p>` : ''}
+                <p class="gm__plan"><button type="button" class="btn" data-plan-goto="${esc(node.cod)}">Ver no plano de classificação</button></p>
             </section>
             ${sins ? `<section class="gm__sec"><h3>Também chamado de</h3><ul class="gloss__syn">${sins}</ul></section>` : ''}
             ${kws ? `<section class="gm__sec"><h3>Palavras-chave <small>(peso de 0 a 1)</small></h3><ul class="gm__kw">${kws}</ul></section>` : ''}
@@ -361,6 +397,22 @@ function openGlossaryModal(cod) {
     dlg.querySelector('.gm__close').focus();
 }
 
+// Abre o plano de classificação mostrando a classe ou a tipologia indicada.
+function showInPlan(cod) {
+    closeGlossaryModal();
+    if (searchTerms.length) {
+        $('searchInput').value = '';
+        searchTerms = [];
+        searchResults = [];
+        Search.clear();
+        $('searchStatus').textContent = '';
+        viewBeforeSearch = null;
+    }
+    showingFavoritesOnly = false;
+    window.TTDPlano.goto(cod);
+    if (currentView !== 'plan' || $('planWrapper').hidden) switchView('plan');
+}
+
 function closeGlossaryModal() {
     const dlg = $('glossModal');
     if (typeof dlg.close === 'function' && dlg.open) dlg.close();
@@ -369,21 +421,25 @@ function closeGlossaryModal() {
 
 function docHtml(node, terms = false) {
     const d = node.documento;
-    const perm = !d.eliminacao;
+    const dest = destInfo(d);
     const isFav = favoriteDocs.has(node.cod);
+    const inativo = d.inativo
+        ? `<p class="doc__inativo">Item inativado pelo Decreto n. 4.999/2025.${d.substituido_por ? ` Utilize <button type="button" class="pd__link" data-plan-goto="${esc(d.substituido_por)}">${esc(d.substituido_por)}</button>.` : ''}</p>`
+        : '';
 
     return `
-        <article class="doc ${perm ? 'doc--perm' : 'doc--elim'}">
+        <article class="doc ${dest.cls === 'dest--elim' ? 'doc--elim' : dest.cls === 'dest--cond' ? 'doc--cond' : 'doc--perm'}${d.inativo ? ' doc--inativo' : ''}">
             <header class="doc__top">
                 <span class="doc__cod">${highlight(node.cod, terms)}</span>
                 <button type="button" class="btn-fav ${isFav ? 'is-fav' : ''}" data-fav="${esc(node.cod)}" aria-pressed="${isFav}" title="${isFav ? 'Remover dos favoritos' : 'Adicionar aos favoritos'}">${isFav ? '★' : '☆'}</button>
             </header>
             <h3 class="doc__title"><button type="button" class="doc__title-btn" data-gloss="${esc(node.cod)}" title="Ver o que é esta tipologia (glossário)">${highlight(node.descricao, terms)}</button></h3>
-            <dl class="doc__fields">
+            ${inativo}
+            ${d.inativo ? '' : `<dl class="doc__fields">
                 <div><dt>${LABELS.vigencia}</dt><dd>${esc(formatPrazo(d.prazo_vigencia))}</dd></div>
                 <div><dt>${LABELS.arquivo}</dt><dd>${esc(formatPrazo(d.unidade_atribuicao_arquivistica))}</dd></div>
-                <div><dt>${LABELS.destinacao}</dt><dd class="dest ${perm ? 'dest--perm' : 'dest--elim'}">${perm ? LABELS.permanente : LABELS.eliminacao}</dd></div>
-            </dl>
+                <div><dt>${LABELS.destinacao}</dt><dd class="dest ${dest.cls}">${dest.text}</dd></div>
+            </dl>`}
             ${d.obs ? `<p class="doc__obs"><span>${LABELS.obs}</span>${highlight(d.obs, terms)}</p>` : ''}
         </article>`;
 }
@@ -688,8 +744,10 @@ function handleSearch(query) {
         ? plural(searchResults.length, 'resultado', 'resultados') + '.'
         : 'Nenhum documento encontrado.';
 
-    // Oculta obrigatoriamente a cascata durante a busca
+    // Oculta obrigatoriamente a cascata e o plano durante a busca
     $('cascadeWrapper').hidden = true;
+    $('planWrapper').hidden = true;
+    $('breadcrumbBar').hidden = false;
     $('listViewWrapper').hidden = false;
 
     renderSearchResults();

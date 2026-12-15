@@ -488,6 +488,10 @@ ESPECIES = {
     "briefing": E("Briefing",
         "conjunto de informações e orientações para elaboração de uma ação ou peça de comunicação.", "PROPRIA",
         ["Orientação", "Resumo", "Instrução", "Pauta", "Termo de referência"], ["comunicação"]),
+    "portfolio": E("Portfólio",
+        "reunião de trabalhos, produtos ou ações realizadas.", "PROPRIA",
+        ["Coletânea", "Acervo", "Catálogo", "Mostra", "Book"], ["trabalhos"]),
+    # grafia antiga usada antes da correção pelo Decreto n. 4.999/2025
     "portifolio": E("Portfólio",
         "reunião de trabalhos, produtos ou ações realizadas.", "PROPRIA",
         ["Coletânea", "Acervo", "Catálogo", "Mostra", "Book"], ["trabalhos"]),

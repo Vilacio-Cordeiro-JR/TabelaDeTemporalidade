@@ -1,0 +1,1247 @@
+{
+ "texto": [
+  {
+   "cod": "001.02.05.003",
+   "campo": "obs",
+   "antes": "Lei Federal n. 8.212/1991, art. 49, 49, § 2º, Lei  Federal  n. 11.941/2009, art. 26. Vigência até a expiração da validade do Certificado.",
+   "depois": "Lei Federal n. 8.212/1991, art. 49, 49, § 2º, Lei Federal n. 11.941/2009, art. 26. Vigência até a expiração da validade do Certificado."
+  },
+  {
+   "cod": "001.03.03.005",
+   "campo": "descricao",
+   "antes": "Formulário de reclamação, denúncia,  sugestão e elogio",
+   "depois": "Formulário de reclamação, denúncia, sugestão e elogio"
+  },
+  {
+   "cod": "001.03.03.008",
+   "campo": "obs",
+   "antes": "Vigência até  término da apuração. O parecer integra o Processo de apuração de denúncia ou reclamação.",
+   "depois": "Vigência até término da apuração. O parecer integra o Processo de apuração de denúncia ou reclamação."
+  },
+  {
+   "cod": "001.03.03.021",
+   "campo": "obs",
+   "antes": "Por tratar-se de documento eletrônico de guarda permanente, rotineiramente deverão ser extraídas cópias de segurança a serem armazenadas em ambiente seguro e em local diferente e fisicamente distante do armazenamento  do documento original.  Vigência até a descontinuidade do Sistema ou sua substituição.",
+   "depois": "Por tratar-se de documento eletrônico de guarda permanente, rotineiramente deverão ser extraídas cópias de segurança a serem armazenadas em ambiente seguro e em local diferente e fisicamente distante do armazenamento do documento original. Vigência até a descontinuidade do Sistema ou sua substituição."
+  },
+  {
+   "cod": "001.03.07.006",
+   "campo": "obs",
+   "antes": "Vigência definida no contrato. Projetos incluem o Programa - Recursos  do BNDES.",
+   "depois": "Vigência definida no contrato. Projetos incluem o Programa - Recursos do BNDES."
+  },
+  {
+   "cod": "002.03.01.002",
+   "campo": "obs",
+   "antes": "Trata-se de publicações em geral, como livro, periódico, cartilha, roteiro, manual, folheto, fôlder, ﬂyer, cartaz institucional, vídeo, e-book. Um exemplar das publicações oﬁciais ou coedições (livros ou periódicos) dos órgãos e entidades da administração pública municipal deve ser encaminhado ao Arquivo Público do Município para guarda permanente e acesso público em sua Biblioteca.",
+   "depois": "Trata-se de publicações em geral, como livro, periódico, cartilha, roteiro, manual, folheto, fôlder, flyer, cartaz institucional, vídeo, e-book. Um exemplar das publicações oficiais ou coedições (livros ou periódicos) dos órgãos e entidades da administração pública municipal deve ser encaminhado ao Arquivo Público do Município para guarda permanente e acesso público em sua Biblioteca."
+  },
+  {
+   "cod": "002.03.01.003",
+   "campo": "descricao",
+   "antes": "Projeto gráﬁco",
+   "depois": "Projeto gráfico"
+  },
+  {
+   "cod": "002.03.01.004",
+   "campo": "descricao",
+   "antes": "Prova do projeto gráﬁco",
+   "depois": "Prova do projeto gráfico"
+  },
+  {
+   "cod": "002.05.02.003",
+   "campo": "descricao",
+   "antes": "Processo de contratação de serviços  de publicidade e propaganda",
+   "depois": "Processo de contratação de serviços de publicidade e propaganda"
+  },
+  {
+   "cod": "002.05.03.001",
+   "campo": "obs",
+   "antes": "Quando o serviço for terceirizado, a contratada deverá entregar os registros  ao contratante.",
+   "depois": "Quando o serviço for terceirizado, a contratada deverá entregar os registros ao contratante."
+  },
+  {
+   "cod": "003.01.01.017",
+   "campo": "obs",
+   "antes": "Decreto-Lei Federal n.  5.452/1943, art. 67, parágrafo único.",
+   "depois": "Decreto-Lei Federal n. 5.452/1943, art. 67, parágrafo único."
+  },
+  {
+   "cod": "003.01.02.001",
+   "campo": "descricao",
+   "antes": "Processo  de contagem de tempo serviço",
+   "depois": "Processo de contagem de tempo serviço"
+  },
+  {
+   "cod": "003.02.01.006",
+   "campo": "obs",
+   "antes": "Vigência  até o relatório final conclusivo do processo.",
+   "depois": "Vigência até o relatório final conclusivo do processo."
+  },
+  {
+   "cod": "003.02.04.004",
+   "campo": "obs",
+   "antes": "O processo de revisão deverá ser apensado ao processo administrativo ou ao processo de sindicância até o témino da apuração. Vigência até a conclusão da revisão.  A decisão deverá ser averbada no prontuário funcional.",
+   "depois": "O processo de revisão deverá ser apensado ao processo administrativo ou ao processo de sindicância até o témino da apuração. Vigência até a conclusão da revisão. A decisão deverá ser averbada no prontuário funcional."
+  },
+  {
+   "cod": "003.02.08.005",
+   "campo": "obs",
+   "antes": "Lei federal n. 5.172/1966 (Código Tributário) art. 150 §4º, 156  parágrafo único, 165, 168, 173, 174, parágrafo único. Lei Federal n. 8.213/1991.",
+   "depois": "Lei federal n. 5.172/1966 (Código Tributário) art. 150 §4º, 156 parágrafo único, 165, 168, 173, 174, parágrafo único. Lei Federal n. 8.213/1991."
+  },
+  {
+   "cod": "003.03.01.032",
+   "campo": "descricao",
+   "antes": "Resumo da  folha de pagamento por Agência Bancária",
+   "depois": "Resumo da folha de pagamento por Agência Bancária"
+  },
+  {
+   "cod": "003.03.02.026",
+   "campo": "descricao",
+   "antes": "Recibo de envio da Declaração do Imposto Sobre  a  Renda Retido na Fonte - DIRF",
+   "depois": "Recibo de envio da Declaração do Imposto Sobre a Renda Retido na Fonte - DIRF"
+  },
+  {
+   "cod": "003.06.01.005",
+   "campo": "obs",
+   "antes": "Lei Federal n. 6.514/1977, art.160, §1º; Decreto Lei Federal n. 5.452/1943 (CLT); Portaria MT n. 3.214/1978; Portaria SSST n. 35/1983; NR-2, 2.4. Vigência até a realização de novo CAI,  sempre que houver modificações substanciais nas instalações ou nos equipamentos dos locais de trabalho.",
+   "depois": "Lei Federal n. 6.514/1977, art.160, §1º; Decreto Lei Federal n. 5.452/1943 (CLT); Portaria MT n. 3.214/1978; Portaria SSST n. 35/1983; NR-2, 2.4. Vigência até a realização de novo CAI, sempre que houver modificações substanciais nas instalações ou nos equipamentos dos locais de trabalho."
+  },
+  {
+   "cod": "003.06.01.007",
+   "campo": "descricao",
+   "antes": "Dossiê de campanha  e semana de prevenção contra acidentes de trabalho - SIPAT",
+   "depois": "Dossiê de campanha e semana de prevenção contra acidentes de trabalho - SIPAT"
+  },
+  {
+   "cod": "003.06.01.015",
+   "campo": "obs",
+   "antes": "Lei Federal n. 9.528/1997, art.58, § 4º; Decreto-Lei Federal n. 5.452/1943 (CLT), Título II, Capítulo V;  Portaria MT n. 3.214/1978, NR 7, 7.4.5, 7.4.5.1; Instrução Normativa INSS/PRES n. 45/2010. Vigência até o fim das providências.",
+   "depois": "Lei Federal n. 9.528/1997, art.58, § 4º; Decreto-Lei Federal n. 5.452/1943 (CLT), Título II, Capítulo V; Portaria MT n. 3.214/1978, NR 7, 7.4.5, 7.4.5.1; Instrução Normativa INSS/PRES n. 45/2010. Vigência até o fim das providências."
+  },
+  {
+   "cod": "003.06.02.008",
+   "campo": "descricao",
+   "antes": "Ordem de  Serviço de Segurança e Medicina do Trabalho - OSSMT",
+   "depois": "Ordem de Serviço de Segurança e Medicina do Trabalho - OSSMT"
+  },
+  {
+   "cod": "003.06.02.008",
+   "campo": "obs",
+   "antes": "NR 1, 1.7 Alterada pela Portaria n.º 84, de 04/03/09)  Ministério do Trabalho e Emprego. Vigência até a elaboração de nova Ordem de Serviço.",
+   "depois": "NR 1, 1.7 Alterada pela Portaria n.º 84, de 04/03/09) Ministério do Trabalho e Emprego. Vigência até a elaboração de nova Ordem de Serviço."
+  },
+  {
+   "cod": "004.02.01.024",
+   "campo": "descricao",
+   "antes": "Processo de autorização para funcionário ou servidor dirigir veículo oﬁcial",
+   "depois": "Processo de autorização para funcionário ou servidor dirigir veículo oficial"
+  },
+  {
+   "cod": "004.02.01.025",
+   "campo": "obs",
+   "antes": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.6º, II e 89 ao 98;  Lei Complemetar Estadual n.709/1993, art. 41, §1º.",
+   "depois": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.6º, II e 89 ao 98; Lei Complemetar Estadual n.709/1993, art. 41, §1º."
+  },
+  {
+   "cod": "005",
+   "campo": "descricao",
+   "antes": "GESTÃO ORÇAMENTÁRIA E  FINANCEIRA",
+   "depois": "GESTÃO ORÇAMENTÁRIA E FINANCEIRA"
+  },
+  {
+   "cod": "005.02.03.001",
+   "campo": "obs",
+   "antes": "Por tratar-se de documento eletrônico de guarda permanente, rotineiramente deverão ser extraídas cópias de segurança a serem armazenadas em ambiente seguro e em local diferente e fisicamente distante do armazenamento  do documento original. Vigência até a descontinuidade do Sistema ou sua substituição.",
+   "depois": "Por tratar-se de documento eletrônico de guarda permanente, rotineiramente deverão ser extraídas cópias de segurança a serem armazenadas em ambiente seguro e em local diferente e fisicamente distante do armazenamento do documento original. Vigência até a descontinuidade do Sistema ou sua substituição."
+  },
+  {
+   "cod": "005.02.03.009",
+   "campo": "obs",
+   "antes": "Lei n. 5.172/1966 (CTN), art.173.  Vigência até o pagamento da multa ou resultado do recurso.",
+   "depois": "Lei n. 5.172/1966 (CTN), art.173. Vigência até o pagamento da multa ou resultado do recurso."
+  },
+  {
+   "cod": "005.02.03.012",
+   "campo": "obs",
+   "antes": "Vigência até a elaboração de novo  mapa.",
+   "depois": "Vigência até a elaboração de novo mapa."
+  },
+  {
+   "cod": "005.02.04.054",
+   "campo": "obs",
+   "antes": "Vigência  até o ano do exercício.",
+   "depois": "Vigência até o ano do exercício."
+  },
+  {
+   "cod": "005.02.09.001",
+   "campo": "obs",
+   "antes": "Lei n. 5.172/1966 (CTN), art.173.  Vigência até a quitação do débito.",
+   "depois": "Lei n. 5.172/1966 (CTN), art.173. Vigência até a quitação do débito."
+  },
+  {
+   "cod": "005.02.09.011",
+   "campo": "descricao",
+   "antes": "Processo para emissão de  Certidão de Inscrição Municipal - IM",
+   "depois": "Processo para emissão de Certidão de Inscrição Municipal - IM"
+  },
+  {
+   "cod": "006.01.01.006",
+   "campo": "descricao",
+   "antes": "Formulário de empréstimo  de livros ou documentos",
+   "depois": "Formulário de empréstimo de livros ou documentos"
+  },
+  {
+   "cod": "006.01.01.014",
+   "campo": "obs",
+   "antes": "Vigência até elaboração de  nova relação.",
+   "depois": "Vigência até elaboração de nova relação."
+  },
+  {
+   "cod": "006.01.02.007",
+   "campo": "obs",
+   "antes": "Vigência até a assinatura do Termo de transferência de documentos. Integram o processo de transferência de documentos a Relação de transferência  de documentos, o Termo de transferência de documentos e seus instrumentos de controle e pesquisa.",
+   "depois": "Vigência até a assinatura do Termo de transferência de documentos. Integram o processo de transferência de documentos a Relação de transferência de documentos, o Termo de transferência de documentos e seus instrumentos de controle e pesquisa."
+  },
+  {
+   "cod": "006.01.03.008",
+   "campo": "obs",
+   "antes": "Lei federal  n. 10.753/2003. Vigência até a baixa patrimonial.",
+   "depois": "Lei federal n. 10.753/2003. Vigência até a baixa patrimonial."
+  },
+  {
+   "cod": "006.01.03.013",
+   "campo": "obs",
+   "antes": "Lei Federal n.8.666/1993, arts 14 ao 16 e 89 ao 98,Lei Federal n. 10.028/2000, arts. 359-A ao  359-H; Decreto-Lei Federal n.2.848/1940 (código penal), art.109.",
+   "depois": "Lei Federal n.8.666/1993, arts 14 ao 16 e 89 ao 98,Lei Federal n. 10.028/2000, arts. 359-A ao 359-H; Decreto-Lei Federal n.2.848/1940 (código penal), art.109."
+  },
+  {
+   "cod": "006.01.03.025",
+   "campo": "obs",
+   "antes": "Lei Federal  n. 12.527/2011.",
+   "depois": "Lei Federal n. 12.527/2011."
+  },
+  {
+   "cod": "006.02.03.002",
+   "campo": "obs",
+   "antes": "Lei Federal n. 12.965/2014. Registro de acesso  e alteração em sistema de infraestrutura do ambiente de Tecnologia da Informação.",
+   "depois": "Lei Federal n. 12.965/2014. Registro de acesso e alteração em sistema de infraestrutura do ambiente de Tecnologia da Informação."
+  },
+  {
+   "cod": "006.03.02.003",
+   "campo": "obs",
+   "antes": "Trata-se de relação anual, a ser publicada pelasautoridades máximas de órgãos e entidades, de documentos  dados e informações classificadas ou reclassificadas no período, como sigilosas ou pessoais, com identificação para referência futura.",
+   "depois": "Trata-se de relação anual, a ser publicada pelasautoridades máximas de órgãos e entidades, de documentos dados e informações classificadas ou reclassificadas no período, como sigilosas ou pessoais, com identificação para referência futura."
+  },
+  {
+   "cod": "011.02.08.014",
+   "campo": "descricao",
+   "antes": "Processo de emissão de certidão de  projeto aprovado",
+   "depois": "Processo de emissão de certidão de projeto aprovado"
+  },
+  {
+   "cod": "011.03.02.005",
+   "campo": "obs",
+   "antes": "Lei Estadual n. 12.300/2006, art. 62; Decreto Estadual n. 8.468/1976, art. 78; Resolução SMA n. 48, art.  5º; Decreto Estadual n. 60.342/2014, art. 42; Decreto federal  n. 6.514/2008, art. 21; Lei Federal n. 9.605/1998. Vigência até o cumprimento da penalidade. .",
+   "depois": "Lei Estadual n. 12.300/2006, art. 62; Decreto Estadual n. 8.468/1976, art. 78; Resolução SMA n. 48, art. 5º; Decreto Estadual n. 60.342/2014, art. 42; Decreto federal n. 6.514/2008, art. 21; Lei Federal n. 9.605/1998. Vigência até o cumprimento da penalidade. ."
+  },
+  {
+   "cod": "011.03.02.009",
+   "campo": "obs",
+   "antes": "Decreto-Lei n. 20.910/1932, art. 1º. Vigência até  o cancelamento da multa ou a quitação da obrigação.",
+   "depois": "Decreto-Lei n. 20.910/1932, art. 1º. Vigência até o cancelamento da multa ou a quitação da obrigação."
+  },
+  {
+   "cod": "011.03.02.011",
+   "campo": "obs",
+   "antes": "Lei Federal n. 9.873/1999, art. 1º-A. Vigência até  a quitação da obrigação ou seu cancelamento.",
+   "depois": "Lei Federal n. 9.873/1999, art. 1º-A. Vigência até a quitação da obrigação ou seu cancelamento."
+  },
+  {
+   "cod": "011.03.03.005",
+   "campo": "obs",
+   "antes": "Vigência até a  renovação ou suspensão da licença.",
+   "depois": "Vigência até a renovação ou suspensão da licença."
+  },
+  {
+   "cod": "011.03.03.006",
+   "campo": "obs",
+   "antes": "Lei Federal n. 9.605/1998,  art. 32. Caso o documento integre um documento composto, seguirá sua temporalidade e destinação.",
+   "depois": "Lei Federal n. 9.605/1998, art. 32. Caso o documento integre um documento composto, seguirá sua temporalidade e destinação."
+  },
+  {
+   "cod": "011.03.03.007",
+   "campo": "obs",
+   "antes": "Lei Federal n. 9.605/1998,  art. 32. Caso o documento integre um documento composto, seguirá sua temporalidade e destinação.",
+   "depois": "Lei Federal n. 9.605/1998, art. 32. Caso o documento integre um documento composto, seguirá sua temporalidade e destinação."
+  },
+  {
+   "cod": "011.05.01.004",
+   "campo": "obs",
+   "antes": "Decreto Estadual n. 47.400/2002, art. 2º, III; Resolução CONAMA n. 237/1997, art. 18, III, §3º. Vigência até  elaboração de novo relatório.",
+   "depois": "Decreto Estadual n. 47.400/2002, art. 2º, III; Resolução CONAMA n. 237/1997, art. 18, III, §3º. Vigência até elaboração de novo relatório."
+  },
+  {
+   "cod": "012.04.01.003",
+   "campo": "obs",
+   "antes": "Lei Federal n. 8.313/1991;  Lei Federal n. 8.685/1993;  Lei Federal n.10.406/2002 (Código Civil), art. 206, §3º.",
+   "depois": "Lei Federal n. 8.313/1991; Lei Federal n. 8.685/1993; Lei Federal n.10.406/2002 (Código Civil), art. 206, §3º."
+  },
+  {
+   "cod": "012.04.01.005",
+   "campo": "obs",
+   "antes": "Lei Federal n. 8.313/1991;  Lei Federal n. 8.685/1993;  Lei Federal n.10.406/2002 (Código Civil), art. 206, §3º.",
+   "depois": "Lei Federal n. 8.313/1991; Lei Federal n. 8.685/1993; Lei Federal n.10.406/2002 (Código Civil), art. 206, §3º."
+  },
+  {
+   "cod": "012.04.03.013",
+   "campo": "descricao",
+   "antes": "Registro fotográfico de atividade  cultural",
+   "depois": "Registro fotográfico de atividade cultural"
+  },
+  {
+   "cod": "013.01.01.011",
+   "campo": "obs",
+   "antes": "Vigência  até atualização.",
+   "depois": "Vigência até atualização."
+  },
+  {
+   "cod": "015.03.03.004",
+   "campo": "obs",
+   "antes": "Vigência até o fim  do ano letivo.",
+   "depois": "Vigência até o fim do ano letivo."
+  },
+  {
+   "cod": "017.03.02.002",
+   "campo": "descricao",
+   "antes": "Notiﬁcação de multa de trânsito",
+   "depois": "Notificação de multa de trânsito"
+  },
+  {
+   "cod": "018.01.01.008",
+   "campo": "descricao",
+   "antes": "Laudo de Autorização para  Procedimento de Alta Complexidade - APAC",
+   "depois": "Laudo de Autorização para Procedimento de Alta Complexidade - APAC"
+  },
+  {
+   "cod": "018.02.01.018",
+   "campo": "obs",
+   "antes": "Lei n. 13.709/2018; Lei n. 13.787/2018, art. 6º; Resolução CFM n. 1.638/2002, art.1º. Resolução CFM n. 1.821/2007.  Alternativamente à eliminação, os prontuários com prazos esgotados poderão ser entregues ao paciente, seu procurador ou representante legal. Caberá às Comissões de Revisão de Prontuário e de Óbito e aos gestores das unidades hospitalares e ambulatoriais, decidir, excepcionalmente, pela preservação dos prontuários por prazo superior aos 20 anos, visando a promoção da pesquisa e a produção de conhecimento científico. Vigência até a última movimentação.",
+   "depois": "Lei n. 13.709/2018; Lei n. 13.787/2018, art. 6º; Resolução CFM n. 1.638/2002, art.1º. Resolução CFM n. 1.821/2007. Alternativamente à eliminação, os prontuários com prazos esgotados poderão ser entregues ao paciente, seu procurador ou representante legal. Caberá às Comissões de Revisão de Prontuário e de Óbito e aos gestores das unidades hospitalares e ambulatoriais, decidir, excepcionalmente, pela preservação dos prontuários por prazo superior aos 20 anos, visando a promoção da pesquisa e a produção de conhecimento científico. Vigência até a última movimentação."
+  },
+  {
+   "cod": "018.02.01.039",
+   "campo": "obs",
+   "antes": "Lei n. 8.069/1990 (Estatuto de Criança e do  Adolescente - ECA), art. 10, I; Portaria MS/GM n. 822/2001, ANEXO 3, ITEM 2.5; Resolução COFEN n. 429/2012, arts. 1º e 3º. Informação integra prontuário do paciente. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano.",
+   "depois": "Lei n. 8.069/1990 (Estatuto de Criança e do Adolescente - ECA), art. 10, I; Portaria MS/GM n. 822/2001, ANEXO 3, ITEM 2.5; Resolução COFEN n. 429/2012, arts. 1º e 3º. Informação integra prontuário do paciente. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
+  },
+  {
+   "cod": "018.02.04.004",
+   "campo": "obs",
+   "antes": "Resolução COFEN  n. 358/2009, art. 6º.",
+   "depois": "Resolução COFEN n. 358/2009, art. 6º."
+  },
+  {
+   "cod": "018.02.04.018",
+   "campo": "descricao",
+   "antes": "Planilha  de controle de cotas de exames",
+   "depois": "Planilha de controle de cotas de exames"
+  },
+  {
+   "cod": "018.02.04.066",
+   "campo": "obs",
+   "antes": "Decreto Federal n.  20.910/1932, art. 1º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano.",
+   "depois": "Decreto Federal n. 20.910/1932, art. 1º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
+  },
+  {
+   "cod": "018.02.04.070",
+   "campo": "obs",
+   "antes": "Decreto Federal n.  20.910/1932, art. 1º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano.",
+   "depois": "Decreto Federal n. 20.910/1932, art. 1º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
+  },
+  {
+   "cod": "018.02.04.117",
+   "campo": "obs",
+   "antes": "RDC n. 302/2005. Os dados guardados  no Sistema poderão ser eliminados após o prazo de guarda, mantendo-se a integridade do Sistema até a eliminação de toda a base de dados. Por tratar-se de informações digitais de guarda temporária, os dados deverão ser eliminados de forma irreversível e permanente, utilizando-se de ferramentas que sobrescrevam o espaço digital utilizado pelo arquivo. Vigência até a descontinuidade do Sistema ou sua substituição.",
+   "depois": "RDC n. 302/2005. Os dados guardados no Sistema poderão ser eliminados após o prazo de guarda, mantendo-se a integridade do Sistema até a eliminação de toda a base de dados. Por tratar-se de informações digitais de guarda temporária, os dados deverão ser eliminados de forma irreversível e permanente, utilizando-se de ferramentas que sobrescrevam o espaço digital utilizado pelo arquivo. Vigência até a descontinuidade do Sistema ou sua substituição."
+  },
+  {
+   "cod": "018.03.04.003",
+   "campo": "obs",
+   "antes": "Portaria n. 344/1998, art. 64, §3º;  RDC n. 11/2011, art. 35, §4º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano.",
+   "depois": "Portaria n. 344/1998, art. 64, §3º; RDC n. 11/2011, art. 35, §4º. Vigência até o encerramento do livro, ou, caso o registro seja feito em planilha, ao final de cada ano."
+  },
+  {
+   "cod": "018.03.04.004",
+   "campo": "obs",
+   "antes": "Portaria n. 344/1998, art. 63, § 1º. Vigência até o último atendimento ao beneficiado. Os dados guardados  no Sistema poderão ser eliminados após o prazo de guarda, mantendo-se a integridade do Sistema até a eliminação de toda a base de dados. Por tratar-se de informações digitais de guarda temporária, os dados deverão ser eliminados de forma irreversível e permanente, utilizando-se de ferramentas que sobrescrevam o espaço digital utilizado pelo arquivo.",
+   "depois": "Portaria n. 344/1998, art. 63, § 1º. Vigência até o último atendimento ao beneficiado. Os dados guardados no Sistema poderão ser eliminados após o prazo de guarda, mantendo-se a integridade do Sistema até a eliminação de toda a base de dados. Por tratar-se de informações digitais de guarda temporária, os dados deverão ser eliminados de forma irreversível e permanente, utilizando-se de ferramentas que sobrescrevam o espaço digital utilizado pelo arquivo."
+  },
+  {
+   "cod": "018.04.02.004",
+   "campo": "obs",
+   "antes": "RDC n. 302/2005, itens 5.4 e 6.3.8; Portaria CVS n. 13/2005, Anexo, 4.19, 4.62 e 4.63; RDC n. 67/2007.  Vigência até nova calibração e qualificação.",
+   "depois": "RDC n. 302/2005, itens 5.4 e 6.3.8; Portaria CVS n. 13/2005, Anexo, 4.19, 4.62 e 4.63; RDC n. 67/2007. Vigência até nova calibração e qualificação."
+  },
+  {
+   "cod": "018.06.01.001",
+   "campo": "obs",
+   "antes": "Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal);  Lei n. 11.520/2007. Vigência até a emissão do parecer.",
+   "depois": "Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal); Lei n. 11.520/2007. Vigência até a emissão do parecer."
+  },
+  {
+   "cod": "018.06.03.001",
+   "campo": "obs",
+   "antes": "Lei n. 9.434/1997; Portaria n. 2.600/2009; Portaria n. 2.567/2016; Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal).  Vigência até a publicação do credenciamento no diário oficial.",
+   "depois": "Lei n. 9.434/1997; Portaria n. 2.600/2009; Portaria n. 2.567/2016; Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal). Vigência até a publicação do credenciamento no diário oficial."
+  },
+  {
+   "cod": "018.06.03.002",
+   "campo": "obs",
+   "antes": "Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal); Lei n. 9.434/1997; Decreto n. 52.047/2007, art, 16,  IV; Portaria n. 2.600/2009; Decreto n. 9.175/2017, art. 11, §§ 5º, 6º e 7º. Vigência até a perda do prazo para renovação do pedido.",
+   "depois": "Decreto-Lei n. 2.848/1940, art. 109, III (Código Penal); Lei n. 9.434/1997; Decreto n. 52.047/2007, art, 16, IV; Portaria n. 2.600/2009; Decreto n. 9.175/2017, art. 11, §§ 5º, 6º e 7º. Vigência até a perda do prazo para renovação do pedido."
+  },
+  {
+   "cod": "018.07.03.003",
+   "campo": "descricao",
+   "antes": "Plano de controle de infecções sexualmente transmissíveis  IST/AIDS",
+   "depois": "Plano de controle de infecções sexualmente transmissíveis IST/AIDS"
+  },
+  {
+   "cod": "018.07.04.004",
+   "campo": "obs",
+   "antes": "Lei  n. 11.794/2008.",
+   "depois": "Lei n. 11.794/2008."
+  },
+  {
+   "cod": "018.07.04.007",
+   "campo": "obs",
+   "antes": "Lei  n. 11.794/2008.",
+   "depois": "Lei n. 11.794/2008."
+  },
+  {
+   "cod": "018.07.04.009",
+   "campo": "obs",
+   "antes": "Lei  n. 11.794/2008. Vigência até a morte do animal.",
+   "depois": "Lei n. 11.794/2008. Vigência até a morte do animal."
+  }
+ ],
+ "nome": [
+  {
+   "cod": "001.01.02.012",
+   "antes": "Registro de controle de atos da presidência",
+   "depois": "Registro de controle de atos do Gabinete do Prefeito"
+  },
+  {
+   "cod": "001.03.04.009",
+   "antes": "Processo de constituição de comissão, conselho ou grupo de trabalho",
+   "depois": "Processo de constituição e acompanhamento de comissão, conselho ou grupo de trabalho"
+  },
+  {
+   "cod": "003.02.02.022",
+   "antes": "Processo de concesão e incorporação de vantagens pecuniárias",
+   "depois": "Processo de concessão e incorporação de vantagens pecuniárias"
+  },
+  {
+   "cod": "003.07.02.008",
+   "antes": "Processo de abertura de processo seletivo para preechimento de função-atividade mediante admissão",
+   "depois": "Processo de abertura de processo seletivo para preenchimento de função-atividade mediante admissão"
+  },
+  {
+   "cod": "012.04.03.011",
+   "antes": "Portifólio de artista",
+   "depois": "Portfólio de artista"
+  },
+  {
+   "cod": "001.03.04.014",
+   "antes": "Relatório anual de atividades, programas, projetos ou ações do orgão, entidade ou empresa",
+   "depois": "Relatório anual de atividades, programas, projetos ou ações do órgão, entidade ou empresa"
+  },
+  {
+   "cod": "003.03.02.013",
+   "antes": "Processo de compensação previdênciária",
+   "depois": "Processo de compensação previdenciária"
+  },
+  {
+   "cod": "011.02.07.030",
+   "antes": "Relatorio mensal de ITBI",
+   "depois": "Relatório mensal de ITBI"
+  }
+ ],
+ "obs": [
+  {
+   "cod": "001.01.02.006",
+   "antes": "O resultado da votação está registrada na Ata de sessão.",
+   "depois": "O resultado da votação está registrado na Ata de sessão."
+  },
+  {
+   "cod": "001.02.02.002",
+   "antes": "Trata-se de processo para elaboração de decreto, estatuto, codigo, regulamento, regimento, instrução normativa, resolução, deliberação, portaria. Vigência até aprovação da autoridade competente ou com a sua negativa.",
+   "depois": "Trata-se de processo para elaboração de decreto, estatuto, código, regulamento, regimento, instrução normativa, resolução, deliberação, portaria. Vigência até aprovação da autoridade competente ou com a sua negativa."
+  },
+  {
+   "cod": "001.03.03.001",
+   "antes": "Trata-se de segunda via, pois a primeira via foi encaminhado ao interessado.",
+   "depois": "Trata-se de segunda via, pois a primeira via foi encaminhada ao interessado."
+  },
+  {
+   "cod": "001.03.03.008",
+   "antes": "Vigência até término da apuração. O parecer integra o Processo de apuração de denúncia ou reclamação.",
+   "depois": "Vigência até o término da apuração. O parecer integra o Processo de apuração de denúncia ou reclamação."
+  },
+  {
+   "cod": "002.03.01.002",
+   "antes": "Trata-se de publicações em geral, como livro, periódico, cartilha, roteiro, manual, folheto, fôlder, flyer, cartaz institucional, vídeo, e-book. Um exemplar das publicações oficiais ou coedições (livros ou periódicos) dos órgãos e entidades da administração pública municipal deve ser encaminhado ao Arquivo Público do Município para guarda permanente e acesso público em sua Biblioteca.",
+   "depois": "Trata-se de publicações em geral, como livro, periódico, cartilha, roteiro, manual, folheto, folder, flyer, cartaz institucional, vídeo, e-book. Um exemplar das publicações oficiais ou coedições (livros ou periódicos) dos órgãos e entidades da administração pública municipal deve ser encaminhado ao Arquivo Público do Município para guarda permanente e acesso público em sua Biblioteca."
+  },
+  {
+   "cod": "002.04.01.010",
+   "antes": "A vigência esgota-se com a concessão das condecorações, medalhas e outras honoroficências. O expediente deverá ser aberto a cada solicitação de condecorações, medalhas e outras honorificências.",
+   "depois": "A vigência esgota-se com a concessão das condecorações, medalhas e outras honorificências. O expediente deverá ser aberto a cada solicitação de condecorações, medalhas e outras honorificências."
+  },
+  {
+   "cod": "003.02.04.004",
+   "antes": "O processo de revisão deverá ser apensado ao processo administrativo ou ao processo de sindicância até o témino da apuração. Vigência até a conclusão da revisão. A decisão deverá ser averbada no prontuário funcional.",
+   "depois": "O processo de revisão deverá ser apensado ao processo administrativo ou ao processo de sindicância até o término da apuração. Vigência até a conclusão da revisão. A decisão deverá ser averbada no prontuário funcional."
+  },
+  {
+   "cod": "003.03.02.015",
+   "antes": "O documento é encaminhado pelo Derpartamento de Gestão de Pessoas para a Secretaria da Fazenda para pagamento e atualização de dados.",
+   "depois": "O documento é encaminhado pelo Departamento de Gestão de Pessoas para a Secretaria da Fazenda para pagamento e atualização de dados."
+  },
+  {
+   "cod": "003.07.01.004",
+   "antes": "Intregram o Dossiê: requisição de treinamento aprovada, material didático, lista de presença, pesquisa de opinião de funcionários e material de divulgação. Vigência até a conclusão do curso.",
+   "depois": "Integram o Dossiê: requisição de treinamento aprovada, material didático, lista de presença, pesquisa de opinião de funcionários e material de divulgação. Vigência até a conclusão do curso."
+  },
+  {
+   "cod": "004.02.01.025",
+   "antes": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.6º, II e 89 ao 98; Lei Complemetar Estadual n.709/1993, art. 41, §1º.",
+   "depois": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.6º, II e 89 ao 98; Lei Complementar Estadual n.709/1993, art. 41, §1º."
+  },
+  {
+   "cod": "004.02.02.013",
+   "antes": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.17, II e 89 ao 98; Lei Complemetar Estadual n. 709/1993, art. 41, §1º.",
+   "depois": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.17, II e 89 ao 98; Lei Complementar Estadual n. 709/1993, art. 41, §1º."
+  },
+  {
+   "cod": "004.02.02.014",
+   "antes": "Lei Complemetar Estadual n. 709/1993.",
+   "depois": "Lei Complementar Estadual n. 709/1993."
+  },
+  {
+   "cod": "004.02.02.015",
+   "antes": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.17, II e 89 ao 98; Lei Complemetar Estadual n. 709/1993, art. 41, §1º.",
+   "depois": "Decreto-Lei Federal n. 2.848/1940 (Código Penal), art. 109; Lei Federal n. 8.666/1993, arts.17, II e 89 ao 98; Lei Complementar Estadual n. 709/1993, art. 41, §1º."
+  },
+  {
+   "cod": "005.02.03.033",
+   "antes": "Vigência durante a inscrição do municipio no programa.",
+   "depois": "Vigência durante a inscrição do município no programa."
+  },
+  {
+   "cod": "005.02.05.002",
+   "antes": "Vigência até descisão final.",
+   "depois": "Vigência até decisão final."
+  },
+  {
+   "cod": "005.02.05.003",
+   "antes": "Vigência até descisão final.",
+   "depois": "Vigência até decisão final."
+  },
+  {
+   "cod": "005.02.05.004",
+   "antes": "Vigência até descisão final.",
+   "depois": "Vigência até decisão final."
+  },
+  {
+   "cod": "005.02.12.005",
+   "antes": "Vigênica até liberação do recurso.",
+   "depois": "Vigência até liberação do recurso."
+  },
+  {
+   "cod": "005.02.12.006",
+   "antes": "Lei n. 10.406/2002 (Código Civil), art. 205. Vigênica até liberação da verba.",
+   "depois": "Lei n. 10.406/2002 (Código Civil), art. 205. Vigência até liberação da verba."
+  },
+  {
+   "cod": "006.01.02.001",
+   "antes": "Constam do Dossiê cópia do ato de criação da comissão, atas, ofícios, relatórios e demais documentos produzidos e recebidos pela Comissões Permanentes de Avaliação de Documentos - CPAD. Vigência até a extinção, dissolução, fusão, cisão, incorporação, transformação ou privatização do orgão/entidade.",
+   "depois": "Constam do Dossiê cópia do ato de criação da comissão, atas, ofícios, relatórios e demais documentos produzidos e recebidos pelas Comissões Permanentes de Avaliação de Documentos - CPAD. Vigência até a extinção, dissolução, fusão, cisão, incorporação, transformação ou privatização do órgão/entidade."
+  },
+  {
+   "cod": "006.01.03.015",
+   "antes": "Vigência até a devolução do acervo arquivístico, bibliográfico, museológico ou artistíco.",
+   "depois": "Vigência até a devolução do acervo arquivístico, bibliográfico, museológico ou artístico."
+  },
+  {
+   "cod": "006.02.03.003",
+   "antes": "Lei Federal n. 12.965/2014. Registro com os acessos dos usuários à Internet a partir da rede fornecida pelo orgão ou entidade.",
+   "depois": "Lei Federal n. 12.965/2014. Registro com os acessos dos usuários à Internet a partir da rede fornecida pelo órgão ou entidade."
+  },
+  {
+   "cod": "011.02.11.002",
+   "antes": "Vigênca até alteração da legislação.",
+   "depois": "Vigência até alteração da legislação."
+  },
+  {
+   "cod": "011.04.02.008",
+   "antes": "Vigência até a regullarização do loteamento.",
+   "depois": "Vigência até a regularização do loteamento."
+  },
+  {
+   "cod": "011.05.01.004",
+   "antes": "Decreto Estadual n. 47.400/2002, art. 2º, III; Resolução CONAMA n. 237/1997, art. 18, III, §3º. Vigência até elaboração de novo relatório.",
+   "depois": "Decreto Estadual n. 47.400/2002, art. 2º, III; Resolução CONAMA n. 237/1997, art. 18, III, §3º. Vigência até a elaboração de novo relatório."
+  },
+  {
+   "cod": "012.04.01.008",
+   "antes": "Vigência até a seleção do proposta. Se o documento integrar um processo, deve seguir a destinação deste.",
+   "depois": "Vigência até a seleção da proposta. Se o documento integrar um processo, deve seguir a destinação deste."
+  },
+  {
+   "cod": "017.03.01.003",
+   "antes": "Vigência até elaboração de novo relatório.",
+   "depois": "Vigência até a elaboração de novo relatório."
+  },
+  {
+   "cod": "018.02.04.008",
+   "antes": "Vigência até o prenchimento da declaração de nascido vivo. Trata-se da via que não integra o Prontuário do paciente.",
+   "depois": "Vigência até o preenchimento da declaração de nascido vivo. Trata-se da via que não integra o Prontuário do paciente."
+  },
+  {
+   "cod": "018.02.04.009",
+   "antes": "Vigência até o prenchimento da declaração de óbito. Trata-se da via que não integra o Prontuário do paciente.",
+   "depois": "Vigência até o preenchimento da declaração de óbito. Trata-se da via que não integra o Prontuário do paciente."
+  },
+  {
+   "cod": "018.03.01.002",
+   "antes": "Portaria MS/SVS n. 272/1998; RDC ANVISA n. 45/2003. Trata-se da via da farmácia. A outra via integra o prontúario de paciente.",
+   "depois": "Portaria MS/SVS n. 272/1998; RDC ANVISA n. 45/2003. Trata-se da via da farmácia. A outra via integra o prontuário de paciente."
+  },
+  {
+   "cod": "018.06.05.004",
+   "antes": "Portaria de Consolidação do Ministério da Saúde, n. 01/2017, art. 97. Vigência até atulização da programação.",
+   "depois": "Portaria de Consolidação do Ministério da Saúde, n. 01/2017, art. 97. Vigência até atualização da programação."
+  },
+  {
+   "cod": "018.07.01.004",
+   "antes": "Portaria MS 522/2013; Nota Técnica n. 05/2015 do Ministério da Saúde. Vigência até a autorizacao ou com sua negativa.",
+   "depois": "Portaria MS 522/2013; Nota Técnica n. 05/2015 do Ministério da Saúde. Vigência até a autorização ou com sua negativa."
+  },
+  {
+   "cod": "017.02.02.011",
+   "antes": "Vigência até o cancelamento da autorização ou permissão.",
+   "depois": "Vigência até o cancelamento da permissão ou autorização."
+  },
+  {
+   "cod": "001.02.03.002",
+   "antes": "Documento produzido em duas vias. Uma via instrui o processo e a outra via deve ser arquivada com os demais pareceres. A guarda permanente deve-se ao valor do documento para a jurisprudencia administrativa e a pesquisa.",
+   "depois": "Documento produzido em duas vias. Uma via instrui o processo e a outra via deve ser arquivada com os demais pareceres. A guarda permanente deve-se ao valor do documento para a jurisprudência administrativa e a pesquisa."
+  },
+  {
+   "cod": "001.02.03.003",
+   "antes": "Documento produzido em duas vias. Uma via instrui o processo e a outra via deve ser arquivada com os demais pareceres. A guarda permanente deve-se ao valor do documento para a jurisprudencia administrativa e a pesquisa.",
+   "depois": "Documento produzido em duas vias. Uma via instrui o processo e a outra via deve ser arquivada com os demais pareceres. A guarda permanente deve-se ao valor do documento para a jurisprudência administrativa e a pesquisa."
+  }
+ ],
+ "no": [
+  {
+   "cod": "014.01.02",
+   "antes": "Controle de fonecimento de materiais, aparelhos, auxílios e benefícios",
+   "depois": "Controle de fornecimento de materiais, aparelhos, auxílios e benefícios"
+  },
+  {
+   "cod": "014.02",
+   "antes": "Coordenação de políticas e programas sociais",
+   "depois": "Coordenação de programas de proteção social"
+  },
+  {
+   "cod": "018.06.01",
+   "antes": "Apoio a ações de proteção a saúde",
+   "depois": "Apoio a ações de proteção à saúde"
+  }
+ ],
+ "novo_no": [
+  {
+   "cod": "016.02",
+   "descricao": "Apoio e financiamento do esporte"
+  },
+  {
+   "cod": "016.02.01",
+   "descricao": "Incentivo ao esporte"
+  }
+ ],
+ "novo_doc": [
+  {
+   "cod": "001.01.02.014",
+   "descricao": "Dossiê relativo ao controle de compromissos oficiais",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "1",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 40
+  },
+  {
+   "cod": "001.01.03.004",
+   "descricao": "Expediente relativo à publicidade de atos oficiais",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "1",
+   "eliminacao": true,
+   "obs": "Vigência até a publicação do ato.",
+   "pagina_decreto": 40
+  },
+  {
+   "cod": "001.02.04.005",
+   "descricao": "Processo de chamamento público",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Lei federal n.13.019/2014, Lei federal n. 14.133/2021, art.79 e Decreto federal n. 8.726/2016. A vigência esgota-se com a publicação da homologação do chamamento.",
+   "pagina_decreto": 43
+  },
+  {
+   "cod": "001.03.02.003",
+   "descricao": "Expediente relativo ao alistamento de serviço militar",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "1",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 45
+  },
+  {
+   "cod": "001.03.04.022",
+   "descricao": "Processo de eleição de membros para comitê ou conselho municipal",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "4",
+   "eliminacao": true,
+   "obs": "Vigência até a nova posse dos eleitos.",
+   "pagina_decreto": 48
+  },
+  {
+   "cod": "001.03.04.023",
+   "descricao": "Dossiê de acompanhamento das atividades de comitê ou conselho municipal",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "1",
+   "eliminacao": false,
+   "obs": "Vigência até a eleição de novo comitê ou Conselho.",
+   "pagina_decreto": 48
+  },
+  {
+   "cod": "001.03.04.024",
+   "descricao": "Processo de monitoramento, medição, análise e avaliação de atividades",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "A vigência esgota-se com o relatório final.",
+   "pagina_decreto": 48
+  },
+  {
+   "cod": "001.03.07.009",
+   "descricao": "Processo relativo ao planejamento do desenvolvimento econômico",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 49
+  },
+  {
+   "cod": "002.01.01.002",
+   "descricao": "Dossiê relativo à divulgação das ações de governo",
+   "prazo_vigencia": "1",
+   "unidade_atribuicao_arquivistica": "0",
+   "eliminacao": true,
+   "obs": null,
+   "pagina_decreto": 50
+  },
+  {
+   "cod": "002.01.02.010",
+   "descricao": "Expediente relativo à divulgação das ações de governo",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 51
+  },
+  {
+   "cod": "002.03.01.005",
+   "descricao": "Processo para elaboração de publicação oficial ou coedição",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "1",
+   "eliminacao": false,
+   "obs": "Vigência até a publicação.",
+   "pagina_decreto": 54
+  },
+  {
+   "cod": "003.01.01.018",
+   "descricao": "Processo relativo ao registro de frequência",
+   "prazo_vigencia": "1",
+   "unidade_atribuicao_arquivistica": "60",
+   "eliminacao": true,
+   "obs": null,
+   "pagina_decreto": 60
+  },
+  {
+   "cod": "003.01.02.007",
+   "descricao": "Processo relativo aos atos de aposentadoria, reforma, pensão e disponibilidade",
+   "prazo_vigencia": "1",
+   "unidade_atribuicao_arquivistica": "60",
+   "eliminacao": true,
+   "obs": null,
+   "pagina_decreto": 61
+  },
+  {
+   "cod": "003.02.05.010",
+   "descricao": "Processo relativo à elaboração de contrato de trabalho",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "60",
+   "eliminacao": true,
+   "obs": "Vigência até o rompimento do vínculo jurídico com a Prefeitura.",
+   "pagina_decreto": 69
+  },
+  {
+   "cod": "003.03.02.034",
+   "descricao": "Processo relativo à elaboração de expedientes para a folha de pagamento",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "60",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 78
+  },
+  {
+   "cod": "004.02.03.007",
+   "descricao": "Processo relativo à verificação e controle de estoque",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 96
+  },
+  {
+   "cod": "005.02.01.004",
+   "descricao": "Processo relativo ao acompanhamento da execução orçamentária e financeira",
+   "prazo_vigencia": "Até a aprovação das contas",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 101
+  },
+  {
+   "cod": "005.02.14.018",
+   "descricao": "Processo de prestação de contas de convênio, acordo, parceria ou cooperação técnica",
+   "prazo_vigencia": "Até a aprovação das contas",
+   "unidade_atribuicao_arquivistica": "12",
+   "eliminacao": true,
+   "obs": "Decreto-Lei n. 2.848/1940 (Código Penal), art.109, III. Processo aberto em decorrência de convênio, acordo, parceria, colaboração, fomento ou cooperação técnica que envolva repasses de recursos públicos e ao qual deve sempre fazer referência.",
+   "pagina_decreto": 115
+  },
+  {
+   "cod": "006.01.05.006",
+   "descricao": "Processo relativo à descrição de acervos",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "1",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 120
+  },
+  {
+   "cod": "006.02.03.007",
+   "descricao": "Processo relativo à vistoria e controle da integridade de sistemas de informática",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "12",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 123
+  },
+  {
+   "cod": "006.03.02.007",
+   "descricao": "Dossiê relativo ao controle de restrição de acesso",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 125
+  },
+  {
+   "cod": "011.01.01.013",
+   "descricao": "Processo relativo à compra, venda ou uso de terreno em cemitério",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "20",
+   "eliminacao": false,
+   "obs": "A vigência esgota-se com a venda ou o término do uso do terreno ou jazigo.",
+   "pagina_decreto": 156
+  },
+  {
+   "cod": "011.02.04.008",
+   "descricao": "Processo relativo à drenagem, saneamento e canalização de rios e córregos",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "2",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 160
+  },
+  {
+   "cod": "011.02.06.009",
+   "descricao": "Processo relativo à iluminação pública",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 160
+  },
+  {
+   "cod": "011.02.11.015",
+   "descricao": "Processo relativo ao planejamento urbano",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 164
+  },
+  {
+   "cod": "011.02.13.003",
+   "descricao": "Processo relativo à regularização de propriedade de conjunto habitacional",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Vigência até a regularização.",
+   "pagina_decreto": 165
+  },
+  {
+   "cod": "011.05.03.004",
+   "descricao": "Processo relativo ao monitoramento da gestão e do descarte de resíduos",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "10",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 172
+  },
+  {
+   "cod": "012.01.01.004",
+   "descricao": "Dossiê relativo à disponibilização de equipamentos públicos para atividades culturais",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "2",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 173
+  },
+  {
+   "cod": "012.03.02.004",
+   "descricao": "Processo relativo à realização de pesquisa e difusão cultural",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "0",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 176
+  },
+  {
+   "cod": "013.01.01.012",
+   "descricao": "Processo relativo ao cadastramento e controle de feiras e comércio livre",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 181
+  },
+  {
+   "cod": "013.02.01.004",
+   "descricao": "Processo relativo à vigilância sanitária",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 183
+  },
+  {
+   "cod": "014.01.01.005",
+   "descricao": "Expediente relativo ao apoio a projetos sociais e de cidadania",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 184
+  },
+  {
+   "cod": "014.01.03.008",
+   "descricao": "Expediente relativo ao controle de repasse de recursos",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até elaboração de novo relatório.",
+   "pagina_decreto": 185
+  },
+  {
+   "cod": "014.01.04.013",
+   "descricao": "Dossiê relativo ao fomento às atividades de geração de emprego",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 185
+  },
+  {
+   "cod": "014.02.01.023",
+   "descricao": "Dossiê relativo ao gerenciamento e controle de programas de proteção social",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "10",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 188
+  },
+  {
+   "cod": "015.01.01.010",
+   "descricao": "Processo relativo ao apoio administrativo de estabelecimentos escolares",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "10",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 192
+  },
+  {
+   "cod": "015.01.03.003",
+   "descricao": "Dossiê relativo ao controle de repasse de verbas para promoção da educação",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 192
+  },
+  {
+   "cod": "015.02.01.014",
+   "descricao": "Dossiê relativo ao controle da merenda escolar",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 195
+  },
+  {
+   "cod": "015.02.02.005",
+   "descricao": "Expediente relativo ao controle de repasses e recursos financeiros para a alimentação escolar",
+   "prazo_vigencia": "1",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": null,
+   "pagina_decreto": 195
+  },
+  {
+   "cod": "015.03.01.007",
+   "descricao": "Expediente relativo ao acompanhamento da vida escolar dos alunos",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "80",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 196
+  },
+  {
+   "cod": "015.03.02.003",
+   "descricao": "Expediente relativo ao apoio didático-pedagógico",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "0",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 196
+  },
+  {
+   "cod": "015.03.03.009",
+   "descricao": "Dossiê relativo à coordenação de estágios profissionalizantes",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 197
+  },
+  {
+   "cod": "015.04.01.012",
+   "descricao": "Expediente relativo ao gerenciamento de vagas educacionais",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final do ano letivo.",
+   "pagina_decreto": 199
+  },
+  {
+   "cod": "015.04.02.008",
+   "descricao": "Dossiê relativo ao planejamento das ações educacionais",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 200
+  },
+  {
+   "cod": "015.04.03.006",
+   "descricao": "Dossiê relativo ao processamento de dados estatísticos da área escolar",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "0",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 200
+  },
+  {
+   "cod": "016.02.01.001",
+   "descricao": "Processo de concessão de Bolsa Atleta",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "A vigência esgota-se com o encerramento da concessão da bolsa.",
+   "pagina_decreto": 202
+  },
+  {
+   "cod": "016.02.01.002",
+   "descricao": "Processo de ajuda de custo a atletas e equipes de esportes",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "A vigência esgota-se com a aprovação das contas da ajuda de custo.",
+   "pagina_decreto": 202
+  },
+  {
+   "cod": "017.03.01.005",
+   "descricao": "Dossiê relativo às estatísticas de trânsito",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 206
+  },
+  {
+   "cod": "017.03.02.010",
+   "descricao": "Processo relativo à fiscalização de trânsito e aplicação de penalidades",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 207
+  },
+  {
+   "cod": "018.01.01.017",
+   "descricao": "Expediente relativo ao acompanhamento e controle da realização de exames de diagnóstico e laboratorial",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "10",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 209
+  },
+  {
+   "cod": "018.02.01.047",
+   "descricao": "Expediente de controle de procedimentos administrativos, ambulatoriais e hospitalares",
+   "prazo_vigencia": "1",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 213
+  },
+  {
+   "cod": "018.02.05.018",
+   "descricao": "Expediente relativo ao gerenciamento da demanda, oferta e qualidade de tecidos, componentes e fluídos humanos para doação",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "20",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 222
+  },
+  {
+   "cod": "018.05.02.006",
+   "descricao": "Dossiê relativo ao acompanhamento do programa de educação física",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 228
+  },
+  {
+   "cod": "018.05.04.009",
+   "descricao": "Dossiê relativo ao controle de ações de reabilitação em saúde",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "10",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 229
+  },
+  {
+   "cod": "018.06.04.005",
+   "descricao": "Dossiê relativo à implantação e controle do cartão nacional de saúde - Cartão SUS",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 232
+  },
+  {
+   "cod": "018.07.03.010",
+   "descricao": "Dossiê relativo ao controle de Infecções Sexualmente Transmissíveis - IST",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 234
+  },
+  {
+   "cod": "018.07.05.027",
+   "descricao": "Dossiê relativo ao controle e monitoramento de doenças e agravos",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "10",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 237
+  },
+  {
+   "cod": "019.01.01.009",
+   "descricao": "Processo relativo à prevenção de acidentes em áreas de risco",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 239
+  },
+  {
+   "cod": "019.02.01.003",
+   "descricao": "Processo relativo à apuração de infrações disciplinares de integrantes da guarda civil e da defesa civil",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até a conclusão da apuração.",
+   "pagina_decreto": 240
+  },
+  {
+   "cod": "019.02.02.009",
+   "descricao": "Processo relativo à capacitação em segurança pública",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": false,
+   "obs": "Vigência até a conclusão da capacitação.",
+   "pagina_decreto": 240
+  },
+  {
+   "cod": "019.02.03.005",
+   "descricao": "Dossiê relativo ao controle de equipamentos de segurança",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "5",
+   "eliminacao": true,
+   "obs": "Vigência até o final de cada ano.",
+   "pagina_decreto": 241
+  },
+  {
+   "cod": "019.02.05.006",
+   "descricao": "Processo relativo ao registro e controle de ocorrências",
+   "prazo_vigencia": "vigência",
+   "unidade_atribuicao_arquivistica": "10",
+   "eliminacao": false,
+   "obs": "Vigência até elaboração do relatório anual.",
+   "pagina_decreto": 241
+  }
+ ],
+ "inativo": [
+  {
+   "cod": "014.02.01.010",
+   "substituido_por": "001.03.04.022"
+  },
+  {
+   "cod": "014.02.02.002",
+   "substituido_por": "001.03.04.023"
+  }
+ ],
+ "total_tipologias": 1976
+}

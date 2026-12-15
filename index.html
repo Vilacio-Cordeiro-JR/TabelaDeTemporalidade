@@ -23,7 +23,8 @@
 
     <section class="toolbar" aria-label="Pesquisa e visualização">
         <div class="seg" role="group" aria-label="Modo de visualização">
-            <button id="btnViewCascade" type="button" class="seg__btn is-active" aria-pressed="true">Plano de classificação</button>
+            <button id="btnViewCascade" type="button" class="seg__btn is-active" aria-pressed="true">Navegar</button>
+            <button id="btnViewPlan" type="button" class="seg__btn" aria-pressed="false"><span class="lbl-long">Plano de classificação</span><span class="lbl-short">Plano</span></button>
             <button id="btnViewList" type="button" class="seg__btn" aria-pressed="false">Lista</button>
             <button id="btnViewFav" type="button" class="seg__btn" aria-pressed="false">★ Favoritos</button>
         </div>
@@ -42,6 +43,7 @@
     <main class="main-content">
         <div id="cascadeWrapper" class="cascade-wrapper"></div>
         <div id="listViewWrapper" class="list-wrapper" hidden></div>
+        <div id="planWrapper" class="plan-wrapper" hidden></div>
     </main>
 
     <dialog id="glossModal" class="gloss-modal" aria-labelledby="glossModalTitle"></dialog>
@@ -54,5 +56,6 @@
 
     <script src="search.js"></script>
     <script src="app.js"></script>
+    <script src="plano.js"></script>
 </body>
 </html>
