@@ -29,6 +29,8 @@ let searchMeta = { ignored: [], partial: false, intent: null };
 let viewBeforeSearch = null;
 let favoriteDocs = new Set(JSON.parse(localStorage.getItem('fav_docs') || '[]'));
 let showingFavoritesOnly = false;
+// Filtros da pesquisa: área (MEIO/FIM), função (código de 3 dígitos) e destinação.
+let searchFilters = { area: '', funcao: '', destino: '' };
 
 const allDocs = [];
 const folderState = new Map();
@@ -220,8 +222,16 @@ function bindEvents() {
         const action = e.target.closest('[data-action]');
         if (!action) return;
         if (action.dataset.action === 'clear-search') return clearSearch();
+        if (action.dataset.action === 'clear-filters') return setSearchFilters({ area: '', funcao: '', destino: '' });
+        if (action.dataset.action === 'set-filter') return setSearchFilters({ [action.dataset.key]: action.dataset.value });
+        if (!['expand', 'collapse'].includes(action.dataset.action)) return;
         setAllFolders(currentNode(), action.dataset.action === 'expand');
         renderListView();
+    });
+
+    $('listViewWrapper').addEventListener('change', (e) => {
+        const sel = e.target.closest('select[data-filter]');
+        if (sel) setSearchFilters({ [sel.dataset.filter]: sel.value });
     });
 
     const dlg = $('glossModal');
@@ -638,9 +648,76 @@ function resultHtml(doc, via = null) {
         </div>`;
 }
 
+/* ---------- Filtros da pesquisa ---------- */
+
+function docMatchesFilters(doc) {
+    const path = pathTo(doc);
+    const f = searchFilters;
+    if (f.area && (path[1] && path[1].cod) !== f.area) return false;
+    if (f.funcao && (path[2] && path[2].cod) !== f.funcao) return false;
+    if (f.destino) {
+        const e = doc.documento && doc.documento.eliminacao;
+        if (f.destino === 'eliminacao' && e !== true) return false;
+        if (f.destino === 'permanente' && e !== false) return false;
+    }
+    return true;
+}
+
+function filteredResults() {
+    return searchResults.filter((r) => docMatchesFilters(r.doc));
+}
+
+function hasSearchFilters() {
+    return !!(searchFilters.area || searchFilters.funcao || searchFilters.destino);
+}
+
+// Aplica filtros (aceita os sugeridos pelo assistente) e redesenha os resultados.
+function setSearchFilters(patch) {
+    const next = { ...searchFilters, ...patch };
+    if (patch.area !== undefined && next.funcao) {
+        const fn = treeData && treeData.filhos.flatMap((a) => a.filhos.map((f) => ({ area: a.cod, cod: f.cod })))
+            .find((f) => f.cod === next.funcao);
+        if (next.area && fn && fn.area !== next.area) next.funcao = '';
+    }
+    if (patch.funcao) {
+        const area = treeData && treeData.filhos.find((a) => a.filhos.some((f) => f.cod === patch.funcao));
+        if (area) next.area = area.cod;
+    }
+    searchFilters = next;
+    if (!searchTerms.length) return;
+    $('searchStatus').textContent = searchResults.length
+        ? plural(filteredResults().length, 'resultado', 'resultados') + (hasSearchFilters() ? ' com filtros.' : '.')
+        : 'Nenhum documento encontrado.';
+    renderSearchResults();
+}
+
+function filterBarHtml() {
+    if (!treeData) return '';
+    const f = searchFilters;
+    const opt = (value, label, cur) => `<option value="${esc(value)}"${value === cur ? ' selected' : ''}>${esc(label)}</option>`;
+    const areas = treeData.filhos;
+    const funcs = areas.filter((a) => !f.area || a.cod === f.area)
+        .flatMap((a) => a.filhos)
+        .map((fn) => opt(fn.cod, `${fn.cod} – ${fn.descricao.charAt(0)}${fn.descricao.slice(1).toLowerCase()}`, f.funcao)).join('');
+    return `
+        <div class="filters" role="group" aria-label="Filtros da pesquisa">
+            <label class="filters__item"><span>Área</span>
+                <select data-filter="area">${opt('', 'Todas', f.area)}${areas.map((a) => opt(a.cod, a.descricao, f.area)).join('')}</select>
+            </label>
+            <label class="filters__item filters__item--wide"><span>Função</span>
+                <select data-filter="funcao">${opt('', 'Todas', f.funcao)}${funcs}</select>
+            </label>
+            <label class="filters__item"><span>Destinação</span>
+                <select data-filter="destino">${opt('', 'Todas', f.destino)}${opt('eliminacao', 'Eliminação', f.destino)}${opt('permanente', 'Guarda permanente', f.destino)}</select>
+            </label>
+            ${hasSearchFilters() ? '<button type="button" class="btn btn--small" data-action="clear-filters">Limpar filtros</button>' : ''}
+        </div>`;
+}
+
 function resultsHtml() {
+    const visible = filteredResults();
     return TIERS.map((tier) => {
-        const docs = searchResults.filter((r) => r.tier === tier.key);
+        const docs = visible.filter((r) => r.tier === tier.key);
         if (!docs.length) return '';
         return `
             <section class="result-group result-group--${tier.key}">
@@ -680,27 +757,40 @@ function searchHintHtml() {
 function renderSearchResults() {
     const container = $('listViewWrapper');
     const total = searchResults.length;
+    const shown = filteredResults().length;
     const typed = $('searchInput').value.trim();
+    const agente = window.TTDAgente;
 
-    const body = total
+    const body = shown
         ? resultsHtml()
-        : `<div class="notice">
-               <p>Nenhum documento encontrado para <strong>“${esc(typed)}”</strong>.</p>
-               <p>Tente outro termo, sinônimo ou código.</p>
-           </div>`;
+        : total
+            ? `<div class="notice">
+                   <p>Nenhum dos ${plural(total, 'resultado', 'resultados')} passa pelos filtros escolhidos.</p>
+                   <p><button type="button" class="btn btn--small" data-action="clear-filters">Limpar filtros</button></p>
+               </div>`
+            : `<div class="notice">
+                   <p>Nenhum documento encontrado para <strong>“${esc(typed)}”</strong>.</p>
+                   <p>Tente outro termo, sinônimo ou código${agente && agente.enabled() ? ', ou peça ajuda ao assistente acima' : ''}.</p>
+               </div>`;
+    const countText = hasSearchFilters()
+        ? `${plural(shown, 'documento', 'documentos')} com os filtros, de ${plural(total, 'encontrado', 'encontrados')} para “${esc(typed)}”.`
+        : `${plural(total, 'documento encontrado', 'documentos encontrados')} para “${esc(typed)}”.`;
 
     container.innerHTML = `
         <div class="list-inner">
             <div class="list-head">
                 <div>
                     <h2 class="list-head__title">Resultados da busca</h2>
-                    <p class="list-head__hint">${plural(total, 'documento encontrado', 'documentos encontrados')} para “${esc(typed)}”.</p>
+                    <p class="list-head__hint">${countText}</p>
                     ${searchHintHtml()}
                 </div>
                 <div class="list-actions">
+                    ${agente && agente.enabled() ? agente.searchButtonHtml() : ''}
                     <button type="button" class="btn" data-action="clear-search">Limpar busca</button>
                 </div>
             </div>
+            ${filterBarHtml()}
+            ${agente ? agente.searchPanelHtml(typed) : ''}
             ${body}
         </div>`;
 
@@ -708,6 +798,7 @@ function renderSearchResults() {
 }
 
 function clearSearch() {
+    searchFilters = { area: '', funcao: '', destino: '' };
     $('searchInput').value = '';
     handleSearch('');
 }
@@ -740,8 +831,9 @@ function handleSearch(query) {
     searchResults = outcome.results;
     searchMeta = { ignored: outcome.parsed.ignored, partial: outcome.partial, intent: outcome.parsed.intent };
 
+    const shownCount = filteredResults().length;
     status.textContent = searchResults.length
-        ? plural(searchResults.length, 'resultado', 'resultados') + '.'
+        ? plural(shownCount, 'resultado', 'resultados') + (hasSearchFilters() ? ' com filtros.' : '.')
         : 'Nenhum documento encontrado.';
 
     // Oculta obrigatoriamente a cascata e o plano durante a busca

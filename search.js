@@ -70,7 +70,18 @@
         contrato: ['termo', 'convenio', 'acordo', 'ajuste'],
         relatorio: ['parecer', 'laudo', 'balanco', 'resumo'],
         oficio: ['carta', 'memorando', 'comunicado', 'notificacao'],
-        dossie: ['prontuario', 'documentacao', 'colecao']
+        dossie: ['prontuario', 'documentacao', 'colecao'],
+        // Linguagem do dia a dia -> termos da tabela.
+        ponto: ['frequencia'],
+        holerite: ['contra', 'cheque', 'pagamento'],
+        contracheque: ['holerite', 'cheque', 'pagamento'],
+        licitacao: ['contratacao', 'pregao', 'licitante'],
+        compra: ['contratacao', 'aquisicao'],
+        bo: ['boletim', 'ocorrencia'],
+        multa: ['infracao'],
+        email: ['oficio', 'carta', 'correspondencia'],
+        licenca: ['afastamento'],
+        pasta: ['prontuario', 'dossie']
     };
 
     // Níveis de resultado, na ordem em que aparecem.
@@ -414,6 +425,39 @@
         return { results, parsed, partial, matchedWords: Array.from(matched) };
     }
 
+    /* ---------- Recuperação para o assistente ---------- */
+
+    // A busca da frase inteira exige quase todas as palavras; aqui somam-se as
+    // folhas que casam com mais palavras soltas e as melhores de cada palavra,
+    // para o modelo ver também a outra função (ex.: "frequência dos professores"
+    // traz a frequência de servidor, do RH, além da Educação).
+    function retrieve(index, text, max = 14) {
+        const docsOf = (q) => (String(q || '').trim() ? search(index, q).results.map((r) => r.doc) : []);
+        const whole = docsOf(text);
+        const terms = parseQuery(text).terms.filter((t) => !t.stop).map((t) => t.raw);
+        const tally = new Map();
+        const best = [];
+        terms.forEach((t) => {
+            const docs = docsOf(t).slice(0, 60);
+            best.push(docs.slice(0, 3));
+            docs.forEach((d, i) => {
+                const s = tally.get(d) || { n: 0, r: 0 };
+                s.n += 1;
+                s.r += 1 / (i + 5);
+                tally.set(d, s);
+            });
+        });
+        const summed = [...tally.entries()].sort((a, b) => b[1].n - a[1].n || b[1].r - a[1].r).map((e) => e[0]);
+        const out = [];
+        const add = (d) => { if (d && out.length < max && !out.includes(d)) out.push(d); };
+        whole.slice(0, 6).forEach(add);
+        summed.forEach((d) => { if (out.length < 10) add(d); });
+        for (let k = 0; k < 3; k++) best.forEach((l) => add(l[k]));
+        whole.slice(6).forEach(add);
+        summed.forEach(add);
+        return out;
+    }
+
     /* ---------- Destaque ---------- */
 
     function esc(value) {
@@ -493,7 +537,7 @@
 
     const api = {
         STOPWORDS, TYPE_WEIGHTS, SYNONYMS_MAP, TIERS,
-        normalize, words, stem, esc, parseQuery, createIndex, search, highlight,
+        normalize, words, stem, esc, parseQuery, createIndex, search, retrieve, highlight,
         engine
     };
     if (typeof module !== 'undefined' && module.exports) module.exports = api;

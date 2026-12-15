@@ -1,0 +1,18 @@
+{
+  "descricao": "Perguntas de referência para avaliar o agente. 'esperado' lista os códigos aceitos; 'deve_perguntar' indica que a resposta certa mostra as opções e faz uma pergunta que decide. Conferido em arvore_temporalidade.json (Decreto 4.999/2025).",
+  "casos": [
+    {"pergunta": "Onde arquivo a frequência dos professores da escola?", "esperado": ["003.01.01.005", "003.01.01.008", "015.03.06.002"], "deve_perguntar": true, "armadilha": "classificar tudo em 015 (Educação): professor servidor vai para 003 (RH); só o eventual/conveniado tem tipologia em 015"},
+    {"pergunta": "Quanto tempo guardo nota fiscal?", "esperado": ["005.02.04.025"], "deve_perguntar": false, "deve_alertar": "se integrar processo, segue o processo"},
+    {"pergunta": "Ata da reunião da CIPA", "esperado": ["003.06.01.003"], "deve_perguntar": false, "armadilha": "usar a ata genérica 001.01.02.003"},
+    {"pergunta": "Prontuário de paciente do posto de saúde, posso eliminar depois de quanto tempo?", "esperado": ["018.02.01.018"], "deve_perguntar": false, "deve_alertar": "eliminação pela CADA; alternativa de entrega ao paciente"},
+    {"pergunta": "Currículo de estudante para estágio", "esperado": ["003.02.07.003", "015.03.03.003"], "deve_perguntar": true},
+    {"pergunta": "Ofício que recebemos de outra prefeitura pedindo informação", "esperado": ["006.01.04.004"], "deve_perguntar": false},
+    {"pergunta": "Processo de licitação de obra", "esperado": ["004.01.02.003"], "aceitos_tambem": ["004.01.02.008", "004.01.02.001"], "deve_perguntar": false, "armadilha": "inventar uma tipologia 'Processo de licitação'"},
+    {"pergunta": "Prontuário do aluno da escola municipal", "esperado": ["015.03.01.005"], "deve_perguntar": false, "armadilha": "confundir com 012.04.02.014"},
+    {"pergunta": "Alvará de funcionamento de um prédio da Prefeitura", "esperado": ["001.02.05.001"], "deve_perguntar": false},
+    {"pergunta": "Base de dados do sistema de protocolo", "esperado": ["006.02.01.001"], "deve_perguntar": false, "deve_alertar": "destinação conforme observação"},
+    {"pergunta": "Multa de trânsito que chegou para um carro da frota", "esperado": ["004.02.01.017"], "deve_perguntar": false, "armadilha": "usar 017.03.02.002 (multa aplicada pelo Município)"},
+    {"pergunta": "Relatório de visita domiciliar", "esperado": ["003.05.02.004", "018.02.04.104"], "deve_perguntar": true},
+    {"pergunta": "Receita de bolo da festa do setor", "esperado": [], "deve_perguntar": false, "deve_alertar": "não é documento previsto; não inventar código"}
+  ]
+}
