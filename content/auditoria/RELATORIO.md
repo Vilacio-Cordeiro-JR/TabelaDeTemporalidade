@@ -181,5 +181,5 @@ Nova aba **Plano de classificação** (a navegação em colunas passou a se cham
 
 ## Como foi feita a conferência
 
-O texto do PDF foi extraído com pdfplumber, pelas coordenadas de cada coluna, nas 88 páginas da tabela das atividades-meio, nas 86 das atividades-fim e nas 49 do plano. Os scripts e os dados extraídos estão em `auditoria/` no repositório, junto com `auditoria/log.json`, que registra cada alteração com o valor anterior e o novo. As divergências de observação que vinham de quebra de página no PDF foram conferidas uma a uma no texto do decreto e descartadas.
+O texto do PDF foi extraído com pdfplumber, pelas coordenadas de cada coluna, nas 88 páginas da tabela das atividades-meio, nas 86 das atividades-fim e nas 49 do plano. Os scripts e os dados extraídos estão em `content/auditoria/` no repositório, junto com `content/auditoria/log.json`, que registra cada alteração com o valor anterior e o novo. As divergências de observação que vinham de quebra de página no PDF foram conferidas uma a uma no texto do decreto e descartadas.
 

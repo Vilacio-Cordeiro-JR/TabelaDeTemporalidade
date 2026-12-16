@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bindEvents();
     $('cascadeWrapper').innerHTML = '<div class="notice"><p>Carregando tabela…</p></div>';
 
-    fetch('arvore_temporalidade.json')
+    fetch('data/arvore_temporalidade.json')
         .then((response) => {
             if (!response.ok) throw new Error('Erro ao carregar dados da árvore.');
             return response.json();
@@ -141,7 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
             $('cascadeWrapper').innerHTML = `
                 <div class="notice">
                     <p><strong>Erro ao carregar a tabela.</strong></p>
-                    <p>Certifique-se de que o arquivo <em>arvore_temporalidade.json</em> esteja presente na mesma pasta.</p>
+                    <p>Certifique-se de que o arquivo <em>data/arvore_temporalidade.json</em> foi publicado junto com o site.</p>
                 </div>`;
         });
 });

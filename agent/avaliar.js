@@ -2,19 +2,19 @@
 'use strict';
 
 /* Roda os casos de teste contra o assistente publicado.
-   Uso: node agente/avaliar.js https://seu-site.vercel.app
+   Uso: node agent/avaliar.js https://seu-site.vercel.app
    Cada caso gasta 1 pedido da cota do provedor; há uma pausa de 7 s entre
    eles para respeitar o limite de 10 pedidos por minuto do Groq gratuito. */
 
 const path = require('path');
 const raiz = path.join(__dirname, '..');
-const T = require(path.join(raiz, 'search.js'));
-const arvore = require(path.join(raiz, 'arvore_temporalidade.json'));
-const glossario = require(path.join(raiz, 'glossario.json'));
+const T = require(path.join(raiz, 'view', 'search.js'));
+const arvore = require(path.join(raiz, 'content', 'data', 'arvore_temporalidade.json'));
+const glossario = require(path.join(raiz, 'content', 'data', 'glossario.json'));
 const { casos } = require('./casos-de-teste.json');
 
 const site = (process.argv[2] || '').replace(/\/+$/, '');
-if (!site) { console.error('Uso: node agente/avaliar.js https://seu-site'); process.exit(1); }
+if (!site) { console.error('Uso: node agent/avaliar.js https://seu-site'); process.exit(1); }
 
 const docs = [];
 const pai = new Map();
@@ -26,7 +26,7 @@ const pai = new Map();
 const caminho = (n) => { const a = []; for (let x = n; x; x = pai.get(x)) a.unshift(x); return a; };
 const indice = T.createIndex(docs, (d) => caminho(d).slice(2, -1).map((n) => n.descricao), glossario);
 
-// Mesmo formato de agente.js.
+// Mesmo formato de agent/ui/agente.js.
 function linha(doc) {
     const d = doc.documento || {};
     const p = caminho(doc);

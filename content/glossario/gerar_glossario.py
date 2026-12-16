@@ -13,8 +13,8 @@ Para cada folha (tipologia documental) do arvore_temporalidade.json, escreve:
   - sinonimos      : 5 formas alternativas de se referir à própria tipologia.
 
 Uso:
-    python3 gerar_glossario.py arvore_temporalidade.json glossario.json
-    python3 gerar_glossario.py arvore_temporalidade.json glossario.json --compacto
+    python3 content/glossario/gerar_glossario.py content/data/arvore_temporalidade.json content/data/glossario.json
+    python3 content/glossario/gerar_glossario.py content/data/arvore_temporalidade.json content/data/glossario.json --compacto
         (--compacto: sem recuo e sem o bloco "contexto", para o site carregar mais rápido)
 
 Só usa a biblioteca padrão do Python 3.8+. Nada é enviado para a internet.

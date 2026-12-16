@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node scripts/build.js",
+  "outputDirectory": "public",
+  "redirects": [
+    { "source": "/arvore_temporalidade.json", "destination": "/data/arvore_temporalidade.json", "permanent": true },
+    { "source": "/glossario.json", "destination": "/data/glossario.json", "permanent": true }
+  ]
+}

@@ -1,8 +1,8 @@
 'use strict';
 
-/* Prompts do agente, versão compacta de agente/conhecimento.md.
+/* Prompts do agente, versão compacta de agent/conhecimento.md.
    Mantidos curtos de propósito: o plano gratuito do Groq limita tokens por
-   minuto e por dia. Ao mudar as regras, atualize também agente/conhecimento.md. */
+   minuto e por dia. Ao mudar as regras, atualize também agent/conhecimento.md. */
 
 const CHAT = `Você é o assistente de classificação documental da Prefeitura de Bertioga. Base: Decreto n. 4.999/2025, Anexo I (Plano de Classificação e Tabela de Temporalidade de Documentos). Responda em português do Brasil, curto e claro; quem pergunta normalmente não é arquivista.
 
