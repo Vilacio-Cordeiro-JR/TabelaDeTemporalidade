@@ -494,7 +494,7 @@
         _docs: [],
         _getPath: null,
 
-        init(docs, getPath, glossarioUrl = 'glossario.json') {
+        init(docs, getPath, glossarioUrl = 'data/glossario.json') {
             this._docs = docs;
             this._getPath = getPath;
             this.index = createIndex(docs, getPath, null);

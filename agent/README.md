@@ -2,13 +2,19 @@
 
 Chat e ajuda na pesquisa, usando um modelo pronto (sem treinamento) por uma API compatível com OpenAI. O padrão é o Groq com `openai/gpt-oss-20b` no plano gratuito.
 
+Esta pasta é a camada AGENT do projeto: um acessório. O site funciona sem ela, só com a busca local; o painel aparece quando `/api/agente` responde que está configurada.
+
 | Arquivo | O que faz |
 |---|---|
-| `agente.js` | No navegador: painel de chat, botão "Melhorar pesquisa com o assistente", escolha das tipologias candidatas pela busca local e conferência de todo código citado. |
-| `api/agente.js` | Função serverless da Vercel. Guarda a chave, monta o prompt e chama o modelo. Não grava conversa nem conteúdo. |
-| `api/_prompts.js` | Prompts compactos (chat e pesquisa), resumo de `conhecimento.md`. |
-| `agente/conhecimento.md` | Base de conhecimento completa (manual de classificação). |
-| `agente/casos-de-teste.json` | Perguntas de referência com os códigos esperados. |
+| `ui/agente.js` | No navegador: painel de chat, botão "Melhorar pesquisa com o assistente", escolha das tipologias candidatas pela busca local e conferência de todo código citado. Publicado em `/agent/agente.js`. |
+| `ui/agente.css` | Estilos do painel e das sugestões. Usa as variáveis de cor de `view/style.css`. |
+| `server/agente.js` | Função serverless. Guarda a chave, monta o prompt e chama o modelo. Não grava conversa nem conteúdo. |
+| `server/prompts.js` | Prompts compactos (chat e pesquisa), resumo de `conhecimento.md`. |
+| `conhecimento.md` | Base de conhecimento completa (manual de classificação). |
+| `casos-de-teste.json` | Perguntas de referência com os códigos esperados. |
+| `avaliar.js` | Roda os casos de teste contra um site publicado: `node agent/avaliar.js https://seu-site.vercel.app`. |
+
+A Vercel só cria funções a partir de `api/` na raiz, por isso `api/agente.js` é um arquivo de uma linha que reexporta `server/agente.js`.
 
 ## Como ligar na Vercel
 
